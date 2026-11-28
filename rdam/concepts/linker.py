@@ -1,4 +1,4 @@
-"""Deterministic Central_Configs v5.0.0 Stage 1 proper-noun surface linker."""
+"""Deterministic Central_Configs v6.0.0 Stage 1 proper-noun surface linker."""
 
 from bisect import bisect_left, bisect_right
 from collections import defaultdict
@@ -420,7 +420,7 @@ def link_inventory(
     *,
     options: MatchingOptions = _DEFAULT_OPTIONS,
 ) -> ConceptLinkResult:
-    """Scan each represented surface using Central_Configs v5 Stage 1 rules."""
+    """Scan each represented surface using Central_Configs v6 Stage 1 rules."""
     return _link(inventory, index, options, None)
 
 

@@ -71,7 +71,7 @@ class Candidate(StrictContractModel):
 
 class Mention(CandidateSpan):
     occurrence_id: str = Field(pattern=r"^[0-9a-f]{64}$")
-    curie: str | None = Field(default=None, pattern=r"^coe:C[0-9]{5}$")
+    curie: str | None = Field(default=None, pattern=r"^ent_[0-9a-hjkmnp-tv-z]{8}$")
     candidate_curies: tuple[str, ...] = ()
     ambiguous: bool = False
     requires_llm_disambiguation: bool = False
@@ -144,7 +144,7 @@ class ConceptLinkResult(StrictContractModel):
     inventory_identity: Sha256Identity
     source_adapter: SourceContractIdentity
     ontology: OntologyIdentity
-    algorithm: Literal["central-v5-stage1-surfaces"] = "central-v5-stage1-surfaces"
+    algorithm: Literal["central-v6-stage1-surfaces"] = "central-v6-stage1-surfaces"
     algorithm_version: Literal["1.0.0"] = "1.0.0"
     implementation_identity: str = Field(pattern=r"^[0-9a-f]{64}$")
     options: MatchingOptions

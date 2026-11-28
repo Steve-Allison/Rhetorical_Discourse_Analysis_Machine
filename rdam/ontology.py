@@ -1,9 +1,9 @@
-"""Resolve registered Central_Configs v5.0.0 concepts from packaged lookup projections.
+"""Resolve registered Central_Configs v6.0.0 concepts from packaged lookup projections.
 
-Runtime adapters use explicit ``native_value <-> coe:Cxxxxx`` lookup tables packaged in
+Runtime adapters use explicit ``native_value <-> concept_id`` lookup tables packaged in
 ``rdam/resources/{discourse-concepts,technique-concepts,walton-crosswalk}.json``
-(generated from ``../Central_Configs/dist/build/central.sqlite``, verified 2026-11-15),
-with zero CURIE path-splitting and zero vendored snapshot shims.
+(generated from ``../Central_Configs/dist/central.sqlite``),
+with zero identifier path-splitting and zero vendored snapshot shims.
 """
 
 from functools import cache
@@ -44,8 +44,9 @@ type MatchingRule = Literal[
     "walton_native_profile",
 ]
 
-CENTRAL_SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v5/schema/coe"
-_COE_CURIE_RE: Final = re.compile(r"^coe:C[0-9]{5}$")
+CENTRAL_SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v6"
+_CENTRAL_ID_PATTERN: Final = r"^(?:(?:ent|clm|fwk|rub)_[0-9a-hjkmnp-tv-z]{8}|sig:[a-z][a-z0-9_]*)$"
+_CENTRAL_ID_RE: Final = re.compile(_CENTRAL_ID_PATTERN)
 _RST_DT_SUFFIX_RE: Final = re.compile(r"-(n-e|s-e|e|n|s)$")
 
 
@@ -68,7 +69,7 @@ def technique_projection_identity() -> Sha256Identity:
 
 class NativeConceptMapping(StrictModel):
     native_value: str = Field(min_length=1)
-    concept_id: str = Field(pattern=r"^coe:C[0-9]{5}$")
+    concept_id: str = Field(pattern=_CENTRAL_ID_PATTERN)
     label: str = Field(min_length=1)
     relationship: Literal["exact", "broader"]
 
@@ -203,8 +204,8 @@ def lookup_curie_for_native(vocabulary: ObservedVocabularyId, native_value: str)
 def lookup_native_for_curie(vocabulary: ObservedVocabularyId, curie: str) -> tuple[str, ...]:
     """Look up all native values bound to ``curie`` in ``vocabulary``."""
 
-    if not _COE_CURIE_RE.match(curie):
-        raise ValueError(f"Expected Central_Configs v5.0.0 CURIE (^coe:C[0-9]{{5}}$): {curie!r}")
+    if not _CENTRAL_ID_RE.match(curie):
+        raise ValueError(f"Expected Central_Configs v6.0.0 identifier: {curie!r}")
     _, _, vocab_entry = _vocabulary(vocabulary)
     reverse = cast(dict[str, list[str]], vocab_entry.get("curie_to_native") or {})
     return tuple(reverse.get(curie, ()))
@@ -231,7 +232,7 @@ def _observed_mappings(
             continue
         curie = target["curie"]
         concept = concepts.get(curie)
-        if not _COE_CURIE_RE.match(curie) or concept is None or concept.get("label") != target["label"]:
+        if not _CENTRAL_ID_RE.match(curie) or concept is None or concept.get("label") != target["label"]:
             raise ValueError(f"Scoped vocabulary binding {key!r} -> {curie!r} is inconsistent with authority")
         mappings.append(
             NativeConceptMapping(
@@ -313,7 +314,7 @@ def _walton_mappings(
             continue
         curie = mapping["concept_id"]
         concept = concepts.get(curie)
-        if not _COE_CURIE_RE.match(curie) or concept is None or concept.get("in_scheme") != CENTRAL_SCHEME:
+        if not _CENTRAL_ID_RE.match(curie) or concept is None or concept.get("in_scheme") != CENTRAL_SCHEME:
             raise ValueError(f"Walton crosswalk references an unregistered canonical concept: {curie!r}")
         mappings.append(
             NativeConceptMapping(
@@ -404,7 +405,7 @@ class NativeOntologyAlignment(StrictModel):
         for mapping in self.mappings:
             concept = concepts.get(mapping.concept_id)
             if (
-                not _COE_CURIE_RE.match(mapping.concept_id)
+                not _CENTRAL_ID_RE.match(mapping.concept_id)
                 or concept is None
                 or concept.get("label") != mapping.label
                 or concept.get("in_scheme") != self.scheme
@@ -424,7 +425,7 @@ class NativeOntologyAlignment(StrictModel):
 
 @cache
 def toulmin_role_alignment() -> NativeOntologyAlignment:
-    """Resolve RDAM's six Toulmin roles to Central_Configs v5.0.0 coe:C06101-coe:C06106."""
+    """Resolve RDAM's six Toulmin roles to Central_Configs v6.0.0 argument_components."""
     raw = _projection_bytes("discourse-concepts.json")
     projection = cast(dict[str, Any], json.loads(raw))
     return NativeOntologyAlignment(
@@ -452,9 +453,9 @@ def _toulmin_mapping_values(discourse_projection: dict[str, Any]) -> tuple[Nativ
         curie = target["curie"]
         concept = concepts.get(curie)
         if (
-            not _COE_CURIE_RE.match(curie)
+            not _CENTRAL_ID_RE.match(curie)
             or concept is None
-            or concept.get("collection_name") != "argument_schemes"
+            or concept.get("collection_name") != "argument_components"
             or concept.get("in_scheme") != discourse_projection["scheme"]
             or target["relationship"] != "exact"
         ):
@@ -521,7 +522,7 @@ def _native_mapping_values(
             continue
         curie = target["curie"]
         concept = concepts.get(curie)
-        if not _COE_CURIE_RE.match(curie) or concept is None or concept.get("label") != target["label"]:
+        if not _CENTRAL_ID_RE.match(curie) or concept is None or concept.get("label") != target["label"]:
             raise ValueError(f"Native binding {value!r} -> {curie!r} does not match projected authority")
         mappings.append(
             NativeConceptMapping(
@@ -536,7 +537,7 @@ def _native_mapping_values(
 
 @cache
 def pdtb_sense_alignment() -> NativeOntologyAlignment:
-    """Resolve PDTB-3 senses against Central_Configs v5.0.0 DiscourseRelation resources."""
+    """Resolve PDTB-3 senses against Central_Configs v6.0.0 discourse_relation resources."""
     return native_vocabulary_alignment("pdtb")
 
 

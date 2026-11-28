@@ -1,486 +1,786 @@
 {
   "authority": "Central_Configs",
-  "central_version": "5.0.0",
+  "central_version": "6.0.0",
   "concepts": {
-    "coe:C00108": {
-      "collection_name": "technical_standards",
-      "id": "coe:C00108",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+    "ent_64atmdch": {
+      "collection_name": "technical_standard",
+      "id": "ent_64atmdch",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "ISO 24617-8 Core Discourse Relations"
     },
-    "coe:C06001": {
-      "collection_name": "story_frameworks",
-      "id": "coe:C06001",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SOAR Customer Value Framework"
-    },
-    "coe:C06002": {
-      "collection_name": "story_frameworks",
-      "id": "coe:C06002",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Minto Pyramid & SCQA Architecture"
-    },
-    "coe:C06003": {
-      "collection_name": "story_frameworks",
-      "id": "coe:C06003",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Duarte Sparkline Contrast Arc"
-    },
-    "coe:C06004": {
-      "collection_name": "story_frameworks",
-      "id": "coe:C06004",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Monroe's Motivated Sequence"
-    },
-    "coe:C06005": {
-      "collection_name": "story_frameworks",
-      "id": "coe:C06005",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "And-But-Therefore (ABT) Narrative Spine"
-    },
-    "coe:C06006": {
-      "collection_name": "story_frameworks",
-      "id": "coe:C06006",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SUCCESs Sticky Message Framework"
-    },
-    "coe:C06007": {
-      "collection_name": "story_frameworks",
-      "id": "coe:C06007",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Aristotelian Rhetorical Proofs"
-    },
-    "coe:C06008": {
-      "collection_name": "story_frameworks",
-      "id": "coe:C06008",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Content Supply Chain Operating Arc"
-    },
-    "coe:C06021": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06021",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SOAR Stage 1: Situation"
-    },
-    "coe:C06022": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06022",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SOAR Stage 2: Opportunity"
-    },
-    "coe:C06023": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06023",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SOAR Stage 3: Action"
-    },
-    "coe:C06024": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06024",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SOAR Stage 4: Result"
-    },
-    "coe:C06025": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06025",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SCQA Stage 1: Situation"
-    },
-    "coe:C06026": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06026",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SCQA Stage 2: Complication"
-    },
-    "coe:C06027": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06027",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SCQA Stage 3: Question"
-    },
-    "coe:C06028": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06028",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "SCQA Stage 4: Governing Answer"
-    },
-    "coe:C06029": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06029",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Sparkline Stage 1: What Is"
-    },
-    "coe:C06030": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06030",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Sparkline Stage 2: What Could Be"
-    },
-    "coe:C06031": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06031",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Sparkline Stage 3: Contrast Alternation"
-    },
-    "coe:C06032": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06032",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Sparkline Stage 4: New Bliss"
-    },
-    "coe:C06033": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06033",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Monroe Stage 1: Attention"
-    },
-    "coe:C06034": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06034",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Monroe Stage 2: Need"
-    },
-    "coe:C06035": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06035",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Monroe Stage 3: Satisfaction"
-    },
-    "coe:C06036": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06036",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Monroe Stage 4: Visualization"
-    },
-    "coe:C06037": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06037",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Monroe Stage 5: Action"
-    },
-    "coe:C06038": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06038",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "ABT Stage 1: Agreement (And)"
-    },
-    "coe:C06039": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06039",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "ABT Stage 2: Contradiction (But)"
-    },
-    "coe:C06040": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06040",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "ABT Stage 3: Consequence (Therefore)"
-    },
-    "coe:C06041": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06041",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "CSC Stage 1: Workflow & Planning"
-    },
-    "coe:C06042": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06042",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "CSC Stage 2: Creation & Production"
-    },
-    "coe:C06043": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06043",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "CSC Stage 3: Asset Management & Governance"
-    },
-    "coe:C06044": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06044",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "CSC Stage 4: Delivery & Activation"
-    },
-    "coe:C06045": {
-      "collection_name": "framework_stages",
-      "id": "coe:C06045",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "CSC Stage 5: Reporting & Content Insights"
-    },
-    "coe:C06101": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06101",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+    "fwk_02y25q31": {
+      "collection_name": "argument_components",
+      "id": "fwk_02y25q31",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Toulmin Governing Claim"
     },
-    "coe:C06102": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06102",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Toulmin Empirical Grounds (Data)"
+    "fwk_05dg2zs6": {
+      "collection_name": "framework_stages",
+      "id": "fwk_05dg2zs6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ABT Stage 1: Agreement (And)"
     },
-    "coe:C06103": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06103",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Toulmin Warrant"
+    "fwk_06m0syeh": {
+      "collection_name": "framework_stages",
+      "id": "fwk_06m0syeh",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Challenger Commercial Teaching Stage 5: A New Way"
     },
-    "coe:C06104": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06104",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Toulmin Backing"
+    "fwk_0d68srfj": {
+      "collection_name": "framework_stages",
+      "id": "fwk_0d68srfj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Jobs to Be Done Discovery Stage 4: Identify Switching Anxieties & Habits"
     },
-    "coe:C06105": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06105",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Toulmin Epistemic Qualifier"
+    "fwk_0k8b26f8": {
+      "collection_name": "framework_stages",
+      "id": "fwk_0k8b26f8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Challenger Commercial Teaching Stage 4: Emotional Impact"
     },
-    "coe:C06106": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06106",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Toulmin Rebuttal & Boundary Exception"
-    },
-    "coe:C06107": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06107",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Argument from Pragmatic Consequences"
-    },
-    "coe:C06108": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06108",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Argument from Cause to Effect"
-    },
-    "coe:C06109": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06109",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Argument from Structural Analogy"
-    },
-    "coe:C06110": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06110",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Argument from Verifiable Evidence & Sign"
-    },
-    "coe:C06111": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06111",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "IBIS Issue-Position-Argument Deliberation"
-    },
-    "coe:C06112": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06112",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Argument from Expert Opinion"
-    },
-    "coe:C06113": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06113",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Argument from Popular Practice"
-    },
-    "coe:C06114": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06114",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Argument from Verbal Classification"
-    },
-    "coe:C06115": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06115",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Circumstantial Ethos & Bias Challenge"
-    },
-    "coe:C06116": {
-      "collection_name": "argument_schemes",
-      "id": "coe:C06116",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Walton Correlation-to-Cause Diagnostic Scheme"
-    },
-    "coe:C06121": {
+    "fwk_0t8z5nqa": {
       "collection_name": "discourse_relations",
-      "id": "coe:C06121",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+      "id": "fwk_0t8z5nqa",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Temporal Asynchronous Precedence"
     },
-    "coe:C06122": {
-      "collection_name": "discourse_relations",
-      "id": "coe:C06122",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Temporal Synchronous Co-Occurrence"
+    "fwk_1hat8xt8": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_1hat8xt8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Position to Know"
     },
-    "coe:C06123": {
+    "fwk_1smby2jd": {
       "collection_name": "discourse_relations",
-      "id": "coe:C06123",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+      "id": "fwk_1smby2jd",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Causal Result & Consequence"
     },
-    "coe:C06124": {
-      "collection_name": "discourse_relations",
-      "id": "coe:C06124",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Pragmatic Evidence & Justification"
+    "fwk_1tn6a34h": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_1tn6a34h",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Cause to Effect"
     },
-    "coe:C06125": {
-      "collection_name": "discourse_relations",
-      "id": "coe:C06125",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Conditional Contingency"
+    "fwk_20bxnxv5": {
+      "collection_name": "frameworks",
+      "id": "fwk_20bxnxv5",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Presumptive Argumentation Schemes"
     },
-    "coe:C06126": {
-      "collection_name": "discourse_relations",
-      "id": "coe:C06126",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Antithesis & Direct Contrast"
+    "fwk_2480wb6k": {
+      "collection_name": "framework_stages",
+      "id": "fwk_2480wb6k",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Sparkline Stage 3: Contrast Alternation"
     },
-    "coe:C06127": {
-      "collection_name": "discourse_relations",
-      "id": "coe:C06127",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Concessive Counter-Expectation"
+    "fwk_2718s520": {
+      "collection_name": "framework_stages",
+      "id": "fwk_2718s520",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Value Discovery & Deal Framing Stage 3: Action"
     },
-    "coe:C06128": {
-      "collection_name": "discourse_relations",
-      "id": "coe:C06128",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Concrete Instantiation"
+    "fwk_2e1nfe4z": {
+      "collection_name": "framework_stages",
+      "id": "fwk_2e1nfe4z",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "LAER Stage 3: Explore"
     },
-    "coe:C06129": {
-      "collection_name": "discourse_relations",
-      "id": "coe:C06129",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Hierarchical Elaboration"
+    "fwk_3gf521r5": {
+      "collection_name": "frameworks",
+      "id": "fwk_3gf521r5",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Minto Pyramid & SCQA Architecture"
     },
-    "coe:C06130": {
-      "collection_name": "discourse_relations",
-      "id": "coe:C06130",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Summary & Synthesis Restatement"
-    },
-    "coe:C06141": {
+    "fwk_3xdydyyc": {
       "collection_name": "rhetorical_moves",
-      "id": "coe:C06141",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Unit-Sized Governing Assertion"
-    },
-    "coe:C06142": {
-      "collection_name": "rhetorical_moves",
-      "id": "coe:C06142",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "MECE Structural Partitioning"
-    },
-    "coe:C06143": {
-      "collection_name": "rhetorical_moves",
-      "id": "coe:C06143",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Contrastive Reframing Pivot"
-    },
-    "coe:C06144": {
-      "collection_name": "rhetorical_moves",
-      "id": "coe:C06144",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Inoculative Concession & Watchout Disclosure"
-    },
-    "coe:C06145": {
-      "collection_name": "rhetorical_moves",
-      "id": "coe:C06145",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+      "id": "fwk_3xdydyyc",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Structural Metadiscourse Signposting"
     },
-    "coe:C06146": {
+    "fwk_4c5za7jp": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_4c5za7jp",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Example"
+    },
+    "fwk_4gxkaw19": {
+      "collection_name": "framework_stages",
+      "id": "fwk_4gxkaw19",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "CSC Stage 5: Reporting & Content Insights"
+    },
+    "fwk_4k8r7ybc": {
+      "collection_name": "framework_stages",
+      "id": "fwk_4k8r7ybc",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Value Discovery & Deal Framing Stage 4: Result"
+    },
+    "fwk_4mh4es24": {
+      "collection_name": "framework_stages",
+      "id": "fwk_4mh4es24",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Value Discovery & Deal Framing Stage 2: Opportunity"
+    },
+    "fwk_4qnpra4j": {
       "collection_name": "rhetorical_moves",
-      "id": "coe:C06146",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+      "id": "fwk_4qnpra4j",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Stakes-First Commercial Tension Hook"
     },
-    "coe:C09501": {
-      "collection_name": "rubrics",
-      "id": "coe:C09501",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Executive Evangelism Slide Deck Rubric"
+    "fwk_55r5nsbh": {
+      "collection_name": "framework_stages",
+      "id": "fwk_55r5nsbh",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Jobs to Be Done Discovery Stage 1: Define Job Executor & Context"
     },
-    "coe:C09502": {
-      "collection_name": "rubrics",
-      "id": "coe:C09502",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Spoken Enablement Narration Script Rubric"
+    "fwk_5gh7zdf0": {
+      "collection_name": "frameworks",
+      "id": "fwk_5gh7zdf0",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Computational Argument Mining (Premise-Claim Microstructure)"
     },
-    "coe:C09503": {
-      "collection_name": "rubrics",
-      "id": "coe:C09503",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Live Technical Product Demonstration Rubric"
+    "fwk_60kdx4ej": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_60kdx4ej",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Analogy"
     },
-    "coe:C09504": {
-      "collection_name": "rubrics",
-      "id": "coe:C09504",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Buyer Discovery & Objection Handling Roleplay Rubric"
+    "fwk_6g6f76b4": {
+      "collection_name": "framework_stages",
+      "id": "fwk_6g6f76b4",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SCQA Stage 3: Question"
     },
-    "coe:C09505": {
+    "fwk_6tjt7rag": {
+      "collection_name": "frameworks",
+      "id": "fwk_6tjt7rag",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Duarte Sparkline Contrast Arc"
+    },
+    "fwk_6yr4jg8v": {
+      "collection_name": "framework_stages",
+      "id": "fwk_6yr4jg8v",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Monroe Stage 2: Need"
+    },
+    "fwk_7b783w98": {
+      "collection_name": "frameworks",
+      "id": "fwk_7b783w98",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Content Supply Chain Operating Arc"
+    },
+    "fwk_7et9qfsf": {
+      "collection_name": "argument_components",
+      "id": "fwk_7et9qfsf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Toulmin Empirical Grounds (Data)"
+    },
+    "fwk_7ggjhym7": {
+      "collection_name": "framework_stages",
+      "id": "fwk_7ggjhym7",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework Stage 7: Champion"
+    },
+    "fwk_7ycsyfgz": {
+      "collection_name": "frameworks",
+      "id": "fwk_7ycsyfgz",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework"
+    },
+    "fwk_81z3d9bd": {
+      "collection_name": "framework_stages",
+      "id": "fwk_81z3d9bd",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "LAER Stage 1: Listen"
+    },
+    "fwk_84bjxqzj": {
+      "collection_name": "framework_stages",
+      "id": "fwk_84bjxqzj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "CSC Stage 1: Workflow & Planning"
+    },
+    "fwk_8dpes96s": {
+      "collection_name": "frameworks",
+      "id": "fwk_8dpes96s",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Rhetorical Proofs & Tactical Moves"
+    },
+    "fwk_8mde1jyq": {
+      "collection_name": "frameworks",
+      "id": "fwk_8mde1jyq",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectics & Strategic Manoeuvring"
+    },
+    "fwk_98nmptad": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_98nmptad",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Slippery Slope Argument"
+    },
+    "fwk_9y94fcf5": {
+      "collection_name": "framework_stages",
+      "id": "fwk_9y94fcf5",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Monroe Stage 3: Satisfaction"
+    },
+    "fwk_a1dj3v4g": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_a1dj3v4g",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Verbal Classification"
+    },
+    "fwk_a3hpbgew": {
+      "collection_name": "framework_stages",
+      "id": "fwk_a3hpbgew",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Stage 4: Result"
+    },
+    "fwk_aajt9h9t": {
+      "collection_name": "framework_stages",
+      "id": "fwk_aajt9h9t",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SCQA Stage 1: Situation"
+    },
+    "fwk_axqbtkmq": {
+      "collection_name": "framework_stages",
+      "id": "fwk_axqbtkmq",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Challenger Commercial Teaching Stage 2: The Reframe"
+    },
+    "fwk_b7ds9f9r": {
+      "collection_name": "frameworks",
+      "id": "fwk_b7ds9f9r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Segmented Discourse Representation Theory (SDRT)"
+    },
+    "fwk_bhfb3vcy": {
+      "collection_name": "frameworks",
+      "id": "fwk_bhfb3vcy",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "And-But-Therefore (ABT) Narrative Spine"
+    },
+    "fwk_c6w20smg": {
+      "collection_name": "argument_components",
+      "id": "fwk_c6w20smg",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Toulmin Warrant"
+    },
+    "fwk_cc5nhjyb": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_cc5nhjyb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Hierarchical Elaboration"
+    },
+    "fwk_cw314xew": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_cw314xew",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Concrete Instantiation"
+    },
+    "fwk_cyxr4f1x": {
+      "collection_name": "framework_stages",
+      "id": "fwk_cyxr4f1x",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Stage 3: Action"
+    },
+    "fwk_d2d1xc2e": {
+      "collection_name": "framework_stages",
+      "id": "fwk_d2d1xc2e",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "CSC Stage 2: Creation & Production"
+    },
+    "fwk_dx9215bb": {
+      "collection_name": "framework_stages",
+      "id": "fwk_dx9215bb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework Stage 2: Economic Buyer"
+    },
+    "fwk_eef5thbd": {
+      "collection_name": "frameworks",
+      "id": "fwk_eef5thbd",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Monroe's Motivated Sequence"
+    },
+    "fwk_egd98gvf": {
+      "collection_name": "frameworks",
+      "id": "fwk_egd98gvf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Challenger Commercial Teaching"
+    },
+    "fwk_ej71ynpf": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_ej71ynpf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Contrastive Reframing Pivot"
+    },
+    "fwk_fbn18an6": {
+      "collection_name": "frameworks",
+      "id": "fwk_fbn18an6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Structured Defeasible Argumentation"
+    },
+    "fwk_fngyymms": {
+      "collection_name": "frameworks",
+      "id": "fwk_fngyymms",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Jobs to Be Done Discovery"
+    },
+    "fwk_fqemdz0y": {
+      "collection_name": "argument_components",
+      "id": "fwk_fqemdz0y",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Toulmin Backing"
+    },
+    "fwk_g513sbyj": {
+      "collection_name": "framework_stages",
+      "id": "fwk_g513sbyj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Monroe Stage 5: Action"
+    },
+    "fwk_gf4y7d7b": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_gf4y7d7b",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Correlation-to-Cause Diagnostic Scheme"
+    },
+    "fwk_gkqz6cv8": {
+      "collection_name": "framework_stages",
+      "id": "fwk_gkqz6cv8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework Stage 3: Decision Criteria"
+    },
+    "fwk_gkz86bn8": {
+      "collection_name": "frameworks",
+      "id": "fwk_gkz86bn8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Abstract Argumentation Semantics"
+    },
+    "fwk_gssj2nh9": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_gssj2nh9",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Summary & Synthesis Restatement"
+    },
+    "fwk_gzyfyhr4": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_gzyfyhr4",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Expert Opinion"
+    },
+    "fwk_h3anbxta": {
+      "collection_name": "argument_components",
+      "id": "fwk_h3anbxta",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Toulmin Rebuttal & Boundary Exception"
+    },
+    "fwk_hfjkj3t4": {
+      "collection_name": "framework_stages",
+      "id": "fwk_hfjkj3t4",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Sparkline Stage 1: What Is"
+    },
+    "fwk_j1gctaht": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_j1gctaht",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Antithesis & Direct Contrast"
+    },
+    "fwk_j1vekd09": {
+      "collection_name": "framework_stages",
+      "id": "fwk_j1vekd09",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ABT Stage 2: Contradiction (But)"
+    },
+    "fwk_jdq5ezty": {
+      "collection_name": "framework_stages",
+      "id": "fwk_jdq5ezty",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "LAER Stage 4: Respond"
+    },
+    "fwk_jyhr6ajq": {
+      "collection_name": "frameworks",
+      "id": "fwk_jyhr6ajq",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "LAER Objection Handling Protocol"
+    },
+    "fwk_k0qmkxqs": {
+      "collection_name": "framework_stages",
+      "id": "fwk_k0qmkxqs",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Challenger Commercial Teaching Stage 1: The Warm-Up"
+    },
+    "fwk_k16nyb3a": {
+      "collection_name": "framework_stages",
+      "id": "fwk_k16nyb3a",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Jobs to Be Done Discovery Stage 2: Uncover Struggling Moment & Push Triggers"
+    },
+    "fwk_k78m7g7b": {
+      "collection_name": "framework_stages",
+      "id": "fwk_k78m7g7b",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework Stage 5: Paper Process"
+    },
+    "fwk_k9y9yyp5": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_k9y9yyp5",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragmatic Evidence & Justification"
+    },
+    "fwk_kajr8ckb": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_kajr8ckb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Practical Reasoning"
+    },
+    "fwk_kgekjjav": {
+      "collection_name": "framework_stages",
+      "id": "fwk_kgekjjav",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework Stage 4: Decision Process"
+    },
+    "fwk_kgfj5sa0": {
+      "collection_name": "framework_stages",
+      "id": "fwk_kgfj5sa0",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Jobs to Be Done Discovery Stage 3: Map Desired Progress & Hiring Criteria"
+    },
+    "fwk_km60aewv": {
+      "collection_name": "framework_stages",
+      "id": "fwk_km60aewv",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework Stage 6: Identify Pain"
+    },
+    "fwk_knj65zfa": {
+      "collection_name": "framework_stages",
+      "id": "fwk_knj65zfa",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Monroe Stage 1: Attention"
+    },
+    "fwk_kq6tjevr": {
+      "collection_name": "frameworks",
+      "id": "fwk_kq6tjevr",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Illocutionary Speech Act Taxonomy"
+    },
+    "fwk_kz4am3vg": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_kz4am3vg",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Concessive Counter-Expectation"
+    },
+    "fwk_m0jyc6mm": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_m0jyc6mm",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MECE Structural Partitioning"
+    },
+    "fwk_m2z05128": {
+      "collection_name": "frameworks",
+      "id": "fwk_m2z05128",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Issue-Based Information System (IBIS) Deliberation"
+    },
+    "fwk_mmqfanf1": {
+      "collection_name": "framework_stages",
+      "id": "fwk_mmqfanf1",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Sparkline Stage 4: New Bliss"
+    },
+    "fwk_nr4kr99a": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_nr4kr99a",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument Against the Person"
+    },
+    "fwk_nsmzfex9": {
+      "collection_name": "framework_stages",
+      "id": "fwk_nsmzfex9",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Stage 2: Opportunity"
+    },
+    "fwk_nyh4awm1": {
+      "collection_name": "framework_stages",
+      "id": "fwk_nyh4awm1",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Challenger Commercial Teaching Stage 3: Rational Drowning"
+    },
+    "fwk_p90w1q9y": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_p90w1q9y",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Popular Opinion"
+    },
+    "fwk_pfx3dvqh": {
+      "collection_name": "framework_stages",
+      "id": "fwk_pfx3dvqh",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework Stage 8: Competition"
+    },
+    "fwk_pj89fh13": {
+      "collection_name": "frameworks",
+      "id": "fwk_pj89fh13",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Penn Discourse Treebank (PDTB 3.0) & ISO DR-Core"
+    },
+    "fwk_pps786jd": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_pps786jd",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Inoculative Concession & Watchout Disclosure"
+    },
+    "fwk_qc88h4hf": {
+      "collection_name": "frameworks",
+      "id": "fwk_qc88h4hf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Sticky Message Framework"
+    },
+    "fwk_qthx1yxg": {
+      "collection_name": "framework_stages",
+      "id": "fwk_qthx1yxg",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Challenger Commercial Teaching Stage 6: Your Solution"
+    },
+    "fwk_r03n12xk": {
+      "collection_name": "framework_stages",
+      "id": "fwk_r03n12xk",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "MEDDPICC Qualification Framework Stage 1: Metrics"
+    },
+    "fwk_r7thy00d": {
+      "collection_name": "frameworks",
+      "id": "fwk_r7thy00d",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Enhanced Rhetorical Structure Theory (eRST)"
+    },
+    "fwk_r8psfwmh": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_r8psfwmh",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Temporal Synchronous Co-Occurrence"
+    },
+    "fwk_rh3bhvdx": {
+      "collection_name": "framework_stages",
+      "id": "fwk_rh3bhvdx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "CSC Stage 3: Asset Management & Governance"
+    },
+    "fwk_sbwah14k": {
+      "collection_name": "framework_stages",
+      "id": "fwk_sbwah14k",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "LAER Stage 2: Acknowledge"
+    },
+    "fwk_semb0zhd": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_semb0zhd",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Conditional Contingency"
+    },
+    "fwk_t57pzfgj": {
+      "collection_name": "frameworks",
+      "id": "fwk_t57pzfgj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Toulmin Functional Argumentation Model"
+    },
+    "fwk_vn62htmx": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_vn62htmx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Consequences"
+    },
+    "fwk_vz54s4b8": {
+      "collection_name": "frameworks",
+      "id": "fwk_vz54s4b8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Rhetorical Structure Theory (RST)"
+    },
+    "fwk_w1v59vsm": {
+      "collection_name": "framework_stages",
+      "id": "fwk_w1v59vsm",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SCQA Stage 2: Complication"
+    },
+    "fwk_wc1k2hg4": {
+      "collection_name": "argument_schemes",
+      "id": "fwk_wc1k2hg4",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Walton Argument from Sign"
+    },
+    "fwk_wpyhzr2t": {
+      "collection_name": "argument_components",
+      "id": "fwk_wpyhzr2t",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Toulmin Epistemic Qualifier"
+    },
+    "fwk_wrppmxd4": {
+      "collection_name": "frameworks",
+      "id": "fwk_wrppmxd4",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SPIN Diagnostic Questioning"
+    },
+    "fwk_wryfdvs2": {
+      "collection_name": "frameworks",
+      "id": "fwk_wryfdvs2",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Theory Entity Coherence"
+    },
+    "fwk_wxzxzf8s": {
+      "collection_name": "framework_stages",
+      "id": "fwk_wxzxzf8s",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Stage 1: Situation"
+    },
+    "fwk_wzjxyean": {
+      "collection_name": "framework_stages",
+      "id": "fwk_wzjxyean",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Monroe Stage 4: Visualization"
+    },
+    "fwk_wzpxsxps": {
+      "collection_name": "framework_stages",
+      "id": "fwk_wzpxsxps",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "CSC Stage 4: Delivery & Activation"
+    },
+    "fwk_x41hznbn": {
+      "collection_name": "frameworks",
+      "id": "fwk_x41hznbn",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Customer Value Framework"
+    },
+    "fwk_x6z46652": {
+      "collection_name": "framework_stages",
+      "id": "fwk_x6z46652",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Sparkline Stage 2: What Could Be"
+    },
+    "fwk_x7jf9tpe": {
+      "collection_name": "framework_stages",
+      "id": "fwk_x7jf9tpe",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ABT Stage 3: Consequence (Therefore)"
+    },
+    "fwk_y6d4yf10": {
+      "collection_name": "framework_stages",
+      "id": "fwk_y6d4yf10",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SCQA Stage 4: Governing Answer"
+    },
+    "fwk_ygg808d7": {
+      "collection_name": "frameworks",
+      "id": "fwk_ygg808d7",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Value Discovery & Deal Framing"
+    },
+    "fwk_zhc7x4pn": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_zhc7x4pn",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Unit-Sized Governing Assertion"
+    },
+    "fwk_zzre9hhs": {
+      "collection_name": "framework_stages",
+      "id": "fwk_zzre9hhs",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SOAR Value Discovery & Deal Framing Stage 1: Situation"
+    },
+    "rub_gmppxkbt": {
       "collection_name": "rubrics",
-      "id": "coe:C09505",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+      "id": "rub_gmppxkbt",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Plain-Language & Claim-Compliant Editorial Rubric"
     },
-    "coe:C09601": {
-      "collection_name": "diagnostic_detectors",
-      "id": "coe:C09601",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Topic-Label Headline & Buried Lead Detector"
+    "rub_j1f53rp5": {
+      "collection_name": "rubrics",
+      "id": "rub_j1f53rp5",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Buyer Discovery & Objection Handling Roleplay Rubric"
     },
-    "coe:C09602": {
-      "collection_name": "diagnostic_detectors",
-      "id": "coe:C09602",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "AI Cliché & Empty Superlative Detector"
+    "rub_qbrm2kat": {
+      "collection_name": "rubrics",
+      "id": "rub_qbrm2kat",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Executive Evangelism Slide Deck Rubric"
     },
-    "coe:C09603": {
-      "collection_name": "diagnostic_detectors",
-      "id": "coe:C09603",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+    "rub_w52nhch6": {
+      "collection_name": "rubrics",
+      "id": "rub_w52nhch6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Live Technical Product Demonstration Rubric"
+    },
+    "rub_yx84xmh6": {
+      "collection_name": "rubrics",
+      "id": "rub_yx84xmh6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Spoken Enablement Narration Script Rubric"
+    },
+    "sig:agentless_passive_cluster": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:agentless_passive_cluster",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Agentless Passive Voice Cluster Detector"
     },
-    "coe:C09604": {
-      "collection_name": "diagnostic_detectors",
-      "id": "coe:C09604",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Zombie Nominalisation Drag Detector"
+    "sig:ai_cliche_superlative": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:ai_cliche_superlative",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "AI Cliché & Empty Superlative Detector"
     },
-    "coe:C09605": {
-      "collection_name": "diagnostic_detectors",
-      "id": "coe:C09605",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+    "sig:gesture_box_drift_unanchored_stroke": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:gesture_box_drift_unanchored_stroke",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Gesture Box Drift & Unanchored Stroke Detector"
+    },
+    "sig:patronising_minimiser_idiom": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:patronising_minimiser_idiom",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Patronising Minimiser & Idiom Barrier Detector"
     },
-    "coe:C09606": {
-      "collection_name": "diagnostic_detectors",
-      "id": "coe:C09606",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-      "label": "Throat-Clearing Opening & Agenda Bloat Detector"
-    },
-    "coe:C09607": {
-      "collection_name": "diagnostic_detectors",
-      "id": "coe:C09607",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+    "sig:spoken_breath_trap_nested_clause": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:spoken_breath_trap_nested_clause",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Spoken Breath-Trap & Nested Clause Detector"
     },
-    "coe:C09608": {
-      "collection_name": "diagnostic_detectors",
-      "id": "coe:C09608",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
+    "sig:teleprompter_cadence_lock": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:teleprompter_cadence_lock",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Eye-Script & Teleprompter Cadence Lock Detector"
+    },
+    "sig:throat_clearing_opening": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:throat_clearing_opening",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Throat-Clearing Opening & Agenda Bloat Detector"
+    },
+    "sig:topic_label_buried_lead": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:topic_label_buried_lead",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Topic-Label Headline & Buried Lead Detector"
+    },
+    "sig:wall_of_bullets_slide_overload": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:wall_of_bullets_slide_overload",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Wall-of-Bullets Slide Overload Detector"
+    },
+    "sig:zombie_nominalisation_drag": {
+      "collection_name": "diagnostic_signals",
+      "id": "sig:zombie_nominalisation_drag",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Zombie Nominalisation Drag Detector"
     }
   },
   "native_frameworks": {
     "classical_rhetoric": {
       "curie_to_native": {
-        "coe:C06007": [
+        "fwk_8dpes96s": [
           "ethos",
           "logos",
           "pathos"
@@ -493,18 +793,18 @@
       ],
       "native_to_curie": {
         "ethos": {
-          "curie": "coe:C06007",
-          "label": "Aristotelian Rhetorical Proofs",
+          "curie": "fwk_8dpes96s",
+          "label": "Aristotelian Rhetorical Proofs & Tactical Moves",
           "relationship": "broader"
         },
         "logos": {
-          "curie": "coe:C06007",
-          "label": "Aristotelian Rhetorical Proofs",
+          "curie": "fwk_8dpes96s",
+          "label": "Aristotelian Rhetorical Proofs & Tactical Moves",
           "relationship": "broader"
         },
         "pathos": {
-          "curie": "coe:C06007",
-          "label": "Aristotelian Rhetorical Proofs",
+          "curie": "fwk_8dpes96s",
+          "label": "Aristotelian Rhetorical Proofs & Tactical Moves",
           "relationship": "broader"
         }
       },
@@ -512,7 +812,7 @@
     },
     "dung": {
       "curie_to_native": {
-        "coe:C06106": [
+        "fwk_h3anbxta": [
           "attacks"
         ]
       },
@@ -522,7 +822,7 @@
       ],
       "native_to_curie": {
         "attacks": {
-          "curie": "coe:C06106",
+          "curie": "fwk_h3anbxta",
           "label": "Toulmin Rebuttal & Boundary Exception",
           "relationship": "broader"
         }
@@ -533,7 +833,7 @@
     },
     "ibis": {
       "curie_to_native": {
-        "coe:C06111": [
+        "fwk_m2z05128": [
           "argument",
           "issue",
           "objects_to",
@@ -557,33 +857,33 @@
       ],
       "native_to_curie": {
         "argument": {
-          "curie": "coe:C06111",
-          "label": "IBIS Issue-Position-Argument Deliberation",
+          "curie": "fwk_m2z05128",
+          "label": "Issue-Based Information System (IBIS) Deliberation",
           "relationship": "broader"
         },
         "issue": {
-          "curie": "coe:C06111",
-          "label": "IBIS Issue-Position-Argument Deliberation",
+          "curie": "fwk_m2z05128",
+          "label": "Issue-Based Information System (IBIS) Deliberation",
           "relationship": "broader"
         },
         "objects_to": {
-          "curie": "coe:C06111",
-          "label": "IBIS Issue-Position-Argument Deliberation",
+          "curie": "fwk_m2z05128",
+          "label": "Issue-Based Information System (IBIS) Deliberation",
           "relationship": "broader"
         },
         "position": {
-          "curie": "coe:C06111",
-          "label": "IBIS Issue-Position-Argument Deliberation",
+          "curie": "fwk_m2z05128",
+          "label": "Issue-Based Information System (IBIS) Deliberation",
           "relationship": "broader"
         },
         "responds_to": {
-          "curie": "coe:C06111",
-          "label": "IBIS Issue-Position-Argument Deliberation",
+          "curie": "fwk_m2z05128",
+          "label": "Issue-Based Information System (IBIS) Deliberation",
           "relationship": "broader"
         },
         "supports": {
-          "curie": "coe:C06111",
-          "label": "IBIS Issue-Position-Argument Deliberation",
+          "curie": "fwk_m2z05128",
+          "label": "Issue-Based Information System (IBIS) Deliberation",
           "relationship": "broader"
         }
       },
@@ -597,50 +897,50 @@
     },
     "pdtb": {
       "curie_to_native": {
-        "coe:C06121": [
+        "fwk_0t8z5nqa": [
           "Temporal.Asynchronous.Precedence",
           "Temporal.Asynchronous.Succession"
         ],
-        "coe:C06122": [
-          "Temporal.Synchronous"
-        ],
-        "coe:C06123": [
+        "fwk_1smby2jd": [
           "Contingency.Cause.NegResult",
           "Contingency.Cause.Reason",
           "Contingency.Cause.Result"
         ],
-        "coe:C06124": [
+        "fwk_cc5nhjyb": [
+          "Expansion.Level-of-detail.Arg1-as-detail",
+          "Expansion.Level-of-detail.Arg2-as-detail"
+        ],
+        "fwk_cw314xew": [
+          "Expansion.Instantiation.Arg1-as-instance",
+          "Expansion.Instantiation.Arg2-as-instance"
+        ],
+        "fwk_gssj2nh9": [
+          "Expansion.Equivalence"
+        ],
+        "fwk_j1gctaht": [
+          "Comparison.Contrast"
+        ],
+        "fwk_k9y9yyp5": [
           "Contingency.Cause+Belief.Reason+Belief",
           "Contingency.Cause+Belief.Result+Belief",
           "Contingency.Cause+SpeechAct.Reason+SpeechAct",
           "Contingency.Cause+SpeechAct.Result+SpeechAct"
         ],
-        "coe:C06125": [
+        "fwk_kz4am3vg": [
+          "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct",
+          "Comparison.Concession.Arg1-as-denier",
+          "Comparison.Concession.Arg2-as-denier"
+        ],
+        "fwk_r8psfwmh": [
+          "Temporal.Synchronous"
+        ],
+        "fwk_semb0zhd": [
           "Contingency.Condition+SpeechAct",
           "Contingency.Condition.Arg1-as-cond",
           "Contingency.Condition.Arg2-as-cond",
           "Contingency.Negative-condition+SpeechAct",
           "Contingency.Negative-condition.Arg1-as-negCond",
           "Contingency.Negative-condition.Arg2-as-negCond"
-        ],
-        "coe:C06126": [
-          "Comparison.Contrast"
-        ],
-        "coe:C06127": [
-          "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct",
-          "Comparison.Concession.Arg1-as-denier",
-          "Comparison.Concession.Arg2-as-denier"
-        ],
-        "coe:C06128": [
-          "Expansion.Instantiation.Arg1-as-instance",
-          "Expansion.Instantiation.Arg2-as-instance"
-        ],
-        "coe:C06129": [
-          "Expansion.Level-of-detail.Arg1-as-detail",
-          "Expansion.Level-of-detail.Arg2-as-detail"
-        ],
-        "coe:C06130": [
-          "Expansion.Equivalence"
         ]
       },
       "declared_inventory": [
@@ -683,127 +983,127 @@
       ],
       "native_to_curie": {
         "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct": {
-          "curie": "coe:C06127",
+          "curie": "fwk_kz4am3vg",
           "label": "Concessive Counter-Expectation",
           "relationship": "broader"
         },
         "Comparison.Concession.Arg1-as-denier": {
-          "curie": "coe:C06127",
+          "curie": "fwk_kz4am3vg",
           "label": "Concessive Counter-Expectation",
           "relationship": "broader"
         },
         "Comparison.Concession.Arg2-as-denier": {
-          "curie": "coe:C06127",
+          "curie": "fwk_kz4am3vg",
           "label": "Concessive Counter-Expectation",
           "relationship": "broader"
         },
         "Comparison.Contrast": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "exact"
         },
         "Contingency.Cause+Belief.Reason+Belief": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "Contingency.Cause+Belief.Result+Belief": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "Contingency.Cause+SpeechAct.Reason+SpeechAct": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "Contingency.Cause+SpeechAct.Result+SpeechAct": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "Contingency.Cause.NegResult": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "Contingency.Cause.Reason": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "Contingency.Cause.Result": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "exact"
         },
         "Contingency.Condition+SpeechAct": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Condition.Arg1-as-cond": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Condition.Arg2-as-cond": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Negative-condition+SpeechAct": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Negative-condition.Arg1-as-negCond": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Negative-condition.Arg2-as-negCond": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Expansion.Equivalence": {
-          "curie": "coe:C06130",
+          "curie": "fwk_gssj2nh9",
           "label": "Summary & Synthesis Restatement",
           "relationship": "broader"
         },
         "Expansion.Instantiation.Arg1-as-instance": {
-          "curie": "coe:C06128",
+          "curie": "fwk_cw314xew",
           "label": "Concrete Instantiation",
           "relationship": "broader"
         },
         "Expansion.Instantiation.Arg2-as-instance": {
-          "curie": "coe:C06128",
+          "curie": "fwk_cw314xew",
           "label": "Concrete Instantiation",
           "relationship": "broader"
         },
         "Expansion.Level-of-detail.Arg1-as-detail": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "Expansion.Level-of-detail.Arg2-as-detail": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "Temporal.Asynchronous.Precedence": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "exact"
         },
         "Temporal.Asynchronous.Succession": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "broader"
         },
         "Temporal.Synchronous": {
-          "curie": "coe:C06122",
+          "curie": "fwk_r8psfwmh",
           "label": "Temporal Synchronous Co-Occurrence",
           "relationship": "exact"
         }
@@ -836,23 +1136,23 @@
     },
     "toulmin": {
       "curie_to_native": {
-        "coe:C06101": [
+        "fwk_02y25q31": [
           "claim"
         ],
-        "coe:C06102": [
+        "fwk_7et9qfsf": [
           "grounds"
         ],
-        "coe:C06103": [
+        "fwk_c6w20smg": [
           "warrant"
         ],
-        "coe:C06104": [
+        "fwk_fqemdz0y": [
           "backing"
         ],
-        "coe:C06105": [
-          "qualifier"
-        ],
-        "coe:C06106": [
+        "fwk_h3anbxta": [
           "rebuttal"
+        ],
+        "fwk_wpyhzr2t": [
+          "qualifier"
         ]
       },
       "declared_inventory": [
@@ -865,32 +1165,32 @@
       ],
       "native_to_curie": {
         "backing": {
-          "curie": "coe:C06104",
+          "curie": "fwk_fqemdz0y",
           "label": "Toulmin Backing",
           "relationship": "exact"
         },
         "claim": {
-          "curie": "coe:C06101",
+          "curie": "fwk_02y25q31",
           "label": "Toulmin Governing Claim",
           "relationship": "exact"
         },
         "grounds": {
-          "curie": "coe:C06102",
+          "curie": "fwk_7et9qfsf",
           "label": "Toulmin Empirical Grounds (Data)",
           "relationship": "exact"
         },
         "qualifier": {
-          "curie": "coe:C06105",
+          "curie": "fwk_wpyhzr2t",
           "label": "Toulmin Epistemic Qualifier",
           "relationship": "exact"
         },
         "rebuttal": {
-          "curie": "coe:C06106",
+          "curie": "fwk_h3anbxta",
           "label": "Toulmin Rebuttal & Boundary Exception",
           "relationship": "exact"
         },
         "warrant": {
-          "curie": "coe:C06103",
+          "curie": "fwk_c6w20smg",
           "label": "Toulmin Warrant",
           "relationship": "exact"
         }
@@ -899,30 +1199,41 @@
     },
     "walton": {
       "curie_to_native": {
-        "coe:C06107": [
-          "consequences",
-          "practical_reasoning"
+        "fwk_1hat8xt8": [
+          "position_to_know"
         ],
-        "coe:C06108": [
+        "fwk_1tn6a34h": [
           "cause_to_effect"
         ],
-        "coe:C06109": [
+        "fwk_4c5za7jp": [
+          "example"
+        ],
+        "fwk_60kdx4ej": [
           "analogy"
         ],
-        "coe:C06110": [
-          "sign"
+        "fwk_98nmptad": [
+          "slippery_slope"
         ],
-        "coe:C06112": [
-          "expert_opinion"
-        ],
-        "coe:C06113": [
-          "popular_opinion"
-        ],
-        "coe:C06114": [
+        "fwk_a1dj3v4g": [
           "verbal_classification"
         ],
-        "coe:C06115": [
+        "fwk_gzyfyhr4": [
+          "expert_opinion"
+        ],
+        "fwk_kajr8ckb": [
+          "practical_reasoning"
+        ],
+        "fwk_nr4kr99a": [
           "ad_hominem"
+        ],
+        "fwk_p90w1q9y": [
+          "popular_opinion"
+        ],
+        "fwk_vn62htmx": [
+          "consequences"
+        ],
+        "fwk_wc1k2hg4": [
+          "sign"
         ]
       },
       "declared_inventory": [
@@ -941,78 +1252,89 @@
       ],
       "native_to_curie": {
         "ad_hominem": {
-          "curie": "coe:C06115",
-          "label": "Walton Circumstantial Ethos & Bias Challenge",
-          "relationship": "broader"
+          "curie": "fwk_nr4kr99a",
+          "label": "Walton Argument Against the Person",
+          "relationship": "exact"
         },
         "analogy": {
-          "curie": "coe:C06109",
-          "label": "Walton Argument from Structural Analogy",
+          "curie": "fwk_60kdx4ej",
+          "label": "Walton Argument from Analogy",
           "relationship": "exact"
         },
         "cause_to_effect": {
-          "curie": "coe:C06108",
+          "curie": "fwk_1tn6a34h",
           "label": "Walton Argument from Cause to Effect",
           "relationship": "exact"
         },
         "consequences": {
-          "curie": "coe:C06107",
-          "label": "Walton Argument from Pragmatic Consequences",
+          "curie": "fwk_vn62htmx",
+          "label": "Walton Argument from Consequences",
+          "relationship": "exact"
+        },
+        "example": {
+          "curie": "fwk_4c5za7jp",
+          "label": "Walton Argument from Example",
           "relationship": "exact"
         },
         "expert_opinion": {
-          "curie": "coe:C06112",
+          "curie": "fwk_gzyfyhr4",
           "label": "Walton Argument from Expert Opinion",
           "relationship": "exact"
         },
         "popular_opinion": {
-          "curie": "coe:C06113",
-          "label": "Walton Argument from Popular Practice",
-          "relationship": "broader"
+          "curie": "fwk_p90w1q9y",
+          "label": "Walton Argument from Popular Opinion",
+          "relationship": "exact"
+        },
+        "position_to_know": {
+          "curie": "fwk_1hat8xt8",
+          "label": "Walton Argument from Position to Know",
+          "relationship": "exact"
         },
         "practical_reasoning": {
-          "curie": "coe:C06107",
-          "label": "Walton Argument from Pragmatic Consequences",
-          "relationship": "broader"
+          "curie": "fwk_kajr8ckb",
+          "label": "Walton Practical Reasoning",
+          "relationship": "exact"
         },
         "sign": {
-          "curie": "coe:C06110",
-          "label": "Walton Argument from Verifiable Evidence & Sign",
+          "curie": "fwk_wc1k2hg4",
+          "label": "Walton Argument from Sign",
+          "relationship": "exact"
+        },
+        "slippery_slope": {
+          "curie": "fwk_98nmptad",
+          "label": "Walton Slippery Slope Argument",
           "relationship": "exact"
         },
         "verbal_classification": {
-          "curie": "coe:C06114",
+          "curie": "fwk_a1dj3v4g",
           "label": "Walton Argument from Verbal Classification",
           "relationship": "exact"
         }
       },
-      "unmapped_native_values": [
-        "position_to_know",
-        "example",
-        "slippery_slope"
-      ]
+      "unmapped_native_values": []
     }
   },
   "observed_vocabularies": {
     "gum_erst_groups": {
       "curie_to_native": {
-        "coe:C06123": [
+        "fwk_1smby2jd": [
           "causal"
         ],
-        "coe:C06124": [
-          "explanation"
-        ],
-        "coe:C06125": [
-          "contingency"
-        ],
-        "coe:C06126": [
-          "adversative"
-        ],
-        "coe:C06129": [
+        "fwk_cc5nhjyb": [
           "elaboration"
         ],
-        "coe:C06130": [
+        "fwk_gssj2nh9": [
           "restatement"
+        ],
+        "fwk_j1gctaht": [
+          "adversative"
+        ],
+        "fwk_k9y9yyp5": [
+          "explanation"
+        ],
+        "fwk_semb0zhd": [
+          "contingency"
         ]
       },
       "declared_inventory": [
@@ -1035,32 +1357,32 @@
       "matching": "case_insensitive_label",
       "native_to_curie": {
         "adversative": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "broader"
         },
         "causal": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "exact"
         },
         "contingency": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "exact"
         },
         "elaboration": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "exact"
         },
         "explanation": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "exact"
         },
         "restatement": {
-          "curie": "coe:C06130",
+          "curie": "fwk_gssj2nh9",
           "label": "Summary & Synthesis Restatement",
           "relationship": "exact"
         }
@@ -1079,34 +1401,34 @@
     },
     "gum_erst_relations": {
       "curie_to_native": {
-        "coe:C06121": [
+        "fwk_0t8z5nqa": [
           "joint-sequence"
         ],
-        "coe:C06123": [
+        "fwk_1smby2jd": [
           "causal-cause",
           "causal-result"
         ],
-        "coe:C06124": [
-          "explanation-evidence",
-          "explanation-justify"
-        ],
-        "coe:C06125": [
-          "contingency-condition"
-        ],
-        "coe:C06126": [
-          "adversative-antithesis",
-          "adversative-contrast"
-        ],
-        "coe:C06127": [
-          "adversative-concession"
-        ],
-        "coe:C06129": [
+        "fwk_cc5nhjyb": [
           "elaboration-additional",
           "elaboration-attribute"
         ],
-        "coe:C06130": [
+        "fwk_gssj2nh9": [
           "restatement-partial",
           "restatement-repetition"
+        ],
+        "fwk_j1gctaht": [
+          "adversative-antithesis",
+          "adversative-contrast"
+        ],
+        "fwk_k9y9yyp5": [
+          "explanation-evidence",
+          "explanation-justify"
+        ],
+        "fwk_kz4am3vg": [
+          "adversative-concession"
+        ],
+        "fwk_semb0zhd": [
+          "contingency-condition"
         ]
       },
       "declared_inventory": [
@@ -1146,67 +1468,67 @@
       "matching": "case_insensitive_label",
       "native_to_curie": {
         "adversative-antithesis": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "exact"
         },
         "adversative-concession": {
-          "curie": "coe:C06127",
+          "curie": "fwk_kz4am3vg",
           "label": "Concessive Counter-Expectation",
           "relationship": "exact"
         },
         "adversative-contrast": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "exact"
         },
         "causal-cause": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "causal-result": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "contingency-condition": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "exact"
         },
         "elaboration-additional": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "elaboration-attribute": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "explanation-evidence": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "exact"
         },
         "explanation-justify": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "joint-sequence": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "exact"
         },
         "restatement-partial": {
-          "curie": "coe:C06130",
+          "curie": "fwk_gssj2nh9",
           "label": "Summary & Synthesis Restatement",
           "relationship": "broader"
         },
         "restatement-repetition": {
-          "curie": "coe:C06130",
+          "curie": "fwk_gssj2nh9",
           "label": "Summary & Synthesis Restatement",
           "relationship": "broader"
         }
@@ -1235,50 +1557,50 @@
     },
     "pdtb3_senses": {
       "curie_to_native": {
-        "coe:C06121": [
+        "fwk_0t8z5nqa": [
           "Temporal.Asynchronous.Precedence",
           "Temporal.Asynchronous.Succession"
         ],
-        "coe:C06122": [
-          "Temporal.Synchronous"
-        ],
-        "coe:C06123": [
+        "fwk_1smby2jd": [
           "Contingency.Cause.NegResult",
           "Contingency.Cause.Reason",
           "Contingency.Cause.Result"
         ],
-        "coe:C06124": [
+        "fwk_cc5nhjyb": [
+          "Expansion.Level-of-detail.Arg1-as-detail",
+          "Expansion.Level-of-detail.Arg2-as-detail"
+        ],
+        "fwk_cw314xew": [
+          "Expansion.Instantiation.Arg1-as-instance",
+          "Expansion.Instantiation.Arg2-as-instance"
+        ],
+        "fwk_gssj2nh9": [
+          "Expansion.Equivalence"
+        ],
+        "fwk_j1gctaht": [
+          "Comparison.Contrast"
+        ],
+        "fwk_k9y9yyp5": [
           "Contingency.Cause+Belief.Reason+Belief",
           "Contingency.Cause+Belief.Result+Belief",
           "Contingency.Cause+SpeechAct.Reason+SpeechAct",
           "Contingency.Cause+SpeechAct.Result+SpeechAct"
         ],
-        "coe:C06125": [
+        "fwk_kz4am3vg": [
+          "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct",
+          "Comparison.Concession.Arg1-as-denier",
+          "Comparison.Concession.Arg2-as-denier"
+        ],
+        "fwk_r8psfwmh": [
+          "Temporal.Synchronous"
+        ],
+        "fwk_semb0zhd": [
           "Contingency.Condition+SpeechAct",
           "Contingency.Condition.Arg1-as-cond",
           "Contingency.Condition.Arg2-as-cond",
           "Contingency.Negative-condition+SpeechAct",
           "Contingency.Negative-condition.Arg1-as-negCond",
           "Contingency.Negative-condition.Arg2-as-negCond"
-        ],
-        "coe:C06126": [
-          "Comparison.Contrast"
-        ],
-        "coe:C06127": [
-          "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct",
-          "Comparison.Concession.Arg1-as-denier",
-          "Comparison.Concession.Arg2-as-denier"
-        ],
-        "coe:C06128": [
-          "Expansion.Instantiation.Arg1-as-instance",
-          "Expansion.Instantiation.Arg2-as-instance"
-        ],
-        "coe:C06129": [
-          "Expansion.Level-of-detail.Arg1-as-detail",
-          "Expansion.Level-of-detail.Arg2-as-detail"
-        ],
-        "coe:C06130": [
-          "Expansion.Equivalence"
         ]
       },
       "declared_inventory": [
@@ -1322,127 +1644,127 @@
       "matching": "exact_key",
       "native_to_curie": {
         "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct": {
-          "curie": "coe:C06127",
+          "curie": "fwk_kz4am3vg",
           "label": "Concessive Counter-Expectation",
           "relationship": "broader"
         },
         "Comparison.Concession.Arg1-as-denier": {
-          "curie": "coe:C06127",
+          "curie": "fwk_kz4am3vg",
           "label": "Concessive Counter-Expectation",
           "relationship": "broader"
         },
         "Comparison.Concession.Arg2-as-denier": {
-          "curie": "coe:C06127",
+          "curie": "fwk_kz4am3vg",
           "label": "Concessive Counter-Expectation",
           "relationship": "broader"
         },
         "Comparison.Contrast": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "exact"
         },
         "Contingency.Cause+Belief.Reason+Belief": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "Contingency.Cause+Belief.Result+Belief": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "Contingency.Cause+SpeechAct.Reason+SpeechAct": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "Contingency.Cause+SpeechAct.Result+SpeechAct": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "Contingency.Cause.NegResult": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "Contingency.Cause.Reason": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "Contingency.Cause.Result": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "exact"
         },
         "Contingency.Condition+SpeechAct": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Condition.Arg1-as-cond": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Condition.Arg2-as-cond": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Negative-condition+SpeechAct": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Negative-condition.Arg1-as-negCond": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Contingency.Negative-condition.Arg2-as-negCond": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "Expansion.Equivalence": {
-          "curie": "coe:C06130",
+          "curie": "fwk_gssj2nh9",
           "label": "Summary & Synthesis Restatement",
           "relationship": "broader"
         },
         "Expansion.Instantiation.Arg1-as-instance": {
-          "curie": "coe:C06128",
+          "curie": "fwk_cw314xew",
           "label": "Concrete Instantiation",
           "relationship": "broader"
         },
         "Expansion.Instantiation.Arg2-as-instance": {
-          "curie": "coe:C06128",
+          "curie": "fwk_cw314xew",
           "label": "Concrete Instantiation",
           "relationship": "broader"
         },
         "Expansion.Level-of-detail.Arg1-as-detail": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "Expansion.Level-of-detail.Arg2-as-detail": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "Temporal.Asynchronous.Precedence": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "exact"
         },
         "Temporal.Asynchronous.Succession": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "broader"
         },
         "Temporal.Synchronous": {
-          "curie": "coe:C06122",
+          "curie": "fwk_r8psfwmh",
           "label": "Temporal Synchronous Co-Occurrence",
           "relationship": "exact"
         }
@@ -1463,27 +1785,27 @@
     },
     "rst_dt_coarse": {
       "curie_to_native": {
-        "coe:C06121": [
+        "fwk_0t8z5nqa": [
           "temporal"
         ],
-        "coe:C06123": [
+        "fwk_1smby2jd": [
           "cause"
         ],
-        "coe:C06124": [
-          "explanation"
+        "fwk_cc5nhjyb": [
+          "elaboration"
         ],
-        "coe:C06125": [
-          "condition"
+        "fwk_gssj2nh9": [
+          "summary"
         ],
-        "coe:C06126": [
+        "fwk_j1gctaht": [
           "comparison",
           "contrast"
         ],
-        "coe:C06129": [
-          "elaboration"
+        "fwk_k9y9yyp5": [
+          "explanation"
         ],
-        "coe:C06130": [
-          "summary"
+        "fwk_semb0zhd": [
+          "condition"
         ]
       },
       "declared_inventory": [
@@ -1509,42 +1831,42 @@
       "matching": "rst_dt_coarse_group",
       "native_to_curie": {
         "cause": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "exact"
         },
         "comparison": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "broader"
         },
         "condition": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "exact"
         },
         "contrast": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "exact"
         },
         "elaboration": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "exact"
         },
         "explanation": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "exact"
         },
         "summary": {
-          "curie": "coe:C06130",
+          "curie": "fwk_gssj2nh9",
           "label": "Summary & Synthesis Restatement",
           "relationship": "exact"
         },
         "temporal": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "broader"
         }
@@ -1564,44 +1886,19 @@
     },
     "rst_dt_relations": {
       "curie_to_native": {
-        "coe:C06121": [
+        "fwk_0t8z5nqa": [
           "inverted-sequence",
           "sequence",
           "temporal-after",
           "temporal-before"
         ],
-        "coe:C06122": [
-          "temporal-same-time"
-        ],
-        "coe:C06123": [
+        "fwk_1smby2jd": [
           "cause",
           "cause-result",
           "consequence",
           "result"
         ],
-        "coe:C06124": [
-          "evidence",
-          "explanation-argumentative",
-          "reason"
-        ],
-        "coe:C06125": [
-          "condition",
-          "contingency",
-          "hypothetical",
-          "otherwise"
-        ],
-        "coe:C06126": [
-          "antithesis",
-          "comparison",
-          "contrast"
-        ],
-        "coe:C06127": [
-          "concession"
-        ],
-        "coe:C06128": [
-          "example"
-        ],
-        "coe:C06129": [
+        "fwk_cc5nhjyb": [
           "definition",
           "elaboration-additional",
           "elaboration-general-specific",
@@ -1610,9 +1907,34 @@
           "elaboration-process-step",
           "elaboration-set-member"
         ],
-        "coe:C06130": [
+        "fwk_cw314xew": [
+          "example"
+        ],
+        "fwk_gssj2nh9": [
           "restatement",
           "summary"
+        ],
+        "fwk_j1gctaht": [
+          "antithesis",
+          "comparison",
+          "contrast"
+        ],
+        "fwk_k9y9yyp5": [
+          "evidence",
+          "explanation-argumentative",
+          "reason"
+        ],
+        "fwk_kz4am3vg": [
+          "concession"
+        ],
+        "fwk_r8psfwmh": [
+          "temporal-same-time"
+        ],
+        "fwk_semb0zhd": [
+          "condition",
+          "contingency",
+          "hypothetical",
+          "otherwise"
         ]
       },
       "declared_inventory": [
@@ -1677,152 +1999,152 @@
       "matching": "rst_dt_corpus_label",
       "native_to_curie": {
         "antithesis": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "exact"
         },
         "cause": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "cause-result": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "exact"
         },
         "comparison": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "broader"
         },
         "concession": {
-          "curie": "coe:C06127",
+          "curie": "fwk_kz4am3vg",
           "label": "Concessive Counter-Expectation",
           "relationship": "exact"
         },
         "condition": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "exact"
         },
         "consequence": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "contingency": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "contrast": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "exact"
         },
         "definition": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "elaboration-additional": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "elaboration-general-specific": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "elaboration-object-attribute": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "elaboration-part-whole": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "elaboration-process-step": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "elaboration-set-member": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "broader"
         },
         "evidence": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "exact"
         },
         "example": {
-          "curie": "coe:C06128",
+          "curie": "fwk_cw314xew",
           "label": "Concrete Instantiation",
           "relationship": "exact"
         },
         "explanation-argumentative": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "hypothetical": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "inverted-sequence": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "broader"
         },
         "otherwise": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "broader"
         },
         "reason": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "broader"
         },
         "restatement": {
-          "curie": "coe:C06130",
+          "curie": "fwk_gssj2nh9",
           "label": "Summary & Synthesis Restatement",
           "relationship": "exact"
         },
         "result": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "broader"
         },
         "sequence": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "exact"
         },
         "summary": {
-          "curie": "coe:C06130",
+          "curie": "fwk_gssj2nh9",
           "label": "Summary & Synthesis Restatement",
           "relationship": "exact"
         },
         "temporal-after": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "broader"
         },
         "temporal-before": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "exact"
         },
         "temporal-same-time": {
-          "curie": "coe:C06122",
+          "curie": "fwk_r8psfwmh",
           "label": "Temporal Synchronous Co-Occurrence",
           "relationship": "exact"
         }
@@ -1859,23 +2181,23 @@
     },
     "sdrt_relations": {
       "curie_to_native": {
-        "coe:C06121": [
+        "fwk_0t8z5nqa": [
           "narration"
         ],
-        "coe:C06123": [
+        "fwk_1smby2jd": [
           "result"
         ],
-        "coe:C06124": [
-          "explanation"
+        "fwk_cc5nhjyb": [
+          "elaboration"
         ],
-        "coe:C06125": [
-          "consequence"
-        ],
-        "coe:C06126": [
+        "fwk_j1gctaht": [
           "contrast"
         ],
-        "coe:C06129": [
-          "elaboration"
+        "fwk_k9y9yyp5": [
+          "explanation"
+        ],
+        "fwk_semb0zhd": [
+          "consequence"
         ]
       },
       "declared_inventory": [
@@ -1889,32 +2211,32 @@
       "matching": "case_insensitive_label",
       "native_to_curie": {
         "consequence": {
-          "curie": "coe:C06125",
+          "curie": "fwk_semb0zhd",
           "label": "Conditional Contingency",
           "relationship": "exact"
         },
         "contrast": {
-          "curie": "coe:C06126",
+          "curie": "fwk_j1gctaht",
           "label": "Antithesis & Direct Contrast",
           "relationship": "exact"
         },
         "elaboration": {
-          "curie": "coe:C06129",
+          "curie": "fwk_cc5nhjyb",
           "label": "Hierarchical Elaboration",
           "relationship": "exact"
         },
         "explanation": {
-          "curie": "coe:C06124",
+          "curie": "fwk_k9y9yyp5",
           "label": "Pragmatic Evidence & Justification",
           "relationship": "exact"
         },
         "narration": {
-          "curie": "coe:C06121",
+          "curie": "fwk_0t8z5nqa",
           "label": "Temporal Asynchronous Precedence",
           "relationship": "broader"
         },
         "result": {
-          "curie": "coe:C06123",
+          "curie": "fwk_1smby2jd",
           "label": "Causal Result & Consequence",
           "relationship": "exact"
         }
@@ -1929,7 +2251,7 @@
       "unmapped_native_values": []
     }
   },
-  "scheme": "https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-  "source": "../Central_Configs/dist/build/central.sqlite",
-  "source_sha256": "f3db32a9045fa017f0c58c9799fd70235ff4b2c2e901b012dc5478a65cb98850"
+  "scheme": "https://steve-allison.github.io/Central_Configs/v6",
+  "source": "../Central_Configs/dist/central.sqlite",
+  "source_sha256": "c4d31176056d9f96f42e94d260b68d31e9dc72e48ceb6f5b27a09270c0ffc92d"
 }

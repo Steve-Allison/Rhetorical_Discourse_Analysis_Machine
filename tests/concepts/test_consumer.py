@@ -19,7 +19,7 @@ def test_consumer_reads_json_and_jsonl_and_selects_identifier(tmp_path: Path) ->
         path = tmp_path / name
         path.write_bytes(payload)
         assert tuple(records(path))
-        run = subprocess.run([sys.executable, "examples/concept_passages.py", str(path), "coe:C01014"],
+        run = subprocess.run([sys.executable, "examples/concept_passages.py", str(path), "ent_9gnz5kne"],
                              capture_output=True, text=True, check=False)
         assert run.returncode == 0, run.stderr
         assert '"quote": "Adobe Experience Manager"' in run.stdout

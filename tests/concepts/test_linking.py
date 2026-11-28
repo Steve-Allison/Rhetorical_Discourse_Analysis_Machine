@@ -23,10 +23,10 @@ from tools.compile_concept_index import compile_distribution
 def make_index(*labels: str) -> ConceptIndex:
     resources = tuple(
         SemanticResource(
-            curie=f"coe:C{90001 + i:05d}",
+            curie=f"ent_{90000001 + i:08d}",
             pref_label=f"{label} ({i})",
             definition=label,
-            collection_name="offerings",
+            collection_name="offering",
             status="active",
         )
         for i, label in enumerate(labels)
@@ -35,20 +35,20 @@ def make_index(*labels: str) -> ConceptIndex:
         LexicalEntry(
             curie=resource.curie,
             pref_label=resource.pref_label,
-            collection_name="offerings",
+            collection_name="offering",
             surface=labels[i],
             match_policy="unambiguous",
         )
         for i, resource in enumerate(resources)
     )
     projection = IndexProjection(
-        distribution_id="https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-        version="5.0.0",
-        domains=("offerings",),
+        distribution_id="https://steve-allison.github.io/Central_Configs/v6",
+        version="6.0.0",
+        domains=("offering",),
         resources=resources,
         entries=entries,
     )
-    return ConceptIndex(projection=projection, domains=("offerings",))
+    return ConceptIndex(projection=projection, domains=("offering",))
 
 
 def _inventory(text: str) -> ContentInventory:
@@ -63,56 +63,56 @@ def test_real_packaged_central_and_repeated_evidence() -> None:
     mentions = [m for m in result.mentions if m.quote == "Adobe Analytics"]
     assert [(m.start, m.end) for m in mentions] == [(0, 15), (17, 32)]
     assert len({m.occurrence_id for m in mentions}) == 2
-    assert mentions[0].curie == "coe:C01007"
-    assert mentions[0].candidate_curies == ("coe:C01007",)
+    assert mentions[0].curie == "ent_qk65xz9v"
+    assert mentions[0].candidate_curies == ("ent_qk65xz9v",)
     assert mentions[0].ambiguous is False
     by_quote = {m.quote: m for m in result.mentions}
-    assert by_quote["AEM"].curie == "coe:C01014"
+    assert by_quote["AEM"].curie == "ent_9gnz5kne"
     assert by_quote["AEM"].candidates[0].reasons[0].match_policy == "context_anchored"
-    assert by_quote["RTCDP"].curie == "coe:C01004"
+    assert by_quote["RTCDP"].curie == "ent_raqqe39v"
     assert by_quote["RTCDP"].candidates[0].reasons[0].match_policy == "case_exact"
     assert "rtcdp" not in by_quote, "case_exact acronyms match case-sensitively by default"
-    assert by_quote["Photoshop"].curie == "coe:C01111"
+    assert by_quote["Photoshop"].curie == "ent_kgwn3bc8"
     assert ConceptLinkResult.model_validate_json(result.model_dump_json()) == result
 
 
 def test_boundaries_overlaps_ambiguity_and_llm_disambiguation() -> None:
     resources = (
-        SemanticResource(curie="coe:C90001", pref_label="New York", definition="d", collection_name="offerings"),
-        SemanticResource(curie="coe:C90002", pref_label="York A", definition="d", collection_name="offerings"),
-        SemanticResource(curie="coe:C90003", pref_label="York B", definition="d", collection_name="offerings"),
-        SemanticResource(curie="coe:C90004", pref_label="Express", definition="d", collection_name="offerings"),
-        SemanticResource(curie="coe:C90005", pref_label="Commerce", definition="d", collection_name="offerings"),
+        SemanticResource(curie="ent_90000001", pref_label="New York", definition="d", collection_name="offering"),
+        SemanticResource(curie="ent_90000002", pref_label="York A", definition="d", collection_name="offering"),
+        SemanticResource(curie="ent_90000003", pref_label="York B", definition="d", collection_name="offering"),
+        SemanticResource(curie="ent_90000004", pref_label="Express", definition="d", collection_name="offering"),
+        SemanticResource(curie="ent_90000005", pref_label="Commerce", definition="d", collection_name="offering"),
     )
     entries = (
-        LexicalEntry(curie="coe:C90001", pref_label="New York", collection_name="offerings", surface="New York"),
-        LexicalEntry(curie="coe:C90002", pref_label="York A", collection_name="offerings", surface="York"),
-        LexicalEntry(curie="coe:C90003", pref_label="York B", collection_name="offerings", surface="York"),
-        LexicalEntry(curie="coe:C90004", pref_label="Express", collection_name="offerings", surface="Express"),
+        LexicalEntry(curie="ent_90000001", pref_label="New York", collection_name="offering", surface="New York"),
+        LexicalEntry(curie="ent_90000002", pref_label="York A", collection_name="offering", surface="York"),
+        LexicalEntry(curie="ent_90000003", pref_label="York B", collection_name="offering", surface="York"),
+        LexicalEntry(curie="ent_90000004", pref_label="Express", collection_name="offering", surface="Express"),
         LexicalEntry(
-            curie="coe:C90005",
+            curie="ent_90000005",
             pref_label="Commerce",
-            collection_name="offerings",
+            collection_name="offering",
             surface="Commerce",
             requires_llm_disambiguation=True,
         ),
     )
     projection = IndexProjection(
-        distribution_id="https://steve-allison.github.io/Central_Configs/v5/schema/coe",
-        version="5.0.0",
-        domains=("offerings",),
+        distribution_id="https://steve-allison.github.io/Central_Configs/v6",
+        version="6.0.0",
+        domains=("offering",),
         resources=resources,
         entries=entries,
     )
-    index = ConceptIndex(projection=projection, domains=("offerings",))
+    index = ConceptIndex(projection=projection, domains=("offering",))
     result = link_inventory(
         _inventory("NEW YORK YORK yorkshire Express.js e-commerce Commerce"),
         index,
     )
     assert [(m.quote, m.resolution, m.curie, m.candidate_curies, m.ambiguous) for m in result.mentions] == [
-        ("NEW YORK", "unique", "coe:C90001", ("coe:C90001",), False),
-        ("YORK", "ambiguous", None, ("coe:C90002", "coe:C90003"), True),
-        ("Commerce", "ambiguous", None, ("coe:C90005",), True),
+        ("NEW YORK", "unique", "ent_90000001", ("ent_90000001",), False),
+        ("YORK", "ambiguous", None, ("ent_90000002", "ent_90000003"), True),
+        ("Commerce", "ambiguous", None, ("ent_90000005",), True),
     ]
     assert all(
         s.text[m.start:m.end] == m.quote

@@ -488,7 +488,7 @@ rdam/                        the distribution and import package — the machine
 ├── argument_mining/, toulmin/, walton/, pragma_dialectics/   argumentation providers
 ├── ibis/, aspic/            dual-mode supplied-structure + grounded-extraction providers
 └── dung/                    CaDiCaL SAT semantics.py, Wave-2 compilers.py, provider.py
-ontology/                    the rdam LinkML profile and provider bindings (not shipped)
+ontology/                    provider bindings to Central_Configs v6.0.0 (not shipped)
 workbench/                   the one experimentation root: corpora, training, evaluation, research,
                              eRST, and the model-store release tooling
 models/model-releases/       immutable local releases, each with its manifest and compatibility sidecar
@@ -501,7 +501,7 @@ Production code never imports `workbench`. The wheel has one Python import root,
 plus distribution metadata; the sdist also includes the README, licenses, and build
 configuration. `pixi run production-boundary` checks source ownership;
 `pixi run validate-production-artifacts` checks built archives. Each technique declares
-explicit framework identity bindings projected from `Central_Configs` v5.0.0 (`coe:Cxxxxx`)
+explicit framework identity bindings projected from `Central_Configs` v6.0.0 (`fwk_<8>`)
 and `ontology/data/rdam-providers.yaml` (`rdam/frameworks.py:1-12`), verified by
 `pixi run ontology-validate`.
 
@@ -515,7 +515,7 @@ pixi run lint && pixi run typecheck && pixi run test    # ruff, pyright strict, 
 pixi run lint-production-modern                         # Python 3.14 modernization gate
 pixi run mdlint                                         # markdownlint over the tracked Markdown
 pixi run production-boundary                            # import walk from rdam, ownership, dependencies
-pixi run ontology-validate                              # LinkML profile, 13 bindings, projection currency
+pixi run ontology-validate                              # 14 framework bindings and v6 projection currency
 pixi run shared-runtime-coverage                        # 100% statement + branch coverage on shared runtime
 pixi run shared-runtime-mutation-test                   # 7/7 shared-runtime mutants killed
 pixi run rst-format-coverage && pixi run rst-mutation-test

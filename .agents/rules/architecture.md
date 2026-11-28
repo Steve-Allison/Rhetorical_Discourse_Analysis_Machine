@@ -31,7 +31,7 @@ rdam/                        the distribution `rdam` and the import package `rda
 ├── composition.py           lazy registration of the thirteen production providers
 ├── ingest/                  dclq + DocLang 0.9 inventory, substrate.py, provider projections, plans, and anchors
 ├── concepts/                Rust ahocorasick_rs lexical linker over Central semantic resources
-├── frameworks.py            Technique, coe: identities from resources/framework-identities.json
+├── frameworks.py            Technique, fwk_<8> identities from resources/framework-identities.json
 ├── rst/                     RST provider: DMRST/UniRST parsers, converter, viewer, provider.py
 ├── centering/               deterministic Centering Theory & Entity Grid provider
 ├── pdtb/                    PDTB-3 native relations and LLM-backed provider
@@ -45,7 +45,7 @@ rdam/                        the distribution `rdam` and the import package `rda
 ├── ibis/                    dual-mode IBIS provider: gIBIS grammar.py + DocLang extraction
 ├── aspic/                   dual-mode ASPIC+ provider: structured theory.py + DocLang extraction
 └── dung/                    Dung provider: CaDiCaL SAT semantics.py, Wave-2 compilers.py, provider.py
-ontology/                    the rdam LinkML profile and provider bindings (repository, not shipped)
+ontology/                    provider bindings to Central_Configs v6.0.0 (repository, not shipped)
 workbench/                   the one experimentation root; never imported by rdam
 tools/production_boundary/   boundary inspection, reproducible build, validation, clean install
 ```
@@ -127,14 +127,12 @@ graph/evidence data; it cannot select or load eRST.
 
 ### Identity binding
 
-Eight production technique boundaries bind directly to active `coe:Cxxxxx` resources in
-`Central_Configs` v5.0.0 (`../Central_Configs/dist/build/central.sqlite`, verified 2026-11-15),
-while six formalism-internal identities (`erst`, `centering`, `speech_acts`,
-`argument_mining`, `pragma_dialectics`, `aspic`) bind under `rdmachine:framework/<name>`
-(`ontology/data/rdam-providers.yaml:1-51`, `rdam/frameworks.py:1-12`). `coe:Cxxxxx`
+All thirteen production technique boundaries and the workbench `erst` formalism bind directly
+to active `fwk_<8>` resources in `Central_Configs` v6.0.0 (`../Central_Configs/dist/central.sqlite`)
+via `ontology/data/rdam-providers.yaml` and `rdam/frameworks.py`. `Central_Configs` v6.0.0
 identifiers are **referenced, never redefined locally**, with zero vendored YAML snapshots;
 packaged projections (`rdam/resources/{framework-identities,discourse-concepts,technique-concepts,concept-index}.json`)
-are generated at build time from `../Central_Configs/dist/build/central.sqlite` and checked
+are generated at build time from `../Central_Configs/dist/central.sqlite` and checked
 current by `pixi run ontology-validate`. The `erst` identity remains in `rdam/frameworks.py`
 for historical records and workbench evaluation.
 

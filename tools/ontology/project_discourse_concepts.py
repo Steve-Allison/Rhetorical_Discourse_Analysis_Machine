@@ -1,11 +1,10 @@
-"""Project Central_Configs v5.0.0 rhetoric, discourse, rubric, and detector resources into RDAM.
+"""Project Central_Configs v6.0.0 rhetoric, discourse, rubric, and signal resources into RDAM.
 
-Queries ``../Central_Configs/dist/build/central.sqlite`` (``file:...?mode=ro``, verified 2026-11-15)
-and ``../Central_Configs/schema/coe.linkml.yaml``, writing:
-1. ``rdam/resources/discourse-concepts.json`` — projected ``story_frameworks``, ``framework_stages``,
-   ``argument_schemes``, ``discourse_relations``, ``rhetorical_moves``, ``rubrics``,
-   ``diagnostic_detectors``, and ``coe:C00108`` (``ISO 24617-8 Core Discourse Relations``).
-2. ``rdam/resources/technique-concepts.json`` — explicit ``native_value <-> coe:Cxxxxx`` lookup
+Queries ``../Central_Configs/dist/central.sqlite`` (``file:...?mode=ro``), writing:
+1. ``rdam/resources/discourse-concepts.json`` — projected ``frameworks``, ``framework_stages``,
+   ``argument_components``, ``argument_schemes``, ``discourse_relations``, ``rhetorical_moves``,
+   ``rubrics``, ``diagnostic_signals``, and ``ent_64atmdch`` (``ISO 24617-8 Core Discourse Relations``).
+2. ``rdam/resources/technique-concepts.json`` — explicit ``native_value <-> concept_id`` lookup
    tables verified against both ``central.sqlite`` and RDAM's native runtime inventories.
 
 Run: ``pixi run project-discourse-concepts`` (or ``--check`` to verify parity).
@@ -19,8 +18,6 @@ import re
 import sqlite3
 from typing import Any, Final, Literal, cast
 
-import yaml
-
 from rdam.dung.semantics import DungInput
 from rdam.ibis.grammar import NodeKind, Relation
 from rdam.pdtb.relations import PdtbSense
@@ -28,236 +25,288 @@ from rdam.rst.ontology.loader import load_ontology_lock
 from rdam.sdrt.graph import RelationStructure
 from rdam.walton.schemes import SchemeId
 
-SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v5/schema/coe"
-EXPECTED_CENTRAL_VERSION: Final = "5.0.0"
-COE_CURIE_RE: Final = re.compile(r"^coe:C[0-9]{5}$")
+SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v6"
+EXPECTED_CENTRAL_VERSION: Final = "6.0.0"
+CENTRAL_ID_RE: Final = re.compile(r"^(?:(?:ent|clm|fwk|rub)_[0-9a-hjkmnp-tv-z]{8}|sig:[a-z][a-z0-9_]*)$")
 
 CENTRAL_ROOT: Final = Path("../Central_Configs")
 OUTPUT: Final = Path("rdam/resources/discourse-concepts.json")
 VOCABULARY_OUTPUT: Final = Path("rdam/resources/technique-concepts.json")
 
 PROJECTED_COLLECTIONS: Final[tuple[str, ...]] = (
+    "argument_components",
     "argument_schemes",
-    "diagnostic_detectors",
+    "diagnostic_signals",
     "discourse_relations",
     "framework_stages",
+    "frameworks",
     "rhetorical_moves",
     "rubrics",
-    "story_frameworks",
 )
-EXTRA_RESOURCE_IDS: Final[tuple[str, ...]] = ("coe:C00108",)
+EXTRA_RESOURCE_IDS: Final[tuple[str, ...]] = ("ent_64atmdch",)
 
 type RelationshipKind = Literal["exact", "broader"]
 
-# Explicit native_value -> (coe:Cxxxxx, relationship) bindings verified against
-# ../Central_Configs/dist/build/central.sqlite (verified 2026-11-15).
+# Explicit native_value -> (v6_id, relationship) bindings verified against
+# ../Central_Configs/dist/central.sqlite.
 TOULMIN_ROLE_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "claim": ("coe:C06101", "exact"),
-    "grounds": ("coe:C06102", "exact"),
-    "warrant": ("coe:C06103", "exact"),
-    "backing": ("coe:C06104", "exact"),
-    "qualifier": ("coe:C06105", "exact"),
-    "rebuttal": ("coe:C06106", "exact"),
+    "claim": ("fwk_02y25q31", "exact"),
+    "grounds": ("fwk_7et9qfsf", "exact"),
+    "warrant": ("fwk_c6w20smg", "exact"),
+    "backing": ("fwk_fqemdz0y", "exact"),
+    "qualifier": ("fwk_wpyhzr2t", "exact"),
+    "rebuttal": ("fwk_h3anbxta", "exact"),
 }
 
 WALTON_SCHEME_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "expert_opinion": ("coe:C06112", "exact"),
-    "popular_opinion": ("coe:C06113", "broader"),
-    "analogy": ("coe:C06109", "exact"),
-    "sign": ("coe:C06110", "exact"),
-    "cause_to_effect": ("coe:C06108", "exact"),
-    "consequences": ("coe:C06107", "exact"),
-    "practical_reasoning": ("coe:C06107", "broader"),
-    "verbal_classification": ("coe:C06114", "exact"),
-    "ad_hominem": ("coe:C06115", "broader"),
+    "expert_opinion": ("fwk_gzyfyhr4", "exact"),
+    "position_to_know": ("fwk_1hat8xt8", "exact"),
+    "popular_opinion": ("fwk_p90w1q9y", "exact"),
+    "analogy": ("fwk_60kdx4ej", "exact"),
+    "example": ("fwk_4c5za7jp", "exact"),
+    "sign": ("fwk_wc1k2hg4", "exact"),
+    "cause_to_effect": ("fwk_1tn6a34h", "exact"),
+    "consequences": ("fwk_vn62htmx", "exact"),
+    "practical_reasoning": ("fwk_kajr8ckb", "exact"),
+    "verbal_classification": ("fwk_a1dj3v4g", "exact"),
+    "slippery_slope": ("fwk_98nmptad", "exact"),
+    "ad_hominem": ("fwk_nr4kr99a", "exact"),
 }
 
 PDTB3_SENSE_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "Temporal.Synchronous": ("coe:C06122", "exact"),
-    "Temporal.Asynchronous.Precedence": ("coe:C06121", "exact"),
-    "Temporal.Asynchronous.Succession": ("coe:C06121", "broader"),
-    "Contingency.Cause.Reason": ("coe:C06123", "broader"),
-    "Contingency.Cause.Result": ("coe:C06123", "exact"),
-    "Contingency.Cause.NegResult": ("coe:C06123", "broader"),
-    "Contingency.Cause+Belief.Reason+Belief": ("coe:C06124", "broader"),
-    "Contingency.Cause+Belief.Result+Belief": ("coe:C06124", "broader"),
-    "Contingency.Cause+SpeechAct.Reason+SpeechAct": ("coe:C06124", "broader"),
-    "Contingency.Cause+SpeechAct.Result+SpeechAct": ("coe:C06124", "broader"),
-    "Contingency.Condition.Arg1-as-cond": ("coe:C06125", "broader"),
-    "Contingency.Condition.Arg2-as-cond": ("coe:C06125", "broader"),
-    "Contingency.Condition+SpeechAct": ("coe:C06125", "broader"),
-    "Contingency.Negative-condition.Arg1-as-negCond": ("coe:C06125", "broader"),
-    "Contingency.Negative-condition.Arg2-as-negCond": ("coe:C06125", "broader"),
-    "Contingency.Negative-condition+SpeechAct": ("coe:C06125", "broader"),
-    "Comparison.Concession.Arg1-as-denier": ("coe:C06127", "broader"),
-    "Comparison.Concession.Arg2-as-denier": ("coe:C06127", "broader"),
-    "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct": ("coe:C06127", "broader"),
-    "Comparison.Contrast": ("coe:C06126", "exact"),
-    "Expansion.Equivalence": ("coe:C06130", "broader"),
-    "Expansion.Instantiation.Arg1-as-instance": ("coe:C06128", "broader"),
-    "Expansion.Instantiation.Arg2-as-instance": ("coe:C06128", "broader"),
-    "Expansion.Level-of-detail.Arg1-as-detail": ("coe:C06129", "broader"),
-    "Expansion.Level-of-detail.Arg2-as-detail": ("coe:C06129", "broader"),
+    "Temporal.Synchronous": ("fwk_r8psfwmh", "exact"),
+    "Temporal.Asynchronous.Precedence": ("fwk_0t8z5nqa", "exact"),
+    "Temporal.Asynchronous.Succession": ("fwk_0t8z5nqa", "broader"),
+    "Contingency.Cause.Reason": ("fwk_1smby2jd", "broader"),
+    "Contingency.Cause.Result": ("fwk_1smby2jd", "exact"),
+    "Contingency.Cause.NegResult": ("fwk_1smby2jd", "broader"),
+    "Contingency.Cause+Belief.Reason+Belief": ("fwk_k9y9yyp5", "broader"),
+    "Contingency.Cause+Belief.Result+Belief": ("fwk_k9y9yyp5", "broader"),
+    "Contingency.Cause+SpeechAct.Reason+SpeechAct": ("fwk_k9y9yyp5", "broader"),
+    "Contingency.Cause+SpeechAct.Result+SpeechAct": ("fwk_k9y9yyp5", "broader"),
+    "Contingency.Condition.Arg1-as-cond": ("fwk_semb0zhd", "broader"),
+    "Contingency.Condition.Arg2-as-cond": ("fwk_semb0zhd", "broader"),
+    "Contingency.Condition+SpeechAct": ("fwk_semb0zhd", "broader"),
+    "Contingency.Negative-condition.Arg1-as-negCond": ("fwk_semb0zhd", "broader"),
+    "Contingency.Negative-condition.Arg2-as-negCond": ("fwk_semb0zhd", "broader"),
+    "Contingency.Negative-condition+SpeechAct": ("fwk_semb0zhd", "broader"),
+    "Comparison.Concession.Arg1-as-denier": ("fwk_kz4am3vg", "broader"),
+    "Comparison.Concession.Arg2-as-denier": ("fwk_kz4am3vg", "broader"),
+    "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct": ("fwk_kz4am3vg", "broader"),
+    "Comparison.Contrast": ("fwk_j1gctaht", "exact"),
+    "Expansion.Equivalence": ("fwk_gssj2nh9", "broader"),
+    "Expansion.Instantiation.Arg1-as-instance": ("fwk_cw314xew", "broader"),
+    "Expansion.Instantiation.Arg2-as-instance": ("fwk_cw314xew", "broader"),
+    "Expansion.Level-of-detail.Arg1-as-detail": ("fwk_cc5nhjyb", "broader"),
+    "Expansion.Level-of-detail.Arg2-as-detail": ("fwk_cc5nhjyb", "broader"),
 }
 
 IBIS_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "issue": ("coe:C06111", "broader"),
-    "position": ("coe:C06111", "broader"),
-    "argument": ("coe:C06111", "broader"),
-    "responds_to": ("coe:C06111", "broader"),
-    "supports": ("coe:C06111", "broader"),
-    "objects_to": ("coe:C06111", "broader"),
+    "issue": ("fwk_m2z05128", "broader"),
+    "position": ("fwk_m2z05128", "broader"),
+    "argument": ("fwk_m2z05128", "broader"),
+    "responds_to": ("fwk_m2z05128", "broader"),
+    "supports": ("fwk_m2z05128", "broader"),
+    "objects_to": ("fwk_m2z05128", "broader"),
 }
 
 DUNG_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "attacks": ("coe:C06106", "broader"),
+    "attacks": ("fwk_h3anbxta", "broader"),
 }
 
 CLASSICAL_RHETORIC_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "ethos": ("coe:C06007", "broader"),
-    "pathos": ("coe:C06007", "broader"),
-    "logos": ("coe:C06007", "broader"),
+    "ethos": ("fwk_8dpes96s", "broader"),
+    "pathos": ("fwk_8dpes96s", "broader"),
+    "logos": ("fwk_8dpes96s", "broader"),
 }
 
 SDRT_RELATION_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "narration": ("coe:C06121", "broader"),
-    "result": ("coe:C06123", "exact"),
-    "explanation": ("coe:C06124", "exact"),
-    "consequence": ("coe:C06125", "exact"),
-    "contrast": ("coe:C06126", "exact"),
-    "elaboration": ("coe:C06129", "exact"),
+    "narration": ("fwk_0t8z5nqa", "broader"),
+    "result": ("fwk_1smby2jd", "exact"),
+    "explanation": ("fwk_k9y9yyp5", "exact"),
+    "consequence": ("fwk_semb0zhd", "exact"),
+    "contrast": ("fwk_j1gctaht", "exact"),
+    "elaboration": ("fwk_cc5nhjyb", "exact"),
 }
 
 RST_DT_COARSE_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "temporal": ("coe:C06121", "broader"),
-    "cause": ("coe:C06123", "exact"),
-    "explanation": ("coe:C06124", "exact"),
-    "condition": ("coe:C06125", "exact"),
-    "comparison": ("coe:C06126", "broader"),
-    "contrast": ("coe:C06126", "exact"),
-    "elaboration": ("coe:C06129", "exact"),
-    "summary": ("coe:C06130", "exact"),
+    "temporal": ("fwk_0t8z5nqa", "broader"),
+    "cause": ("fwk_1smby2jd", "exact"),
+    "explanation": ("fwk_k9y9yyp5", "exact"),
+    "condition": ("fwk_semb0zhd", "exact"),
+    "comparison": ("fwk_j1gctaht", "broader"),
+    "contrast": ("fwk_j1gctaht", "exact"),
+    "elaboration": ("fwk_cc5nhjyb", "exact"),
+    "summary": ("fwk_gssj2nh9", "exact"),
 }
 
 RST_DT_FINE_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "sequence": ("coe:C06121", "exact"),
-    "inverted-sequence": ("coe:C06121", "broader"),
-    "temporal-after": ("coe:C06121", "broader"),
-    "temporal-before": ("coe:C06121", "exact"),
-    "temporal-same-time": ("coe:C06122", "exact"),
-    "cause": ("coe:C06123", "broader"),
-    "cause-result": ("coe:C06123", "exact"),
-    "consequence": ("coe:C06123", "broader"),
-    "result": ("coe:C06123", "broader"),
-    "evidence": ("coe:C06124", "exact"),
-    "explanation-argumentative": ("coe:C06124", "broader"),
-    "reason": ("coe:C06124", "broader"),
-    "condition": ("coe:C06125", "exact"),
-    "contingency": ("coe:C06125", "broader"),
-    "hypothetical": ("coe:C06125", "broader"),
-    "otherwise": ("coe:C06125", "broader"),
-    "antithesis": ("coe:C06126", "exact"),
-    "comparison": ("coe:C06126", "broader"),
-    "contrast": ("coe:C06126", "exact"),
-    "concession": ("coe:C06127", "exact"),
-    "example": ("coe:C06128", "exact"),
-    "definition": ("coe:C06129", "broader"),
-    "elaboration-additional": ("coe:C06129", "broader"),
-    "elaboration-general-specific": ("coe:C06129", "broader"),
-    "elaboration-object-attribute": ("coe:C06129", "broader"),
-    "elaboration-part-whole": ("coe:C06129", "broader"),
-    "elaboration-process-step": ("coe:C06129", "broader"),
-    "elaboration-set-member": ("coe:C06129", "broader"),
-    "restatement": ("coe:C06130", "exact"),
-    "summary": ("coe:C06130", "exact"),
+    "sequence": ("fwk_0t8z5nqa", "exact"),
+    "inverted-sequence": ("fwk_0t8z5nqa", "broader"),
+    "temporal-after": ("fwk_0t8z5nqa", "broader"),
+    "temporal-before": ("fwk_0t8z5nqa", "exact"),
+    "temporal-same-time": ("fwk_r8psfwmh", "exact"),
+    "cause": ("fwk_1smby2jd", "broader"),
+    "cause-result": ("fwk_1smby2jd", "exact"),
+    "consequence": ("fwk_1smby2jd", "broader"),
+    "result": ("fwk_1smby2jd", "broader"),
+    "evidence": ("fwk_k9y9yyp5", "exact"),
+    "explanation-argumentative": ("fwk_k9y9yyp5", "broader"),
+    "reason": ("fwk_k9y9yyp5", "broader"),
+    "condition": ("fwk_semb0zhd", "exact"),
+    "contingency": ("fwk_semb0zhd", "broader"),
+    "hypothetical": ("fwk_semb0zhd", "broader"),
+    "otherwise": ("fwk_semb0zhd", "broader"),
+    "antithesis": ("fwk_j1gctaht", "exact"),
+    "comparison": ("fwk_j1gctaht", "broader"),
+    "contrast": ("fwk_j1gctaht", "exact"),
+    "concession": ("fwk_kz4am3vg", "exact"),
+    "example": ("fwk_cw314xew", "exact"),
+    "definition": ("fwk_cc5nhjyb", "broader"),
+    "elaboration-additional": ("fwk_cc5nhjyb", "broader"),
+    "elaboration-general-specific": ("fwk_cc5nhjyb", "broader"),
+    "elaboration-object-attribute": ("fwk_cc5nhjyb", "broader"),
+    "elaboration-part-whole": ("fwk_cc5nhjyb", "broader"),
+    "elaboration-process-step": ("fwk_cc5nhjyb", "broader"),
+    "elaboration-set-member": ("fwk_cc5nhjyb", "broader"),
+    "restatement": ("fwk_gssj2nh9", "exact"),
+    "summary": ("fwk_gssj2nh9", "exact"),
 }
 
 GUM_ERST_COARSE_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "adversative": ("coe:C06126", "broader"),
-    "causal": ("coe:C06123", "exact"),
-    "contingency": ("coe:C06125", "exact"),
-    "elaboration": ("coe:C06129", "exact"),
-    "explanation": ("coe:C06124", "exact"),
-    "restatement": ("coe:C06130", "exact"),
+    "adversative": ("fwk_j1gctaht", "broader"),
+    "causal": ("fwk_1smby2jd", "exact"),
+    "contingency": ("fwk_semb0zhd", "exact"),
+    "elaboration": ("fwk_cc5nhjyb", "exact"),
+    "explanation": ("fwk_k9y9yyp5", "exact"),
+    "restatement": ("fwk_gssj2nh9", "exact"),
 }
 
 GUM_ERST_FINE_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "joint-sequence": ("coe:C06121", "exact"),
-    "causal-cause": ("coe:C06123", "broader"),
-    "causal-result": ("coe:C06123", "broader"),
-    "explanation-evidence": ("coe:C06124", "exact"),
-    "explanation-justify": ("coe:C06124", "broader"),
-    "contingency-condition": ("coe:C06125", "exact"),
-    "adversative-antithesis": ("coe:C06126", "exact"),
-    "adversative-contrast": ("coe:C06126", "exact"),
-    "adversative-concession": ("coe:C06127", "exact"),
-    "elaboration-additional": ("coe:C06129", "broader"),
-    "elaboration-attribute": ("coe:C06129", "broader"),
-    "restatement-partial": ("coe:C06130", "broader"),
-    "restatement-repetition": ("coe:C06130", "broader"),
+    "joint-sequence": ("fwk_0t8z5nqa", "exact"),
+    "causal-cause": ("fwk_1smby2jd", "broader"),
+    "causal-result": ("fwk_1smby2jd", "broader"),
+    "explanation-evidence": ("fwk_k9y9yyp5", "exact"),
+    "explanation-justify": ("fwk_k9y9yyp5", "broader"),
+    "contingency-condition": ("fwk_semb0zhd", "exact"),
+    "adversative-antithesis": ("fwk_j1gctaht", "exact"),
+    "adversative-contrast": ("fwk_j1gctaht", "exact"),
+    "adversative-concession": ("fwk_kz4am3vg", "exact"),
+    "elaboration-additional": ("fwk_cc5nhjyb", "broader"),
+    "elaboration-attribute": ("fwk_cc5nhjyb", "broader"),
+    "restatement-partial": ("fwk_gssj2nh9", "broader"),
+    "restatement-repetition": ("fwk_gssj2nh9", "broader"),
 }
 
-
-def _verify_central_schema(central_root: Path) -> None:
-    schema_path = central_root / "schema" / "coe.linkml.yaml"
-    if not schema_path.is_file():
-        raise FileNotFoundError(f"Central_Configs schema not found: {schema_path}")
-    schema_doc = yaml.safe_load(schema_path.read_text(encoding="utf-8"))
-    if not isinstance(schema_doc, dict):
-        raise ValueError("Central_Configs schema root must be a mapping")
-    typed_schema = cast(dict[str, Any], schema_doc)
-    if typed_schema.get("id") != SCHEME:
-        raise ValueError(f"Expected Central_Configs schema id {SCHEME!r}, got {typed_schema.get('id')!r}")
-    if str(typed_schema.get("version")) != EXPECTED_CENTRAL_VERSION:
-        raise ValueError(
-            f"Expected Central_Configs version {EXPECTED_CENTRAL_VERSION!r}, got {typed_schema.get('version')!r}"
-        )
+_FRAMEWORK_KINDS: Final[tuple[str, ...]] = (
+    "discourse_formalism",
+    "argumentation_formalism",
+    "story_structure",
+    "sales_methodology",
+)
 
 
 def project(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
-    """Project rhetoric, discourse, rubric, and diagnostic detector resources from central.sqlite."""
+    """Project rhetoric, discourse, rubric, and diagnostic signal resources from central.sqlite."""
 
-    _verify_central_schema(central_root)
-    sqlite_path = central_root / "dist" / "build" / "central.sqlite"
+    sqlite_path = central_root / "dist" / "central.sqlite"
     if not sqlite_path.is_file():
         raise FileNotFoundError(f"Central_Configs SQLite store not found: {sqlite_path}")
 
-    placeholders = ", ".join("?" for _ in PROJECTED_COLLECTIONS)
+    fwk_kind_placeholders = ", ".join("?" for _ in _FRAMEWORK_KINDS)
     extra_placeholders = ", ".join("?" for _ in EXTRA_RESOURCE_IDS)
     uri = f"file:{sqlite_path.resolve().as_posix()}?mode=ro"
     with sqlite3.connect(uri, uri=True) as conn:
+        meta = {
+            str(k): str(v)
+            for k, v in conn.execute("SELECT key, value FROM authority_meta").fetchall()
+        }
+        if meta.get("authority_scheme") != SCHEME:
+            raise ValueError(
+                f"Expected Central_Configs authority_scheme {SCHEME!r}, got {meta.get('authority_scheme')!r}"
+            )
+        if meta.get("authority_version") != EXPECTED_CENTRAL_VERSION:
+            raise ValueError(
+                f"Expected Central_Configs version {EXPECTED_CENTRAL_VERSION!r}, got {meta.get('authority_version')!r}"
+            )
+
         all_active_ids = {
             str(row[0])
-            for row in conn.execute("SELECT id FROM resources WHERE status = 'active'").fetchall()
+            for row in conn.execute(
+                """
+                SELECT id FROM entities WHERE status = 'active'
+                UNION ALL
+                SELECT id FROM claims WHERE status = 'active'
+                UNION ALL
+                SELECT id FROM frameworks WHERE status = 'active'
+                UNION ALL
+                SELECT id FROM framework_elements WHERE status = 'active'
+                UNION ALL
+                SELECT id FROM craft_patterns WHERE status = 'active'
+                UNION ALL
+                SELECT id FROM rubrics WHERE status = 'active'
+                UNION ALL
+                SELECT 'sig:' || slug FROM diagnostic_signals
+                """
+            ).fetchall()
         }
+
         rows = conn.execute(
             f"""
-            SELECT id, collection_name, pref_label, definition, status, wiki_slug, facets_json, payload_json
-            FROM resources
-            WHERE collection_name IN ({placeholders}) OR id IN ({extra_placeholders})
-            ORDER BY id
+            SELECT id, 'frameworks' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM frameworks
+            WHERE framework_kind IN ({fwk_kind_placeholders})
+            UNION ALL
+            SELECT e.id, 'framework_stages' AS collection_name, e.pref_label, e.definition, e.status, e.wiki_slug, json(e.payload_jsonb)
+            FROM framework_elements e
+            JOIN frameworks f ON f.id = e.framework_id
+            WHERE e.element_kind = 'stage' AND f.framework_kind IN ({fwk_kind_placeholders})
+            UNION ALL
+            SELECT id, 'argument_components' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM framework_elements WHERE element_kind = 'argument_component'
+            UNION ALL
+            SELECT id, 'argument_schemes' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM framework_elements WHERE element_kind = 'argument_scheme'
+            UNION ALL
+            SELECT id, 'discourse_relations' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM framework_elements WHERE element_kind = 'discourse_relation'
+            UNION ALL
+            SELECT id, 'rhetorical_moves' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM framework_elements WHERE element_kind = 'rhetorical_move'
+            UNION ALL
+            SELECT id, 'rubrics' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM rubrics
+            UNION ALL
+            SELECT 'sig:' || slug AS id, 'diagnostic_signals' AS collection_name, pref_label, definition, 'active' AS status, wiki_slug, json(payload_jsonb)
+            FROM diagnostic_signals
+            UNION ALL
+            SELECT id, COALESCE(catalog_kind, node_kind) AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM entities
+            WHERE id IN ({extra_placeholders})
+            ORDER BY 1
             """,
-            (*PROJECTED_COLLECTIONS, *EXTRA_RESOURCE_IDS),
+            (*_FRAMEWORK_KINDS, *_FRAMEWORK_KINDS, *EXTRA_RESOURCE_IDS),
         ).fetchall()
 
     concepts: dict[str, dict[str, Any]] = {}
     collections_seen: set[str] = set()
-    for raw_id, collection_name, pref_label, definition, status, wiki_slug, facets_json, payload_json in rows:
+    for raw_id, collection_name, pref_label, definition, status, wiki_slug, payload_json in rows:
         curie = str(raw_id)
-        if not COE_CURIE_RE.match(curie):
-            raise ValueError(f"Invalid Central_Configs CURIE: {curie!r}")
+        if not CENTRAL_ID_RE.match(curie):
+            raise ValueError(f"Invalid Central_Configs v6 identifier: {curie!r}")
         if curie in concepts:
             raise ValueError(f"Duplicate discourse concept identity: {curie!r}")
         if str(status) != "active":
             raise ValueError(f"Projected Central_Configs concept {curie!r} is not active: {status!r}")
-        payload = json.loads(str(payload_json))
-        facets = json.loads(str(facets_json))
+        payload = cast(dict[str, Any], json.loads(str(payload_json)))
+        raw_facets: object = payload.get("facets")
+        facets = [str(item) for item in cast(list[object], raw_facets)] if isinstance(raw_facets, list) else []
         collection = str(collection_name)
         collections_seen.add(collection)
         concepts[curie] = {
             "collection_name": collection,
             "definition": str(definition),
-            "facets": [str(item) for item in cast(list[object], facets)],
+            "facets": facets,
             "id": curie,
             "in_scheme": SCHEME,
             "label": str(pref_label),
@@ -279,11 +328,11 @@ def project(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
             "collections": sorted(collections_seen),
             "concepts": concepts,
             "description": (
-                "Projected Central_Configs v5.0.0 story frameworks, framework stages, argument schemes, "
-                "discourse relations, rhetorical moves, rubrics, and diagnostic detectors."
+                "Projected Central_Configs v6.0.0 frameworks, framework stages, argument components, "
+                "argument schemes, discourse relations, rhetorical moves, rubrics, and diagnostic signals."
             ),
             "scheme": SCHEME,
-            "source": "../Central_Configs/dist/build/central.sqlite",
+            "source": "../Central_Configs/dist/central.sqlite",
             "source_sha256": sha256(
                 json.dumps(
                     {"central_version": EXPECTED_CENTRAL_VERSION, "concepts": concepts},
@@ -315,7 +364,7 @@ def validate_discourse_projection(
 
     concepts = cast(dict[str, dict[str, Any]], raw_concepts)
     for key, concept in concepts.items():
-        if concept.get("id") != key or not COE_CURIE_RE.match(key):
+        if concept.get("id") != key or not CENTRAL_ID_RE.match(key):
             raise ValueError(f"Invalid or mismatched discourse concept id: {key!r}")
         if concept.get("in_scheme") != SCHEME:
             raise ValueError(f"Discourse concept {key!r} belongs to a foreign scheme: {concept.get('in_scheme')!r}")
@@ -323,12 +372,12 @@ def validate_discourse_projection(
     for key, concept in concepts.items():
         payload = cast(dict[str, Any], concept.get("payload") or {})
         if concept.get("collection_name") == "framework_stages":
-            parent = payload.get("stage_of_framework")
+            parent = payload.get("framework")
             if not isinstance(parent, str) or parent == key or parent not in concepts:
-                raise ValueError(f"Unresolved or self-referencing stage_of_framework on {key!r}: {parent!r}")
-            if concepts[parent].get("collection_name") != "story_frameworks":
-                raise ValueError(f"stage_of_framework on {key!r} must target story_frameworks, got {parent!r}")
-        parent_ref = payload.get("stage_of_framework")
+                raise ValueError(f"Unresolved or self-referencing framework on {key!r}: {parent!r}")
+            if concepts[parent].get("collection_name") != "frameworks":
+                raise ValueError(f"framework on {key!r} must target frameworks, got {parent!r}")
+        parent_ref = payload.get("framework")
         if isinstance(parent_ref, str):
             visited: set[str] = set()
             cursor: str | None = parent_ref
@@ -339,18 +388,18 @@ def validate_discourse_projection(
                     raise ValueError(f"Unresolved parent {cursor!r} referenced from {key!r}")
                 visited.add(cursor)
                 next_payload = cast(dict[str, Any], concepts[cursor].get("payload") or {})
-                next_parent = next_payload.get("stage_of_framework")
+                next_parent = next_payload.get("framework")
                 cursor = next_parent if isinstance(next_parent, str) else None
 
         if all_active_ids is not None:
-            for linked in cast(list[object], payload.get("linked_concepts") or []):
-                if not isinstance(linked, str) or not COE_CURIE_RE.match(linked) or linked not in all_active_ids:
-                    raise ValueError(f"Unresolved linked_concepts reference {linked!r} on {key!r}")
+            for linked in cast(list[object], payload.get("linked_nodes") or []):
+                if not isinstance(linked, str) or not CENTRAL_ID_RE.match(linked) or linked not in all_active_ids:
+                    raise ValueError(f"Unresolved linked_nodes reference {linked!r} on {key!r}")
             for criterion in cast(list[object], payload.get("criteria") or []):
                 if isinstance(criterion, dict):
                     crit_map = cast(dict[str, Any], criterion)
                     for linked in cast(list[object], crit_map.get("linked_concepts") or []):
-                        if not isinstance(linked, str) or not COE_CURIE_RE.match(linked) or linked not in all_active_ids:
+                        if not isinstance(linked, str) or not CENTRAL_ID_RE.match(linked) or linked not in all_active_ids:
                             raise ValueError(f"Unresolved rubric criterion linked_concepts {linked!r} on {key!r}")
 
     return projection
@@ -378,7 +427,7 @@ def _build_lookup_table(
             unmapped.append(value)
             continue
         curie, relationship = target
-        if not COE_CURIE_RE.match(curie) or curie not in concepts:
+        if not CENTRAL_ID_RE.match(curie) or curie not in concepts:
             raise ValueError(f"Lookup binding {value!r} -> {curie!r} does not resolve to projected Central_Configs")
         native_to_curie[value] = {
             "curie": curie,
@@ -396,7 +445,7 @@ def _build_lookup_table(
 
 
 def project_vocabularies(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
-    """Project explicit native_value <-> coe:Cxxxxx lookup tables for RDAM's runtime adapters."""
+    """Project explicit native_value <-> concept_id lookup tables for RDAM's runtime adapters."""
 
     discourse = project(central_root)
     concepts = cast(dict[str, dict[str, Any]], discourse["concepts"])
@@ -557,7 +606,7 @@ def main() -> int:
             if not output.is_file() or output.read_text(encoding="utf-8") != expected:
                 print(f"Discourse concept projection is stale: {output}")
                 return 1
-            print(f"Projection matches Central_Configs v5.0.0: {output}")
+            print(f"Projection matches Central_Configs v6.0.0: {output}")
         else:
             output.parent.mkdir(parents=True, exist_ok=True)
             output.write_text(expected, encoding="utf-8")

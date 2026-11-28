@@ -1,4 +1,4 @@
-"""Immutable runtime projection of Central_Configs v5.0.0 proper-noun surface rules."""
+"""Immutable runtime projection of Central_Configs v6.0.0 proper-noun surface rules."""
 
 from functools import cache
 from importlib.resources import files
@@ -12,7 +12,7 @@ from rdam._canonical import semantic_sha256
 from rdam.ingest.contracts.base import StrictContractModel
 from rdam.serialization import decode_object
 
-_CURIE_PATTERN = r"^coe:C[0-9]{5}$"
+_CURIE_PATTERN = r"^ent_[0-9a-hjkmnp-tv-z]{8}$"
 _WILDCARD_META_RE = re.compile(r"[*+?^$\\|()\[\]{}]")
 
 type MatchPolicy = Literal["unambiguous", "case_exact", "context_anchored", "never_link"]
@@ -20,17 +20,18 @@ type ResourceStatus = Literal["active", "deprecated", "historical_only"]
 
 
 class SemanticResource(StrictContractModel):
-    """One LinkableProperNoun resource projected from Central_Configs v5.0.0."""
+    """One linkable proper-noun entity projected from Central_Configs v6.0.0."""
 
     curie: str = Field(pattern=_CURIE_PATTERN)
     pref_label: str = Field(min_length=1)
     definition: str
     collection_name: str = Field(min_length=1)
     status: ResourceStatus = "active"
+    replaced_by: str | None = Field(default=None, pattern=_CURIE_PATTERN)
 
 
 class LexicalEntry(StrictContractModel):
-    """One regex-free SurfaceMatchRule projected from Central_Configs v5.0.0 match_lexicon."""
+    """One regex-free SurfaceMatchRule projected from Central_Configs v6.0.0 surface_rules."""
 
     curie: str = Field(pattern=_CURIE_PATTERN)
     pref_label: str = Field(min_length=1)
@@ -83,6 +84,10 @@ class IndexProjection(StrictContractModel):
         for resource in self.resources:
             if resource.collection_name not in self.domains:
                 raise ValueError("resource collection_name absent from projection domains")
+            if resource.replaced_by is not None and (
+                resource.replaced_by == resource.curie or resource.replaced_by not in resources
+            ):
+                raise ValueError(f"invalid or dangling replaced_by on {resource.curie}: {resource.replaced_by}")
         for entry in self.entries:
             owner = resources.get(entry.curie)
             if owner is None:
@@ -106,7 +111,7 @@ def _packaged_projection() -> IndexProjection:
 
 
 class ConceptIndex(StrictContractModel):
-    """Load a generated projection without LinkML, YAML, SQLite, models or network access."""
+    """Load a generated projection without YAML, SQLite, models or network access."""
 
     projection: IndexProjection
     domains: tuple[str, ...]
@@ -122,7 +127,7 @@ class ConceptIndex(StrictContractModel):
 
     @classmethod
     def load(cls, path: Path | None = None, *, domains: tuple[str, ...] | None = None) -> Self:
-        """Read a packaged or explicit JSON projection of Central_Configs v5.0.0."""
+        """Read a packaged or explicit JSON projection of Central_Configs v6.0.0."""
         if path is None:
             projection = _packaged_projection()
         else:

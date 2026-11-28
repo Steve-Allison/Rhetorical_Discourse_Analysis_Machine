@@ -1,7 +1,7 @@
-"""Project RDAM's framework identities from ontology/data/rdam-providers.yaml and Central_Configs v5.0.0.
+"""Project RDAM's framework identities from ontology/data/rdam-providers.yaml and Central_Configs v6.0.0.
 
-Central_Configs consumer contract (../Central_Configs/AGENTS.md, verified 2026-11-15):
-reference immutable ``coe:Cxxxxx`` identifiers from ``../Central_Configs/dist/build/central.sqlite``,
+Central_Configs consumer contract (../Central_Configs/AGENTS.md):
+reference immutable v6 identifiers from ``../Central_Configs/dist/central.sqlite``,
 never copy YAML snapshots, and package deterministic JSON projections inside the wheel so
 runtime ``rdam`` has zero sibling-checkout dependency.
 
@@ -18,9 +18,9 @@ from typing import Any, Final, cast
 
 import yaml
 
-SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v5/schema/coe"
-EXPECTED_CENTRAL_VERSION: Final = "5.0.0"
-COE_CURIE_RE: Final = re.compile(r"^coe:C[0-9]{5}$")
+SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v6"
+EXPECTED_CENTRAL_VERSION: Final = "6.0.0"
+CENTRAL_ID_RE: Final = re.compile(r"^(?:ent|clm|fwk|rub)_[0-9a-hjkmnp-tv-z]{8}$")
 
 TECHNIQUES: Final[tuple[str, ...]] = (
     "rst",
@@ -54,34 +54,43 @@ PROJECTION: Final = Path("rdam/resources/framework-identities.json")
 
 
 def _load_central_resources(central_root: Path) -> dict[str, dict[str, str]]:
-    schema_path = central_root / "schema" / "coe.linkml.yaml"
-    sqlite_path = central_root / "dist" / "build" / "central.sqlite"
-    if not schema_path.is_file():
-        raise FileNotFoundError(f"Central_Configs schema not found: {schema_path}")
+    sqlite_path = central_root / "dist" / "central.sqlite"
     if not sqlite_path.is_file():
         raise FileNotFoundError(f"Central_Configs SQLite store not found: {sqlite_path}")
 
-    schema_doc = yaml.safe_load(schema_path.read_text(encoding="utf-8"))
-    if not isinstance(schema_doc, dict):
-        raise ValueError("Central_Configs schema root must be a mapping")
-    typed_schema = cast(dict[str, Any], schema_doc)
-    if typed_schema.get("id") != SCHEME:
-        raise ValueError(f"Expected Central_Configs schema id {SCHEME!r}, got {typed_schema.get('id')!r}")
-    if str(typed_schema.get("version")) != EXPECTED_CENTRAL_VERSION:
-        raise ValueError(
-            f"Expected Central_Configs version {EXPECTED_CENTRAL_VERSION!r}, got {typed_schema.get('version')!r}"
-        )
-
     uri = f"file:{sqlite_path.resolve().as_posix()}?mode=ro"
     with sqlite3.connect(uri, uri=True) as conn:
+        meta = {
+            str(k): str(v)
+            for k, v in conn.execute("SELECT key, value FROM authority_meta").fetchall()
+        }
+        if meta.get("authority_scheme") != SCHEME:
+            raise ValueError(
+                f"Expected Central_Configs authority_scheme {SCHEME!r}, got {meta.get('authority_scheme')!r}"
+            )
+        if meta.get("authority_version") != EXPECTED_CENTRAL_VERSION:
+            raise ValueError(
+                f"Expected Central_Configs version {EXPECTED_CENTRAL_VERSION!r}, got {meta.get('authority_version')!r}"
+            )
         rows = conn.execute(
-            "SELECT id, collection_name, pref_label, status FROM resources ORDER BY id"
+            """
+            SELECT id, framework_kind AS collection_name, pref_label, status FROM frameworks
+            UNION ALL
+            SELECT id, element_kind AS collection_name, pref_label, status FROM framework_elements
+            UNION ALL
+            SELECT id, pattern_domain AS collection_name, pref_label, status FROM craft_patterns
+            UNION ALL
+            SELECT id, COALESCE(catalog_kind, node_kind) AS collection_name, pref_label, status FROM entities
+            UNION ALL
+            SELECT id, 'rubric' AS collection_name, pref_label, status FROM rubrics
+            ORDER BY id
+            """
         ).fetchall()
 
     resources_by_id: dict[str, dict[str, str]] = {}
     for curie, collection_name, pref_label, status in rows:
-        if not isinstance(curie, str) or not COE_CURIE_RE.match(curie):
-            raise ValueError(f"Invalid Central_Configs CURIE in SQLite store: {curie!r}")
+        if not isinstance(curie, str) or not CENTRAL_ID_RE.match(curie):
+            raise ValueError(f"Invalid Central_Configs identifier in SQLite store: {curie!r}")
         resources_by_id[curie] = {
             "id": curie,
             "collection_name": str(collection_name),
@@ -92,13 +101,13 @@ def _load_central_resources(central_root: Path) -> dict[str, dict[str, str]]:
 
 
 def _validate_central_curie(curie: str, resources_by_id: dict[str, dict[str, str]]) -> dict[str, str]:
-    if not COE_CURIE_RE.match(curie):
-        raise ValueError(f"Central_Configs binding must match ^coe:C[0-9]{{5}}$: {curie!r}")
+    if not CENTRAL_ID_RE.match(curie):
+        raise ValueError(f"Central_Configs binding must match v6 ID format: {curie!r}")
     resource = resources_by_id.get(curie)
     if resource is None:
-        raise ValueError(f"Unresolved Central_Configs CURIE: {curie!r}")
+        raise ValueError(f"Unresolved Central_Configs identifier: {curie!r}")
     if resource["status"] != "active":
-        raise ValueError(f"Central_Configs CURIE {curie!r} is not active (status={resource['status']!r})")
+        raise ValueError(f"Central_Configs identifier {curie!r} is not active (status={resource['status']!r})")
     return resource
 
 

@@ -49,7 +49,7 @@ class OwnershipAuthority:
                 rule_id="ontology",
                 prefix=PurePosixPath("ontology"),
                 ownership=OwnershipClass.REPOSITORY,
-                reason="the rdam LinkML application profile and provider bindings",
+                reason="provider bindings to Central_Configs v6.0.0",
             ),
             OwnershipRule(
                 rule_id="models",
@@ -147,12 +147,16 @@ class OwnershipAuthority:
         self.offline_dependencies = frozenset(
             {
                 "blake3",
+                "central-configs",
                 "fire",
                 "jsonnet",
+                "jsonschema",
                 "nltk",
                 "peft",
                 "pytest",
                 "pytest-cov",
+                "pyyaml",
+                "rdflib",
                 "ruff",
                 "pyright",
                 "types-lxml",

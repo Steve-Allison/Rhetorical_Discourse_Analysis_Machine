@@ -1,4 +1,4 @@
-"""Framework identities resolve against Central_Configs v5.0.0 and never drift."""
+"""Framework identities resolve against Central_Configs v6.0.0 and never drift."""
 
 from collections.abc import MutableMapping
 from copy import deepcopy
@@ -32,17 +32,23 @@ from tools.ontology.project_framework_identities import (
 ROOT = Path(__file__).resolve().parents[2]
 CENTRAL = (ROOT / CENTRAL_ROOT).resolve()
 PROVIDERS = ROOT / PROVIDERS_PATH
-COE_CURIE_RE = re.compile(r"^coe:C[0-9]{5}$")
+CENTRAL_ID_RE = re.compile(r"^(?:ent|clm|fwk|rub)_[0-9a-hjkmnp-tv-z]{8}$")
 
 EXPECTED_CENTRAL_TECHNIQUES = {
-    Technique.RST: "coe:C06123",
-    Technique.PDTB: "coe:C00108",
-    Technique.SDRT: "coe:C06129",
-    Technique.CLASSICAL_RHETORIC: "coe:C06007",
-    Technique.TOULMIN: "coe:C06101",
-    Technique.WALTON: "coe:C06107",
-    Technique.IBIS: "coe:C06111",
-    Technique.DUNG: "coe:C06106",
+    Technique.RST: "fwk_vz54s4b8",
+    Technique.ERST: "fwk_r7thy00d",
+    Technique.CENTERING: "fwk_wryfdvs2",
+    Technique.PDTB: "fwk_pj89fh13",
+    Technique.SDRT: "fwk_b7ds9f9r",
+    Technique.SPEECH_ACTS: "fwk_kq6tjevr",
+    Technique.CLASSICAL_RHETORIC: "fwk_8dpes96s",
+    Technique.ARGUMENT_MINING: "fwk_5gh7zdf0",
+    Technique.TOULMIN: "fwk_t57pzfgj",
+    Technique.WALTON: "fwk_20bxnxv5",
+    Technique.PRAGMA_DIALECTICS: "fwk_8mde1jyq",
+    Technique.IBIS: "fwk_m2z05128",
+    Technique.ASPIC: "fwk_fbn18an6",
+    Technique.DUNG: "fwk_gkz86bn8",
 }
 
 
@@ -55,25 +61,19 @@ def test_callers_cannot_replace_cached_canonical_identities() -> None:
     assert technique_curie(Technique.RST) == original.curie
 
 
-def test_all_fourteen_identities_resolve_to_the_v5_scheme() -> None:
+def test_all_fourteen_identities_resolve_to_the_v6_scheme() -> None:
     identities = framework_identities()
-    assert FRAMEWORK_SCHEME == "https://steve-allison.github.io/Central_Configs/v5/schema/coe"
+    assert FRAMEWORK_SCHEME == "https://steve-allison.github.io/Central_Configs/v6"
     assert set(identities) == set(Technique)
     for technique, identity in identities.items():
         assert identity.scheme == FRAMEWORK_SCHEME
         assert technique_curie(technique) == identity.curie
-        if technique in EXPECTED_CENTRAL_TECHNIQUES:
-            assert identity.authority == "central_configs"
-            assert identity.curie == EXPECTED_CENTRAL_TECHNIQUES[technique]
-            assert COE_CURIE_RE.match(identity.curie)
-            assert identity.broader.startswith(f"{FRAMEWORK_SCHEME}#")
-            assert identity.curie in identity.central_concepts
-            assert all(COE_CURIE_RE.match(cid) for cid in identity.central_concepts)
-        else:
-            assert identity.authority == "rdam"
-            assert identity.curie == f"rdmachine:framework/{technique.value}"
-            assert identity.broader == "rdmachine:framework"
-            assert identity.central_concepts == ()
+        assert identity.authority == "central_configs"
+        assert identity.curie == EXPECTED_CENTRAL_TECHNIQUES[technique]
+        assert CENTRAL_ID_RE.match(identity.curie)
+        assert identity.broader.startswith(f"{FRAMEWORK_SCHEME}#")
+        assert identity.curie in identity.central_concepts
+        assert all(CENTRAL_ID_RE.match(cid) for cid in identity.central_concepts)
 
 
 def test_boundaries_are_the_thirteen_production_techniques_and_erst_is_a_formalism() -> None:
@@ -103,12 +103,20 @@ def test_packaged_projection_equals_a_fresh_projection_against_central_sqlite() 
 
 
 def test_central_curies_resolve_to_active_resources_in_central_sqlite() -> None:
-    sqlite_path = CENTRAL / "dist" / "build" / "central.sqlite"
+    sqlite_path = CENTRAL / "dist" / "central.sqlite"
     uri = f"file:{sqlite_path.as_posix()}?mode=ro"
     with sqlite3.connect(uri, uri=True) as conn:
         active = {
             str(row[0]): str(row[1])
-            for row in conn.execute("SELECT id, pref_label FROM resources WHERE status = 'active'").fetchall()
+            for row in conn.execute(
+                """
+                SELECT id, pref_label FROM frameworks WHERE status = 'active'
+                UNION ALL
+                SELECT id, pref_label FROM framework_elements WHERE status = 'active'
+                UNION ALL
+                SELECT id, pref_label FROM entities WHERE status = 'active'
+                """
+            ).fetchall()
         }
     for technique, expected_curie in EXPECTED_CENTRAL_TECHNIQUES.items():
         identity = framework_identities()[technique]
@@ -139,16 +147,18 @@ def test_projection_rejects_inconsistent_provider_bindings(tmp_path: Path, mutat
         case "duplicate_boundary":
             bindings.append(deepcopy(toulmin))
         case "unresolved_curie":
-            toulmin["framework"] = "coe:C99999"
-            toulmin["central_concepts"] = ["coe:C99999"]
+            toulmin["framework"] = "fwk_99999999"
+            toulmin["central_concepts"] = ["fwk_99999999"]
         case "invalid_curie_format":
-            toulmin["framework"] = "coe:invalid"
+            toulmin["framework"] = "fwk_invalid!"
         case "foreign_scheme":
             document["scheme"] = "https://example.invalid/foreign"
         case "rdam_with_central_concepts":
-            centering["central_concepts"] = ["coe:C06101"]
+            centering["authority"] = "rdam"
+            centering["framework"] = "rdmachine:framework/centering"
+            centering["central_concepts"] = ["fwk_02y25q31"]
         case "primary_missing_from_central_concepts":
-            toulmin["central_concepts"] = ["coe:C06102"]
+            toulmin["central_concepts"] = ["fwk_7et9qfsf"]
         case _:
             raise ValueError(f"Unknown mutation: {mutation}")
     mutated_path = tmp_path / "rdam-providers.yaml"
@@ -169,12 +179,12 @@ def test_runtime_rejects_malformed_packaged_projection(
         case "null_label":
             payload["concepts"]["rst"]["label"] = None
         case "invalid_central_curie":
-            payload["concepts"]["rst"]["id"] = "coe:invalid"
-            payload["native_to_curie"]["rst"] = "coe:invalid"
+            payload["concepts"]["rst"]["id"] = "fwk_invalid!"
+            payload["native_to_curie"]["rst"] = "fwk_invalid!"
         case "unknown_technique":
             payload["concepts"]["unknown"] = payload["concepts"]["rst"]
         case "mismatched_lookup_table":
-            payload["native_to_curie"]["rst"] = "coe:C06101"
+            payload["native_to_curie"]["rst"] = "fwk_t57pzfgj"
         case _:
             raise ValueError(f"Unknown mutation: {mutation}")
     resource = tmp_path / "resources" / "framework-identities.json"

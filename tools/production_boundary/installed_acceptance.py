@@ -236,7 +236,7 @@ def _analyse_with_release(
 
 
 def _ontology_interfaces() -> dict[str, object]:
-    """Verify packaged Central_Configs v5.0.0 lookup projections without sibling-repo access."""
+    """Verify packaged Central_Configs v6.0.0 lookup projections without sibling-repo access."""
     from rdam import FRAMEWORK_SCHEME, Technique, framework_identities, technique_curie
     from rdam.ontology import (
         native_vocabulary_alignment,
@@ -250,12 +250,12 @@ def _ontology_interfaces() -> dict[str, object]:
     identities = framework_identities()
     if set(identities) != set(Technique):
         raise AssertionError("installed framework identities do not cover every Technique")
-    if FRAMEWORK_SCHEME != "https://steve-allison.github.io/Central_Configs/v5/schema/coe":
+    if FRAMEWORK_SCHEME != "https://steve-allison.github.io/Central_Configs/v6":
         raise AssertionError(f"unexpected installed FRAMEWORK_SCHEME: {FRAMEWORK_SCHEME}")
-    if technique_curie(Technique.TOULMIN) != "coe:C06101":
-        raise AssertionError("installed Toulmin CURIE did not resolve to coe:C06101")
-    if technique_curie(Technique.CLASSICAL_RHETORIC) != "coe:C06007":
-        raise AssertionError("installed Classical Rhetoric CURIE did not resolve to coe:C06007")
+    if technique_curie(Technique.TOULMIN) != "fwk_t57pzfgj":
+        raise AssertionError("installed Toulmin identifier did not resolve to fwk_t57pzfgj")
+    if technique_curie(Technique.CLASSICAL_RHETORIC) != "fwk_8dpes96s":
+        raise AssertionError("installed Classical Rhetoric identifier did not resolve to fwk_8dpes96s")
     toulmin = toulmin_role_alignment()
     pdtb = pdtb_sense_alignment()
     walton = walton_profile_alignment(("expert_opinion", "cause_to_effect"))
@@ -288,8 +288,8 @@ def _concept_interfaces() -> dict[str, object]:
     result = link_source(source, ConceptIndex.load())
     if not any(
         mention.quote == "Adobe Analytics"
-        and mention.curie == "coe:C01007"
-        and any(candidate.resource.curie == "coe:C01007" for candidate in mention.candidates)
+        and mention.curie == "ent_qk65xz9v"
+        and any(candidate.resource.curie == "ent_qk65xz9v" for candidate in mention.candidates)
         for mention in result.mentions
     ):
         raise AssertionError("installed concept index did not resolve the documented lexical candidate")

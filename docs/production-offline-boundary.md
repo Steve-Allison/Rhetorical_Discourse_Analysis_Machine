@@ -91,7 +91,7 @@ loader honours it only for the exact manifest it names.
 | Dual-mode gIBIS grammar and provider | `rdam.ibis` | yes |
 | Dual-mode ASPIC+ structured argumentation theory and provider | `rdam.aspic` | yes |
 | LLM-backed discourse, pragmatic, rhetorical, and argumentation providers | `rdam.pdtb`, `rdam.sdrt`, `rdam.speech_acts`, `rdam.classical_rhetoric`, `rdam.argument_mining`, `rdam.toulmin`, `rdam.walton`, `rdam.pragma_dialectics` | yes |
-| Vendored Central distribution and LinkML profile | `ontology/` (repository) | no — generated framework/discourse/technique projections, Walton crosswalk and digest-identified snapshots in `rdam/resources/` |
+| Central_Configs v6.0.0 provider bindings | `ontology/` (repository) | no — generated framework/discourse/technique projections, Walton crosswalk and digest-identified snapshots in `rdam/resources/` |
 | Corpora and corpus conversion | `workbench.corpus` | no |
 | Training and calibration | `workbench.training` | no |
 | Evaluation and benchmarking | `workbench.evaluation` | no |

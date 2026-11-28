@@ -1,4 +1,4 @@
-"""Golden proper-noun entity-linking and NIL-abstention benchmark against Central_Configs v5.0.0."""
+"""Golden proper-noun entity-linking and NIL-abstention benchmark against Central_Configs v6.0.0."""
 
 from pathlib import Path
 from typing import Any, cast
@@ -17,25 +17,28 @@ def _load_golden_cases() -> list[dict[str, Any]]:
     raw = yaml.safe_load(_GOLDEN_PATH.read_bytes())
     assert isinstance(raw, dict)
     doc = cast(dict[str, Any], raw)
-    assert doc["benchmark_id"] == "coe:benchmark/golden_grounding_v5"
-    assert str(doc["version"]) == "5.0.0"
+    assert str(doc["schema_version"]) == "6.0.0"
     raw_cases = doc["cases"]
     assert isinstance(raw_cases, list)
     cases = cast(list[dict[str, Any]], raw_cases)
-    assert len(cases) == 200
+    assert len(cases) == 222
     return cases
 
 
-def test_golden_grounding_200_benchmark_parity() -> None:
+def test_golden_grounding_222_benchmark_parity() -> None:
     index = ConceptIndex.load()
     cases = _load_golden_cases()
+    canonical_by_id = {
+        res.curie: (res.replaced_by or res.curie)
+        for res in index.projection.resources
+    }
 
     llm_rule_curies = {
         entry.curie
         for entry in index.projection.entries
         if entry.requires_llm_disambiguation
     }
-    assert llm_rule_curies, "expected Central_Configs v5.0.0 to declare Stage 2 LLM disambiguation rules"
+    assert llm_rule_curies, "expected Central_Configs v6.0.0 to declare Stage 2 LLM disambiguation rules"
 
     deterministic_count = 0
     nil_count = 0
@@ -46,12 +49,17 @@ def test_golden_grounding_200_benchmark_parity() -> None:
         case_id = str(case["id"])
         category = str(case["category"])
         text = str(case["text"])
-        expected_curies = sorted(str(c) for c in case["expected_curies"])
+        raw_expected: object = case.get("expected_ids")
+        expected_curies = (
+            sorted(str(c) for c in cast(list[object], raw_expected))
+            if isinstance(raw_expected, list)
+            else []
+        )
 
         result = link_source(SourceArtifact.from_text(text, source_name=case_id), index)
-        unique_curies = sorted({m.curie for m in result.mentions if m.curie is not None})
+        unique_curies = sorted({canonical_by_id[m.curie] for m in result.mentions if m.curie is not None})
         ambiguous_mentions = [m for m in result.mentions if m.ambiguous]
-        all_candidate_curies = sorted({c for m in result.mentions for c in m.candidate_curies})
+        all_candidate_curies = sorted({canonical_by_id[c] for m in result.mentions for c in m.candidate_curies})
 
         if category.startswith("nil_"):
             nil_count += 1
@@ -68,7 +76,7 @@ def test_golden_grounding_200_benchmark_parity() -> None:
                     f"got {all_candidate_curies} (unique={unique_curies})"
                 )
             # Substrate scan_text_mentions emits only deterministic hard links, never ambiguous candidates.
-            scanned_curies = sorted({curie for _, _, curie in scan_text_mentions(text, index)})
+            scanned_curies = sorted({canonical_by_id[curie] for _, _, curie in scan_text_mentions(text, index)})
             if scanned_curies != unique_curies:
                 failures.append(
                     f"{case_id} ({category}): scan_text_mentions={scanned_curies} != unique_curies={unique_curies}"
@@ -79,7 +87,7 @@ def test_golden_grounding_200_benchmark_parity() -> None:
                 failures.append(
                     f"{case_id} ({category}): expected deterministic curies={expected_curies}, got {unique_curies}"
                 )
-            scanned_curies = sorted({curie for _, _, curie in scan_text_mentions(text, index)})
+            scanned_curies = sorted({canonical_by_id[curie] for _, _, curie in scan_text_mentions(text, index)})
             if scanned_curies != expected_curies:
                 failures.append(
                     f"{case_id} ({category}): scan_text_mentions={scanned_curies} != expected={expected_curies}"
@@ -87,15 +95,16 @@ def test_golden_grounding_200_benchmark_parity() -> None:
 
     assert not failures, "\n".join(failures)
     assert nil_count == 40
-    assert deterministic_count == 190
+    assert deterministic_count == 212
     assert llm_disambiguation_count == 10
 
 
 def test_craft_rhetoric_and_discourse_firewall() -> None:
     index = ConceptIndex.load()
     forbidden_collections = {
-        "story_frameworks",
+        "frameworks",
         "framework_stages",
+        "argument_components",
         "argument_schemes",
         "discourse_relations",
         "rhetorical_moves",
@@ -103,10 +112,12 @@ def test_craft_rhetoric_and_discourse_firewall() -> None:
         "instructional_methods",
         "visual_principles",
         "rubrics",
-        "diagnostic_detectors",
+        "diagnostic_signals",
+        "market_category",
+        "audience_profile",
     }
     assert forbidden_collections.isdisjoint(index.domains)
     for resource in index.projection.resources:
-        assert not resource.curie.startswith(("coe:C06", "coe:C09"))
+        assert resource.curie.startswith("ent_")
     with pytest.raises(ValueError, match="unknown ontology domains"):
         ConceptIndex.load(domains=("discourse_relations",))

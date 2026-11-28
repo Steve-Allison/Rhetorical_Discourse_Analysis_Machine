@@ -207,11 +207,11 @@ ship in core `[project.dependencies]` (`pyproject.toml:44-45`), leaving `http`, 
 
 ## Shared subject-matter linking and Central_Configs
 
-`rdam.concepts` consumes `Central_Configs` v5.0.0 proper-noun surface rules (`LinkableProperNoun`
-only, `../Central_Configs/AGENTS.md` Rule 6) and emits deterministic Stage 1 lexical mention
-evidence; see `docs/concept-linking.md`. `Central_Configs` (`../Central_Configs`) is the
-sole shared authority, with zero vendored YAML snapshots in this repository. After it
-changes: rebuild `../Central_Configs` (`pixi run build`), then run
+`rdam.concepts` consumes `Central_Configs` v6.0.0 proper-noun surface rules (`surface_rules`
+over linkable proper-noun entities only, `../Central_Configs/AGENTS.md`) and emits deterministic
+Stage 1 lexical mention evidence; see `docs/concept-linking.md`. `Central_Configs`
+(`../Central_Configs`) is the sole shared authority, with zero vendored YAML snapshots in this
+repository. After it changes: rebuild `../Central_Configs` (`pixi run build`), then run
 `pixi run project-framework-identities`, `pixi run project-discourse-concepts`,
 `pixi run compile-concept-index`, and `pixi run ontology-validate`.
 `tests/concepts/test_ontology.py` and `tests/concepts/test_golden_grounding.py` verify parity
@@ -220,7 +220,7 @@ and Stage 1 grounding against `../Central_Configs`.
 ## Where things are
 
 The annotated source tree is the first section of `.claude/rules/architecture.md`. Outside
-`rdam/`: `ontology/` (the `rdam` LinkML application profile and `rdam-providers.yaml`),
+`rdam/`: `ontology/` (provider bindings to `Central_Configs` v6.0.0 in `rdam-providers.yaml`),
 `tools/production_boundary/` (boundary inspection, build, artifact validation,
 clean install, `rst-baseline`), `workbench/` (offline corpus, training, evaluation,
 model-store release tooling; `workbench/erst/` is the suspended eRST work), and

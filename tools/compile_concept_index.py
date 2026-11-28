@@ -1,14 +1,30 @@
-"""Build-only compiler: project Central_Configs v5.0.0 LinkableProperNoun surface rules from central.sqlite."""
+"""Build-only compiler: project Central_Configs v6.0.0 linkable proper-noun surface rules from central.sqlite."""
 
 import argparse
 import json
 from pathlib import Path
 import sqlite3
-from typing import Any, cast
-
-import yaml
+from typing import Any, Final, cast
 
 from rdam.concepts.index import IndexProjection, LexicalEntry, SemanticResource
+
+EXPECTED_SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v6"
+EXPECTED_VERSION: Final = "6.0.0"
+
+ALLOWED_PROPER_NOUN_DOMAINS: Final[frozenset[str]] = frozenset(
+    {
+        "add_on",
+        "ai_agent",
+        "ai_model",
+        "capability",
+        "edition",
+        "offering",
+        "organisation",
+        "suite",
+        "surface",
+        "technical_standard",
+    }
+)
 
 
 def _mapping(value: object) -> dict[str, Any]:
@@ -28,69 +44,30 @@ def _string_tuple(raw_json: object, field_name: str) -> tuple[str, ...]:
     return tuple(cast(list[str], parsed))
 
 
-def _allowed_proper_noun_collections(root: Path) -> tuple[str, str, frozenset[str]]:
-    schema_path = (root / "schema/coe.linkml.yaml").resolve()
+def _verify_domain_schema(root: Path) -> frozenset[str]:
+    schema_path = (root / "schemas/domain_module.schema.json").resolve()
     if not schema_path.is_file():
-        raise FileNotFoundError(f"Central_Configs v5 schema not found: {schema_path}")
-    root_schema = _mapping(yaml.safe_load(schema_path.read_bytes()))
-    distribution_id = str(root_schema["id"])
-    version = str(root_schema["version"])
-
-    classes: dict[str, dict[str, Any]] = {}
-    slots: dict[str, dict[str, Any]] = {}
-    loaded: set[Path] = set()
-
-    def _load_schema(path: Path) -> None:
-        resolved = path.resolve()
-        if resolved in loaded:
-            return
-        if not resolved.is_relative_to(root):
-            raise ValueError(f"schema import escapes distribution root: {path}")
-        if not resolved.is_file():
-            raise FileNotFoundError(f"imported LinkML module not found: {resolved}")
-        loaded.add(resolved)
-        doc = _mapping(yaml.safe_load(resolved.read_bytes()))
-        for imported in doc.get("imports", []):
-            if imported == "linkml:types":
-                continue
-            _load_schema(resolved.parent / f"{imported}.yaml")
-        for cls_name, cls_def in _mapping(doc.get("classes", {})).items():
-            classes[cls_name] = _mapping(cls_def)
-        for slot_name, slot_def in _mapping(doc.get("slots", {})).items():
-            slots[slot_name] = _mapping(slot_def)
-
-    _load_schema(schema_path)
-
-    def _mixes_in_proper_noun(cls_name: str) -> bool:
-        current: str | None = cls_name
-        while current is not None and current in classes:
-            cls_def = classes[current]
-            mixins = cls_def.get("mixins", [])
-            if isinstance(mixins, list) and "LinkableProperNoun" in mixins:
-                return True
-            parent = cls_def.get("is_a")
-            current = parent if isinstance(parent, str) else None
-        return False
-
-    module_slots = classes["KnowledgeModule"].get("slots", [])
-    allowed = frozenset(
-        slot_name
-        for slot_name in module_slots
-        if isinstance(slot_name, str)
-        and slot_name in slots
-        and isinstance(slots[slot_name].get("range"), str)
-        and _mixes_in_proper_noun(str(slots[slot_name]["range"]))
-    )
-    if not allowed:
-        raise ValueError("schema declared zero LinkableProperNoun collections")
-    return distribution_id, version, allowed
+        raise FileNotFoundError(f"Central_Configs v6 domain schema not found: {schema_path}")
+    schema_doc = _mapping(json.loads(schema_path.read_text(encoding="utf-8")))
+    defs = _mapping(schema_doc.get("$defs", {}))
+    linkable_defs = {
+        cls_name
+        for cls_name, cls_schema in defs.items()
+        if "surface_rules" in _mapping(_mapping(cls_schema).get("properties", {}))
+    }
+    expected_defs = {"Organisation", "CatalogItem", "Capability", "TechnicalStandard"}
+    if linkable_defs != expected_defs:
+        raise ValueError(
+            f"Rule 6 firewall mismatch in domain_module.schema.json: expected {sorted(expected_defs)}, got {sorted(linkable_defs)}"
+        )
+    return ALLOWED_PROPER_NOUN_DOMAINS
 
 
 def compile_distribution(root: Path) -> IndexProjection:
-    """Compile LinkableProperNoun resources and SurfaceMatchRules from Central_Configs v5.0.0."""
+    """Compile linkable proper-noun entities and SurfaceMatchRules from Central_Configs v6.0.0."""
     root = root.resolve()
-    distribution_id, version, allowed_collections = _allowed_proper_noun_collections(root)
-    db_path = (root / "dist/build/central.sqlite").resolve()
+    allowed_collections = _verify_domain_schema(root)
+    db_path = (root / "dist/central.sqlite").resolve()
     if not db_path.is_file():
         raise FileNotFoundError(f"Central_Configs SQLite store not found: {db_path}")
 
@@ -99,23 +76,38 @@ def compile_distribution(root: Path) -> IndexProjection:
 
     with sqlite3.connect(f"file:{db_path}?mode=ro", uri=True) as conn:
         conn.row_factory = sqlite3.Row
+        meta = {
+            str(row["key"]): str(row["value"])
+            for row in conn.execute("SELECT key, value FROM authority_meta").fetchall()
+        }
+        distribution_id = meta.get("authority_scheme", "")
+        version = meta.get("authority_version", "")
+        if distribution_id != EXPECTED_SCHEME:
+            raise ValueError(f"Expected authority_scheme {EXPECTED_SCHEME!r}, got {distribution_id!r}")
+        if version != EXPECTED_VERSION:
+            raise ValueError(f"Expected authority_version {EXPECTED_VERSION!r}, got {version!r}")
+
         disallowed = conn.execute(
-            f"SELECT DISTINCT collection_name FROM match_lexicon WHERE collection_name NOT IN ({placeholders})",
+            f"SELECT DISTINCT COALESCE(catalog_kind, node_kind) AS collection_name "
+            f"FROM surface_rules WHERE COALESCE(catalog_kind, node_kind) NOT IN ({placeholders})",
             sorted_allowed,
         ).fetchall()
         if disallowed:
             names = [str(row["collection_name"]) for row in disallowed]
-            raise ValueError(f"Rule 6 firewall violation: non-LinkableProperNoun collection in match_lexicon: {names}")
+            raise ValueError(f"Rule 6 firewall violation: non-linkable domain in surface_rules: {names}")
 
         resource_rows = conn.execute(
-            f"SELECT id, collection_name, pref_label, definition, status "
-            f"FROM resources WHERE collection_name IN ({placeholders}) ORDER BY id",
+            f"SELECT id, COALESCE(catalog_kind, node_kind) AS collection_name, "
+            f"pref_label, definition, status, replaced_by "
+            f"FROM entities WHERE COALESCE(catalog_kind, node_kind) IN ({placeholders}) ORDER BY id",
             sorted_allowed,
         ).fetchall()
         lexicon_rows = conn.execute(
-            "SELECT curie, pref_label, collection_name, surface, match_policy, case_sensitive, "
-            "anchor_window_tokens, requires_llm_disambiguation, context_anchors_json, negative_phrases_json "
-            "FROM match_lexicon ORDER BY curie, surface, match_policy"
+            "SELECT entity_id AS curie, pref_label, COALESCE(catalog_kind, node_kind) AS collection_name, "
+            "surface, match_policy, case_sensitive, anchor_window_tokens, requires_llm_disambiguation, "
+            "json(context_anchors_jsonb) AS context_anchors_json, "
+            "json(negative_phrases_jsonb) AS negative_phrases_json "
+            "FROM surface_rules ORDER BY entity_id, surface, match_policy"
         ).fetchall()
 
     resources = tuple(
@@ -126,6 +118,7 @@ def compile_distribution(root: Path) -> IndexProjection:
                 "definition": row["definition"],
                 "collection_name": row["collection_name"],
                 "status": row["status"],
+                "replaced_by": row["replaced_by"],
             }
         )
         for row in resource_rows

@@ -1,4 +1,4 @@
-"""Discourse and technique projections match Central_Configs v5.0.0 and reject broken IDs."""
+"""Discourse and technique projections match Central_Configs v6.0.0 and reject broken IDs."""
 
 from copy import deepcopy
 from pathlib import Path
@@ -36,18 +36,18 @@ def test_packaged_discourse_projection_matches_central_sqlite() -> None:
     assert (ROOT / OUTPUT).read_text(encoding="utf-8") == render(project(CENTRAL))
 
 
-def test_toulmin_guide_resolves_every_native_role_to_v5_curies() -> None:
+def test_toulmin_guide_resolves_every_native_role_to_v6_identifiers() -> None:
     alignment = toulmin_role_alignment()
     native_roles = HistoricalLayoutOutput.model_json_schema()["properties"]["elements_present"]["items"]["enum"]
     assert {mapping.native_value for mapping in alignment.mappings} == set(native_roles)
     authority = project(CENTRAL)
     expected_curies = {
-        "claim": "coe:C06101",
-        "grounds": "coe:C06102",
-        "warrant": "coe:C06103",
-        "backing": "coe:C06104",
-        "qualifier": "coe:C06105",
-        "rebuttal": "coe:C06106",
+        "claim": "fwk_02y25q31",
+        "grounds": "fwk_7et9qfsf",
+        "warrant": "fwk_c6w20smg",
+        "backing": "fwk_fqemdz0y",
+        "qualifier": "fwk_wpyhzr2t",
+        "rebuttal": "fwk_h3anbxta",
     }
     for mapping in alignment.mappings:
         assert mapping.concept_id == expected_curies[mapping.native_value]
@@ -68,9 +68,9 @@ def test_pdtb_vocabulary_maps_supported_senses_and_tracks_unmapped_explicitly() 
     mapped = {mapping.native_value: mapping for mapping in alignment.mappings}
     assert set(mapped).isdisjoint(alignment.unmapped_native_values)
     assert set(mapped) | set(alignment.unmapped_native_values) == {sense.value for sense in PdtbSense}
-    assert mapped[PdtbSense.COMPARISON_CONTRAST].concept_id == "coe:C06126"
+    assert mapped[PdtbSense.COMPARISON_CONTRAST].concept_id == "fwk_j1gctaht"
     assert mapped[PdtbSense.COMPARISON_CONTRAST].relationship == "exact"
-    assert mapped[PdtbSense.CONTINGENCY_CAUSE_RESULT].concept_id == "coe:C06123"
+    assert mapped[PdtbSense.CONTINGENCY_CAUSE_RESULT].concept_id == "fwk_1smby2jd"
     assert mapped[PdtbSense.CONTINGENCY_CAUSE_RESULT].relationship == "exact"
     assert "Expansion.Conjunction" in alignment.unmapped_native_values
     payload = alignment.model_dump()
@@ -109,7 +109,7 @@ def test_registered_inventory_is_complete_and_cannot_be_forged(framework: Aligne
 def test_saved_alignment_rejects_unknown_canonical_reference() -> None:
     alignment = toulmin_role_alignment()
     payload = alignment.model_dump()
-    payload["mappings"][0]["concept_id"] = "coe:C99999"
+    payload["mappings"][0]["concept_id"] = "fwk_99999999"
     with pytest.raises(ValueError, match="canonical reference"):
         type(alignment).model_validate(payload)
 
@@ -134,19 +134,19 @@ def test_discourse_projection_rejects_invalid_references(mutation: str) -> None:
     projection = deepcopy(project(CENTRAL))
     concepts = cast(dict[str, dict[str, Any]], projection["concepts"])
     stage_id = next(cid for cid, item in concepts.items() if item["collection_name"] == "framework_stages")
-    framework_id = str(concepts[stage_id]["payload"]["stage_of_framework"])
+    framework_id = str(concepts[stage_id]["payload"]["framework"])
     active_ids = set(concepts)
     match mutation:
         case "foreign_scheme":
             concepts[stage_id]["in_scheme"] = "https://example.invalid/foreign"
         case "missing_stage_parent":
-            concepts[stage_id]["payload"]["stage_of_framework"] = "coe:C99999"
+            concepts[stage_id]["payload"]["framework"] = "fwk_99999999"
         case "self_stage_parent":
-            concepts[stage_id]["payload"]["stage_of_framework"] = stage_id
+            concepts[stage_id]["payload"]["framework"] = stage_id
         case "cycle":
-            concepts[framework_id]["payload"]["stage_of_framework"] = stage_id
+            concepts[framework_id]["payload"]["framework"] = stage_id
         case "unresolved_linked":
-            concepts[stage_id]["payload"]["linked_concepts"] = ["coe:C99999"]
+            concepts[stage_id]["payload"]["linked_nodes"] = ["fwk_99999999"]
         case _:
             raise ValueError(f"Unknown mutation: {mutation}")
     with pytest.raises(ValueError):
