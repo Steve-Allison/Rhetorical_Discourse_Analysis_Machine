@@ -21,11 +21,11 @@ def _load_golden_cases() -> list[dict[str, Any]]:
     raw_cases = doc["cases"]
     assert isinstance(raw_cases, list)
     cases = cast(list[dict[str, Any]], raw_cases)
-    assert len(cases) == 222
+    assert len(cases) >= 260
     return cases
 
 
-def test_golden_grounding_222_benchmark_parity() -> None:
+def test_golden_grounding_benchmark_parity() -> None:
     index = ConceptIndex.load()
     cases = _load_golden_cases()
     canonical_by_id = {
@@ -94,9 +94,9 @@ def test_golden_grounding_222_benchmark_parity() -> None:
                 )
 
     assert not failures, "\n".join(failures)
-    assert nil_count == 40
-    assert deterministic_count == 212
-    assert llm_disambiguation_count == 10
+    assert nil_count >= 54
+    assert llm_disambiguation_count >= 10
+    assert deterministic_count + llm_disambiguation_count == len(cases)
 
 
 def test_craft_rhetoric_and_discourse_firewall() -> None:

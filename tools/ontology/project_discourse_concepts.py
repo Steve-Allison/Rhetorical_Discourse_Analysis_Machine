@@ -102,22 +102,33 @@ PDTB3_SENSE_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
 }
 
 IBIS_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "issue": ("fwk_m2z05128", "broader"),
-    "position": ("fwk_m2z05128", "broader"),
-    "argument": ("fwk_m2z05128", "broader"),
-    "responds_to": ("fwk_m2z05128", "broader"),
-    "supports": ("fwk_m2z05128", "broader"),
-    "objects_to": ("fwk_m2z05128", "broader"),
+    "issue": ("fwk_xwcd255r", "exact"),
+    "position": ("fwk_f7e50knb", "exact"),
+    "argument": ("fwk_00t78bjj", "exact"),
+    "responds_to": ("fwk_ws0z64ev", "exact"),
+    "supports": ("fwk_5fdp90j3", "exact"),
+    "objects_to": ("fwk_ba4tpzcp", "exact"),
+    "generalizes": ("fwk_x3549hng", "exact"),
+    "specializes": ("fwk_tbb7m77c", "exact"),
+    "replaces": ("fwk_6vrmbyrf", "exact"),
+    "questions": ("fwk_bxs46bzk", "exact"),
+    "is_suggested_by": ("fwk_52xy5mmk", "exact"),
 }
 
 DUNG_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "attacks": ("fwk_h3anbxta", "broader"),
+    "arguments": ("fwk_jzj5925c", "exact"),
+    "attacks": ("fwk_vyg79gfy", "exact"),
 }
 
 CLASSICAL_RHETORIC_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "ethos": ("fwk_8dpes96s", "broader"),
-    "pathos": ("fwk_8dpes96s", "broader"),
-    "logos": ("fwk_8dpes96s", "broader"),
+    "ethos": ("fwk_mqba91f6", "exact"),
+    "pathos": ("fwk_pejtvzef", "exact"),
+    "logos": ("fwk_snmrbxr3", "exact"),
+}
+
+SDRT_STRUCTURAL_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
+    "coordinating": ("fwk_s1b36g97", "exact"),
+    "subordinating": ("fwk_jrrhwqes", "exact"),
 }
 
 SDRT_RELATION_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
@@ -491,7 +502,7 @@ def project_vocabularies(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
             concepts=concepts,
         ),
         "sdrt": _build_lookup_table(
-            bindings={},
+            bindings=SDRT_STRUCTURAL_BINDINGS,
             native_inventory=sdrt_structural_inventory,
             concepts=concepts,
         ),

@@ -8,6 +8,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "ISO 24617-8 Core Discourse Relations"
     },
+    "fwk_00t78bjj": {
+      "collection_name": "argument_components",
+      "id": "fwk_00t78bjj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "IBIS Argument Node"
+    },
     "fwk_02y25q31": {
       "collection_name": "argument_components",
       "id": "fwk_02y25q31",
@@ -38,6 +44,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Challenger Commercial Teaching Stage 4: Emotional Impact"
     },
+    "fwk_0phxwty4": {
+      "collection_name": "framework_stages",
+      "id": "fwk_0phxwty4",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Smooth-Shift Transition"
+    },
     "fwk_0t8z5nqa": {
       "collection_name": "discourse_relations",
       "id": "fwk_0t8z5nqa",
@@ -49,6 +61,12 @@
       "id": "fwk_1hat8xt8",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Position to Know"
+    },
+    "fwk_1rm72j3z": {
+      "collection_name": "argument_components",
+      "id": "fwk_1rm72j3z",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Defeasible Inference Rule"
     },
     "fwk_1smby2jd": {
       "collection_name": "discourse_relations",
@@ -74,11 +92,11 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Sparkline Stage 3: Contrast Alternation"
     },
-    "fwk_2718s520": {
-      "collection_name": "framework_stages",
-      "id": "fwk_2718s520",
+    "fwk_2b80dhpt": {
+      "collection_name": "argument_components",
+      "id": "fwk_2b80dhpt",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing Stage 3: Action"
+      "label": "Argument Mining Major Claim"
     },
     "fwk_2e1nfe4z": {
       "collection_name": "framework_stages",
@@ -86,11 +104,29 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "LAER Stage 3: Explore"
     },
+    "fwk_2vkc6xjv": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_2vkc6xjv",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Commissive Illocution"
+    },
+    "fwk_39refb7r": {
+      "collection_name": "argument_components",
+      "id": "fwk_39refb7r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Rebutting Attack"
+    },
     "fwk_3gf521r5": {
       "collection_name": "frameworks",
       "id": "fwk_3gf521r5",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Minto Pyramid & SCQA Architecture"
+    },
+    "fwk_3pk93hfx": {
+      "collection_name": "framework_stages",
+      "id": "fwk_3pk93hfx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 3: Concrete (Sensory & Operational Specifics)"
     },
     "fwk_3xdydyyc": {
       "collection_name": "rhetorical_moves",
@@ -110,29 +146,29 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "CSC Stage 5: Reporting & Content Insights"
     },
-    "fwk_4k8r7ybc": {
-      "collection_name": "framework_stages",
-      "id": "fwk_4k8r7ybc",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing Stage 4: Result"
-    },
-    "fwk_4mh4es24": {
-      "collection_name": "framework_stages",
-      "id": "fwk_4mh4es24",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing Stage 2: Opportunity"
-    },
     "fwk_4qnpra4j": {
       "collection_name": "rhetorical_moves",
       "id": "fwk_4qnpra4j",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Stakes-First Commercial Tension Hook"
     },
+    "fwk_52xy5mmk": {
+      "collection_name": "argument_components",
+      "id": "fwk_52xy5mmk",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Is-Suggested-By Relation"
+    },
     "fwk_55r5nsbh": {
       "collection_name": "framework_stages",
       "id": "fwk_55r5nsbh",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Jobs to Be Done Discovery Stage 1: Define Job Executor & Context"
+    },
+    "fwk_5fdp90j3": {
+      "collection_name": "argument_components",
+      "id": "fwk_5fdp90j3",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Supports Relation"
     },
     "fwk_5gh7zdf0": {
       "collection_name": "frameworks",
@@ -158,11 +194,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Duarte Sparkline Contrast Arc"
     },
+    "fwk_6vrmbyrf": {
+      "collection_name": "argument_components",
+      "id": "fwk_6vrmbyrf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Replaces Relation"
+    },
     "fwk_6yr4jg8v": {
       "collection_name": "framework_stages",
       "id": "fwk_6yr4jg8v",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Monroe Stage 2: Need"
+    },
+    "fwk_78rcqv03": {
+      "collection_name": "argument_components",
+      "id": "fwk_78rcqv03",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Preferred Extension"
     },
     "fwk_7b783w98": {
       "collection_name": "frameworks",
@@ -182,11 +230,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "MEDDPICC Qualification Framework Stage 7: Champion"
     },
+    "fwk_7p1bcpfm": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_7p1bcpfm",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Correction & Revision"
+    },
     "fwk_7ycsyfgz": {
       "collection_name": "frameworks",
       "id": "fwk_7ycsyfgz",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "MEDDPICC Qualification Framework"
+    },
+    "fwk_7yrjev5s": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_7yrjev5s",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Kairos (Situational Timing & Window)"
     },
     "fwk_81z3d9bd": {
       "collection_name": "framework_stages",
@@ -200,6 +260,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "CSC Stage 1: Workflow & Planning"
     },
+    "fwk_881m4tnv": {
+      "collection_name": "argument_components",
+      "id": "fwk_881m4tnv",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Stable Extension"
+    },
     "fwk_8dpes96s": {
       "collection_name": "frameworks",
       "id": "fwk_8dpes96s",
@@ -212,11 +278,35 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Pragma-Dialectics & Strategic Manoeuvring"
     },
+    "fwk_93de50t0": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_93de50t0",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Layout, Syntactic & Lexical Signal"
+    },
     "fwk_98nmptad": {
       "collection_name": "argument_schemes",
       "id": "fwk_98nmptad",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Slippery Slope Argument"
+    },
+    "fwk_9eyg50ty": {
+      "collection_name": "framework_stages",
+      "id": "fwk_9eyg50ty",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 5: Emotional (Stakeholder Identity & Relief)"
+    },
+    "fwk_9g0dkc58": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_9g0dkc58",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Explicit Discourse Marker Signal"
+    },
+    "fwk_9ntbda59": {
+      "collection_name": "argument_components",
+      "id": "fwk_9ntbda59",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Argument Mining Attack Relation"
     },
     "fwk_9y94fcf5": {
       "collection_name": "framework_stages",
@@ -230,11 +320,35 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Verbal Classification"
     },
+    "fwk_a28d7d86": {
+      "collection_name": "framework_stages",
+      "id": "fwk_a28d7d86",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 1: Simple (Commander's Intent)"
+    },
     "fwk_a3hpbgew": {
       "collection_name": "framework_stages",
       "id": "fwk_a3hpbgew",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SOAR Stage 4: Result"
+    },
+    "fwk_a3xwv27e": {
+      "collection_name": "framework_stages",
+      "id": "fwk_a3xwv27e",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 6: Stories (Mental Flight Simulation)"
+    },
+    "fwk_aaf31a75": {
+      "collection_name": "argument_components",
+      "id": "fwk_aaf31a75",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Grounded Extension"
+    },
+    "fwk_aaja6s2r": {
+      "collection_name": "framework_stages",
+      "id": "fwk_aaja6s2r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SPIN Stage 1: Situation Questions"
     },
     "fwk_aajt9h9t": {
       "collection_name": "framework_stages",
@@ -242,11 +356,29 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SCQA Stage 1: Situation"
     },
+    "fwk_abqphh4n": {
+      "collection_name": "argument_components",
+      "id": "fwk_abqphh4n",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Undermining Attack"
+    },
+    "fwk_am7xe441": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_am7xe441",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Assertive Illocution"
+    },
     "fwk_axqbtkmq": {
       "collection_name": "framework_stages",
       "id": "fwk_axqbtkmq",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Challenger Commercial Teaching Stage 2: The Reframe"
+    },
+    "fwk_axzryfh2": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_axzryfh2",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Background Framing"
     },
     "fwk_b7ds9f9r": {
       "collection_name": "frameworks",
@@ -254,11 +386,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Segmented Discourse Representation Theory (SDRT)"
     },
+    "fwk_ba4tpzcp": {
+      "collection_name": "argument_components",
+      "id": "fwk_ba4tpzcp",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Objects-To Relation"
+    },
     "fwk_bhfb3vcy": {
       "collection_name": "frameworks",
       "id": "fwk_bhfb3vcy",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "And-But-Therefore (ABT) Narrative Spine"
+    },
+    "fwk_bxs46bzk": {
+      "collection_name": "argument_components",
+      "id": "fwk_bxs46bzk",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Questions Relation"
     },
     "fwk_c6w20smg": {
       "collection_name": "argument_components",
@@ -271,6 +415,12 @@
       "id": "fwk_cc5nhjyb",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Hierarchical Elaboration"
+    },
+    "fwk_cvznq0st": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_cvznq0st",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Expressive Illocution"
     },
     "fwk_cw314xew": {
       "collection_name": "discourse_relations",
@@ -289,6 +439,12 @@
       "id": "fwk_d2d1xc2e",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "CSC Stage 2: Creation & Production"
+    },
+    "fwk_dv7n64fx": {
+      "collection_name": "framework_stages",
+      "id": "fwk_dv7n64fx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 2: Unexpected (Knowledge Gap)"
     },
     "fwk_dx9215bb": {
       "collection_name": "framework_stages",
@@ -314,6 +470,30 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Contrastive Reframing Pivot"
     },
+    "fwk_f7e50knb": {
+      "collection_name": "argument_components",
+      "id": "fwk_f7e50knb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "IBIS Position Node"
+    },
+    "fwk_f8s3ahp8": {
+      "collection_name": "argument_components",
+      "id": "fwk_f8s3ahp8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Argument Mining Claim Segment"
+    },
+    "fwk_fajva4xj": {
+      "collection_name": "argument_components",
+      "id": "fwk_fajva4xj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Strict Inference Rule"
+    },
+    "fwk_fbfw7k50": {
+      "collection_name": "framework_stages",
+      "id": "fwk_fbfw7k50",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SPIN Stage 2: Problem Questions"
+    },
     "fwk_fbn18an6": {
       "collection_name": "frameworks",
       "id": "fwk_fbn18an6",
@@ -338,11 +518,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Monroe Stage 5: Action"
     },
+    "fwk_gaxd38ty": {
+      "collection_name": "argument_components",
+      "id": "fwk_gaxd38ty",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Argument Mining Support Relation"
+    },
     "fwk_gf4y7d7b": {
       "collection_name": "argument_schemes",
       "id": "fwk_gf4y7d7b",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Correlation-to-Cause Diagnostic Scheme"
+    },
+    "fwk_gh8z2r3x": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_gh8z2r3x",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Declarative Illocution"
     },
     "fwk_gkqz6cv8": {
       "collection_name": "framework_stages",
@@ -374,6 +566,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Toulmin Rebuttal & Boundary Exception"
     },
+    "fwk_hex6degr": {
+      "collection_name": "framework_stages",
+      "id": "fwk_hex6degr",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Confrontation Stage"
+    },
     "fwk_hfjkj3t4": {
       "collection_name": "framework_stages",
       "id": "fwk_hfjkj3t4",
@@ -398,11 +596,29 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "LAER Stage 4: Respond"
     },
+    "fwk_jfbxrwkj": {
+      "collection_name": "argument_components",
+      "id": "fwk_jfbxrwkj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Ordinary Fallible Premise"
+    },
+    "fwk_jrrhwqes": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_jrrhwqes",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Subordinating Discourse Structure"
+    },
     "fwk_jyhr6ajq": {
       "collection_name": "frameworks",
       "id": "fwk_jyhr6ajq",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "LAER Objection Handling Protocol"
+    },
+    "fwk_jzj5925c": {
+      "collection_name": "argument_components",
+      "id": "fwk_jzj5925c",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Abstract Argument Node"
     },
     "fwk_k0qmkxqs": {
       "collection_name": "framework_stages",
@@ -421,6 +637,12 @@
       "id": "fwk_k78m7g7b",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "MEDDPICC Qualification Framework Stage 5: Paper Process"
+    },
+    "fwk_k9bepbap": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_k9bepbap",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Directive Illocution"
     },
     "fwk_k9y9yyp5": {
       "collection_name": "discourse_relations",
@@ -482,11 +704,35 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Issue-Based Information System (IBIS) Deliberation"
     },
+    "fwk_m83phz32": {
+      "collection_name": "framework_stages",
+      "id": "fwk_m83phz32",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Concluding Stage"
+    },
     "fwk_mmqfanf1": {
       "collection_name": "framework_stages",
       "id": "fwk_mmqfanf1",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Sparkline Stage 4: New Bliss"
+    },
+    "fwk_mqba91f6": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_mqba91f6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Ethos (Credibility & Candour Proof)"
+    },
+    "fwk_n16f2d84": {
+      "collection_name": "framework_stages",
+      "id": "fwk_n16f2d84",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Retain Transition"
+    },
+    "fwk_n71ytjwy": {
+      "collection_name": "framework_stages",
+      "id": "fwk_n71ytjwy",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SPIN Stage 4: Need-Payoff Questions"
     },
     "fwk_nr4kr99a": {
       "collection_name": "argument_schemes",
@@ -511,6 +757,12 @@
       "id": "fwk_p90w1q9y",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Popular Opinion"
+    },
+    "fwk_pejtvzef": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_pejtvzef",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Pathos (Stakes & Motivational Proof)"
     },
     "fwk_pfx3dvqh": {
       "collection_name": "framework_stages",
@@ -548,6 +800,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "MEDDPICC Qualification Framework Stage 1: Metrics"
     },
+    "fwk_r6b30hhk": {
+      "collection_name": "argument_components",
+      "id": "fwk_r6b30hhk",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Undercutting Attack"
+    },
     "fwk_r7thy00d": {
       "collection_name": "frameworks",
       "id": "fwk_r7thy00d",
@@ -566,6 +824,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "CSC Stage 3: Asset Management & Governance"
     },
+    "fwk_s1b36g97": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_s1b36g97",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Coordinating Discourse Structure"
+    },
     "fwk_sbwah14k": {
       "collection_name": "framework_stages",
       "id": "fwk_sbwah14k",
@@ -578,17 +842,59 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Conditional Contingency"
     },
+    "fwk_snmrbxr3": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_snmrbxr3",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Logos (Rational & Mechanistic Proof)"
+    },
+    "fwk_sssm8gcf": {
+      "collection_name": "framework_stages",
+      "id": "fwk_sssm8gcf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Continue Transition"
+    },
+    "fwk_t4r2c40h": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_t4r2c40h",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Tree-Breaking Concurrent Relation"
+    },
     "fwk_t57pzfgj": {
       "collection_name": "frameworks",
       "id": "fwk_t57pzfgj",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Toulmin Functional Argumentation Model"
     },
+    "fwk_tbb7m77c": {
+      "collection_name": "argument_components",
+      "id": "fwk_tbb7m77c",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Specializes Relation"
+    },
+    "fwk_tbg6agby": {
+      "collection_name": "framework_stages",
+      "id": "fwk_tbg6agby",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Rough-Shift Transition"
+    },
+    "fwk_tgk0kjmb": {
+      "collection_name": "argument_components",
+      "id": "fwk_tgk0kjmb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Complete Extension"
+    },
     "fwk_vn62htmx": {
       "collection_name": "argument_schemes",
       "id": "fwk_vn62htmx",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Consequences"
+    },
+    "fwk_vyg79gfy": {
+      "collection_name": "argument_components",
+      "id": "fwk_vyg79gfy",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Binary Attack Relation"
     },
     "fwk_vz54s4b8": {
       "collection_name": "frameworks",
@@ -602,11 +908,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SCQA Stage 2: Complication"
     },
+    "fwk_w6hs9br6": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_w6hs9br6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Forward-Looking Centers (Cf)"
+    },
     "fwk_wc1k2hg4": {
       "collection_name": "argument_schemes",
       "id": "fwk_wc1k2hg4",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Sign"
+    },
+    "fwk_whsactvc": {
+      "collection_name": "framework_stages",
+      "id": "fwk_whsactvc",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Argumentation Stage"
     },
     "fwk_wpyhzr2t": {
       "collection_name": "argument_components",
@@ -626,6 +944,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Centering Theory Entity Coherence"
     },
+    "fwk_ws0z64ev": {
+      "collection_name": "argument_components",
+      "id": "fwk_ws0z64ev",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Responds-To Relation"
+    },
     "fwk_wxzxzf8s": {
       "collection_name": "framework_stages",
       "id": "fwk_wxzxzf8s",
@@ -643,6 +967,12 @@
       "id": "fwk_wzpxsxps",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "CSC Stage 4: Delivery & Activation"
+    },
+    "fwk_x3549hng": {
+      "collection_name": "argument_components",
+      "id": "fwk_x3549hng",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Generalizes Relation"
     },
     "fwk_x41hznbn": {
       "collection_name": "frameworks",
@@ -662,29 +992,65 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "ABT Stage 3: Consequence (Therefore)"
     },
+    "fwk_xh8ngrb8": {
+      "collection_name": "framework_stages",
+      "id": "fwk_xh8ngrb8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Opening Stage"
+    },
+    "fwk_xmkj8b8t": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_xmkj8b8t",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Backward-Looking Center (Cb)"
+    },
+    "fwk_xpyxkb97": {
+      "collection_name": "argument_components",
+      "id": "fwk_xpyxkb97",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Argument Mining Premise Segment"
+    },
+    "fwk_xwcd255r": {
+      "collection_name": "argument_components",
+      "id": "fwk_xwcd255r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "IBIS Issue Node"
+    },
+    "fwk_y0ed4hz1": {
+      "collection_name": "rhetorical_moves",
+      "id": "fwk_y0ed4hz1",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Strategic Manoeuvring"
+    },
+    "fwk_y33dc3rn": {
+      "collection_name": "argument_components",
+      "id": "fwk_y33dc3rn",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Axiom Premise"
+    },
     "fwk_y6d4yf10": {
       "collection_name": "framework_stages",
       "id": "fwk_y6d4yf10",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SCQA Stage 4: Governing Answer"
     },
-    "fwk_ygg808d7": {
-      "collection_name": "frameworks",
-      "id": "fwk_ygg808d7",
+    "fwk_ywdy7b94": {
+      "collection_name": "framework_stages",
+      "id": "fwk_ywdy7b94",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing"
+      "label": "SPIN Stage 3: Implication Questions"
+    },
+    "fwk_z9b2ht7a": {
+      "collection_name": "framework_stages",
+      "id": "fwk_z9b2ht7a",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 4: Credible (Testable Proof)"
     },
     "fwk_zhc7x4pn": {
       "collection_name": "rhetorical_moves",
       "id": "fwk_zhc7x4pn",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Unit-Sized Governing Assertion"
-    },
-    "fwk_zzre9hhs": {
-      "collection_name": "framework_stages",
-      "id": "fwk_zzre9hhs",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing Stage 1: Situation"
     },
     "rub_gmppxkbt": {
       "collection_name": "rubrics",
@@ -780,10 +1146,14 @@
   "native_frameworks": {
     "classical_rhetoric": {
       "curie_to_native": {
-        "fwk_8dpes96s": [
-          "ethos",
-          "logos",
+        "fwk_mqba91f6": [
+          "ethos"
+        ],
+        "fwk_pejtvzef": [
           "pathos"
+        ],
+        "fwk_snmrbxr3": [
+          "logos"
         ]
       },
       "declared_inventory": [
@@ -793,26 +1163,29 @@
       ],
       "native_to_curie": {
         "ethos": {
-          "curie": "fwk_8dpes96s",
-          "label": "Aristotelian Rhetorical Proofs & Tactical Moves",
-          "relationship": "broader"
+          "curie": "fwk_mqba91f6",
+          "label": "Aristotelian Ethos (Credibility & Candour Proof)",
+          "relationship": "exact"
         },
         "logos": {
-          "curie": "fwk_8dpes96s",
-          "label": "Aristotelian Rhetorical Proofs & Tactical Moves",
-          "relationship": "broader"
+          "curie": "fwk_snmrbxr3",
+          "label": "Aristotelian Logos (Rational & Mechanistic Proof)",
+          "relationship": "exact"
         },
         "pathos": {
-          "curie": "fwk_8dpes96s",
-          "label": "Aristotelian Rhetorical Proofs & Tactical Moves",
-          "relationship": "broader"
+          "curie": "fwk_pejtvzef",
+          "label": "Aristotelian Pathos (Stakes & Motivational Proof)",
+          "relationship": "exact"
         }
       },
       "unmapped_native_values": []
     },
     "dung": {
       "curie_to_native": {
-        "fwk_h3anbxta": [
+        "fwk_jzj5925c": [
+          "arguments"
+        ],
+        "fwk_vyg79gfy": [
           "attacks"
         ]
       },
@@ -821,25 +1194,53 @@
         "attacks"
       ],
       "native_to_curie": {
+        "arguments": {
+          "curie": "fwk_jzj5925c",
+          "label": "Dung Abstract Argument Node",
+          "relationship": "exact"
+        },
         "attacks": {
-          "curie": "fwk_h3anbxta",
-          "label": "Toulmin Rebuttal & Boundary Exception",
-          "relationship": "broader"
+          "curie": "fwk_vyg79gfy",
+          "label": "Dung Binary Attack Relation",
+          "relationship": "exact"
         }
       },
-      "unmapped_native_values": [
-        "arguments"
-      ]
+      "unmapped_native_values": []
     },
     "ibis": {
       "curie_to_native": {
-        "fwk_m2z05128": [
-          "argument",
-          "issue",
-          "objects_to",
-          "position",
-          "responds_to",
+        "fwk_00t78bjj": [
+          "argument"
+        ],
+        "fwk_52xy5mmk": [
+          "is_suggested_by"
+        ],
+        "fwk_5fdp90j3": [
           "supports"
+        ],
+        "fwk_6vrmbyrf": [
+          "replaces"
+        ],
+        "fwk_ba4tpzcp": [
+          "objects_to"
+        ],
+        "fwk_bxs46bzk": [
+          "questions"
+        ],
+        "fwk_f7e50knb": [
+          "position"
+        ],
+        "fwk_tbb7m77c": [
+          "specializes"
+        ],
+        "fwk_ws0z64ev": [
+          "responds_to"
+        ],
+        "fwk_x3549hng": [
+          "generalizes"
+        ],
+        "fwk_xwcd255r": [
+          "issue"
         ]
       },
       "declared_inventory": [
@@ -857,43 +1258,62 @@
       ],
       "native_to_curie": {
         "argument": {
-          "curie": "fwk_m2z05128",
-          "label": "Issue-Based Information System (IBIS) Deliberation",
-          "relationship": "broader"
+          "curie": "fwk_00t78bjj",
+          "label": "IBIS Argument Node",
+          "relationship": "exact"
+        },
+        "generalizes": {
+          "curie": "fwk_x3549hng",
+          "label": "gIBIS Generalizes Relation",
+          "relationship": "exact"
+        },
+        "is_suggested_by": {
+          "curie": "fwk_52xy5mmk",
+          "label": "gIBIS Is-Suggested-By Relation",
+          "relationship": "exact"
         },
         "issue": {
-          "curie": "fwk_m2z05128",
-          "label": "Issue-Based Information System (IBIS) Deliberation",
-          "relationship": "broader"
+          "curie": "fwk_xwcd255r",
+          "label": "IBIS Issue Node",
+          "relationship": "exact"
         },
         "objects_to": {
-          "curie": "fwk_m2z05128",
-          "label": "Issue-Based Information System (IBIS) Deliberation",
-          "relationship": "broader"
+          "curie": "fwk_ba4tpzcp",
+          "label": "gIBIS Objects-To Relation",
+          "relationship": "exact"
         },
         "position": {
-          "curie": "fwk_m2z05128",
-          "label": "Issue-Based Information System (IBIS) Deliberation",
-          "relationship": "broader"
+          "curie": "fwk_f7e50knb",
+          "label": "IBIS Position Node",
+          "relationship": "exact"
+        },
+        "questions": {
+          "curie": "fwk_bxs46bzk",
+          "label": "gIBIS Questions Relation",
+          "relationship": "exact"
+        },
+        "replaces": {
+          "curie": "fwk_6vrmbyrf",
+          "label": "gIBIS Replaces Relation",
+          "relationship": "exact"
         },
         "responds_to": {
-          "curie": "fwk_m2z05128",
-          "label": "Issue-Based Information System (IBIS) Deliberation",
-          "relationship": "broader"
+          "curie": "fwk_ws0z64ev",
+          "label": "gIBIS Responds-To Relation",
+          "relationship": "exact"
+        },
+        "specializes": {
+          "curie": "fwk_tbb7m77c",
+          "label": "gIBIS Specializes Relation",
+          "relationship": "exact"
         },
         "supports": {
-          "curie": "fwk_m2z05128",
-          "label": "Issue-Based Information System (IBIS) Deliberation",
-          "relationship": "broader"
+          "curie": "fwk_5fdp90j3",
+          "label": "gIBIS Supports Relation",
+          "relationship": "exact"
         }
       },
-      "unmapped_native_values": [
-        "generalizes",
-        "specializes",
-        "replaces",
-        "questions",
-        "is_suggested_by"
-      ]
+      "unmapped_native_values": []
     },
     "pdtb": {
       "curie_to_native": {
@@ -1123,16 +1543,31 @@
       ]
     },
     "sdrt": {
-      "curie_to_native": {},
+      "curie_to_native": {
+        "fwk_jrrhwqes": [
+          "subordinating"
+        ],
+        "fwk_s1b36g97": [
+          "coordinating"
+        ]
+      },
       "declared_inventory": [
         "coordinating",
         "subordinating"
       ],
-      "native_to_curie": {},
-      "unmapped_native_values": [
-        "coordinating",
-        "subordinating"
-      ]
+      "native_to_curie": {
+        "coordinating": {
+          "curie": "fwk_s1b36g97",
+          "label": "SDRT Coordinating Discourse Structure",
+          "relationship": "exact"
+        },
+        "subordinating": {
+          "curie": "fwk_jrrhwqes",
+          "label": "SDRT Subordinating Discourse Structure",
+          "relationship": "exact"
+        }
+      },
+      "unmapped_native_values": []
     },
     "toulmin": {
       "curie_to_native": {
@@ -2253,5 +2688,5 @@
   },
   "scheme": "https://steve-allison.github.io/Central_Configs/v6",
   "source": "../Central_Configs/dist/central.sqlite",
-  "source_sha256": "c4d31176056d9f96f42e94d260b68d31e9dc72e48ceb6f5b27a09270c0ffc92d"
+  "source_sha256": "8c2742dd8bc7f2acd40b7cf72aa45ec20548f3fb5a452a0ac4e58dc3fcd47951"
 }

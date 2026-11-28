@@ -69,6 +69,41 @@
       },
       "wiki_slug": "penn-discourse-treebank"
     },
+    "fwk_00t78bjj": {
+      "collection_name": "argument_components",
+      "definition": "Deliberation node in gIBIS stating an evidentiary reason or trade-off that either supports or objects to a candidate Position.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_00t78bjj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "IBIS Argument Node",
+      "payload": {
+        "aif_node_role": "information_component_i",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Deliberation node in gIBIS stating an evidentiary reason or trade-off that either supports or objects to a candidate Position.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_00t78bjj",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "IBIS Argument Node",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_argument",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
     "fwk_02y25q31": {
       "collection_name": "argument_components",
       "definition": "Explicit, falsifiable proposition or decision conclusion an author asks the audience to accept—never a vague topic noun phrase.",
@@ -144,7 +179,7 @@
     },
     "fwk_06m0syeh": {
       "collection_name": "framework_stages",
-      "definition": "Stage 5 (A New Way) of Challenger Commercial Teaching.",
+      "definition": "Vendor-neutral architectural prescription outlining the operating capabilities required to eliminate the root problem before naming any SKU.",
       "facets": [
         "evangelism",
         "rhetoric"
@@ -154,9 +189,9 @@
       "label": "Challenger Commercial Teaching Stage 5: A New Way",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Gain buyer agreement on the required architectural criteria first.",
         "critical_questions": [],
-        "definition": "Stage 5 (A New Way) of Challenger Commercial Teaching.",
+        "definition": "Vendor-neutral architectural prescription outlining the operating capabilities required to eliminate the root problem before naming any SKU.",
         "element_kind": "stage",
         "facets": [
           "evangelism",
@@ -175,13 +210,13 @@
         "slug": "challenger_commercial_teaching_a_new_way",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "business-evidence-arguments"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "business-evidence-arguments"
     },
     "fwk_0d68srfj": {
       "collection_name": "framework_stages",
-      "definition": "Stage 4 (Identify Switching Anxieties & Habits) of Jobs to Be Done Discovery.",
+      "definition": "Fourth JTBD phase surfacing migration fears, contractual friction, and entrenched team habits that resist adopting a new workflow even when upside is clear.",
       "facets": [
         "evangelism"
       ],
@@ -190,9 +225,9 @@
       "label": "Jobs to Be Done Discovery Stage 4: Identify Switching Anxieties & Habits",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "De-risk adoption by addressing switching anxieties and legacy inertia upfront.",
         "critical_questions": [],
-        "definition": "Stage 4 (Identify Switching Anxieties & Habits) of Jobs to Be Done Discovery.",
+        "definition": "Fourth JTBD phase surfacing migration fears, contractual friction, and entrenched team habits that resist adopting a new workflow even when upside is clear.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -210,13 +245,13 @@
         "slug": "jobs_to_be_done_discovery_identify_switching_anxieties_and_habits",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "jobs-to-be-done"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "jobs-to-be-done"
     },
     "fwk_0k8b26f8": {
       "collection_name": "framework_stages",
-      "definition": "Stage 4 (Emotional Impact) of Challenger Commercial Teaching.",
+      "definition": "Narrative Challenger step illustrating how the quantified breakdown plays out painfully inside a recognisable peer organisation's day-to-day workflow.",
       "facets": [
         "evangelism",
         "rhetoric"
@@ -226,9 +261,9 @@
       "label": "Challenger Commercial Teaching Stage 4: Emotional Impact",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Help stakeholders feel the concrete human friction behind the numbers.",
         "critical_questions": [],
-        "definition": "Stage 4 (Emotional Impact) of Challenger Commercial Teaching.",
+        "definition": "Narrative Challenger step illustrating how the quantified breakdown plays out painfully inside a recognisable peer organisation's day-to-day workflow.",
         "element_kind": "stage",
         "facets": [
           "evangelism",
@@ -247,9 +282,44 @@
         "slug": "challenger_commercial_teaching_emotional_impact",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "business-evidence-arguments"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "business-evidence-arguments"
+    },
+    "fwk_0phxwty4": {
+      "collection_name": "framework_stages",
+      "definition": "Centering transition shifting the backward-looking centre to a new entity that simultaneously occupies grammatical preferred-centre position.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_0phxwty4",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Smooth-Shift Transition",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Centering transition shifting the backward-looking centre to a new entity that simultaneously occupies grammatical preferred-centre position.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wryfdvs2",
+        "id": "fwk_0phxwty4",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "Centering Smooth-Shift Transition",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "centering_smooth_shift_transition",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
     },
     "fwk_0t8z5nqa": {
       "collection_name": "discourse_relations",
@@ -330,6 +400,41 @@
         "wiki_slug": "inductive-argument-evaluation"
       },
       "wiki_slug": "inductive-argument-evaluation"
+    },
+    "fwk_1rm72j3z": {
+      "collection_name": "argument_components",
+      "definition": "Presumptive inference rule in ASPIC+ licensing a tentative conclusion subject to rebutting or undercutting defeat.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_1rm72j3z",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Defeasible Inference Rule",
+      "payload": {
+        "aif_node_role": "inference_scheme_ra",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Presumptive inference rule in ASPIC+ licensing a tentative conclusion subject to rebutting or undercutting defeat.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_fbn18an6",
+        "id": "fwk_1rm72j3z",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "ASPIC+ Defeasible Inference Rule",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aspic_defeasible_rule",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
     },
     "fwk_1smby2jd": {
       "collection_name": "discourse_relations",
@@ -474,44 +579,40 @@
       },
       "wiki_slug": "duarte-methodology"
     },
-    "fwk_2718s520": {
-      "collection_name": "framework_stages",
-      "definition": "Stage 3 (Action) of SOAR Value Discovery & Deal Framing.",
+    "fwk_2b80dhpt": {
+      "collection_name": "argument_components",
+      "definition": "Root thesis stance of a document or speech toward which all subordinate claims and premises converge in computational argument mining.",
       "facets": [
-        "evangelism",
-        "rhetoric",
-        "pedagogy"
+        "rhetoric"
       ],
-      "id": "fwk_2718s520",
+      "id": "fwk_2b80dhpt",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing Stage 3: Action",
+      "label": "Argument Mining Major Claim",
       "payload": {
-        "aif_node_role": null,
+        "aif_node_role": "information_component_i",
         "communicative_intent": null,
         "critical_questions": [],
-        "definition": "Stage 3 (Action) of SOAR Value Discovery & Deal Framing.",
-        "element_kind": "stage",
+        "definition": "Root thesis stance of a document or speech toward which all subordinate claims and premises converge in computational argument mining.",
+        "element_kind": "argument_component",
         "facets": [
-          "evangelism",
-          "rhetoric",
-          "pedagogy"
+          "rhetoric"
         ],
         "former_slugs": [],
-        "framework": "fwk_ygg808d7",
-        "id": "fwk_2718s520",
+        "framework": "fwk_5gh7zdf0",
+        "id": "fwk_2b80dhpt",
         "nuclearity": null,
         "observable_action_verbs": [],
-        "ordinal_rank": 3,
-        "pref_label": "SOAR Value Discovery & Deal Framing Stage 3: Action",
+        "ordinal_rank": 1,
+        "pref_label": "Argument Mining Major Claim",
         "premise_roles": [],
         "scope_note": null,
         "sense_class": null,
-        "slug": "soar_value_discovery_and_deal_framing_action",
+        "slug": "arg_mining_major_claim",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "soar-sales-stage-mapping"
+        "wiki_slug": "argument-mining-pipeline"
       },
-      "wiki_slug": "soar-sales-stage-mapping"
+      "wiki_slug": "argument-mining-pipeline"
     },
     "fwk_2e1nfe4z": {
       "collection_name": "framework_stages",
@@ -541,7 +642,7 @@
         "ordinal_rank": 3,
         "pref_label": "LAER Stage 3: Explore",
         "premise_roles": [],
-        "scope_note": null,
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
         "sense_class": null,
         "slug": "laer_explore",
         "source_uri": null,
@@ -549,6 +650,76 @@
         "wiki_slug": "sales-objection-handling"
       },
       "wiki_slug": "sales-objection-handling"
+    },
+    "fwk_2vkc6xjv": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Illocutionary speech act binding the speaker to a future course of action (world-to-word fit)—such as promising, guaranteeing, or committing to a milestone.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_2vkc6xjv",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Commissive Illocution",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Illocutionary speech act binding the speaker to a future course of action (world-to-word fit)—such as promising, guaranteeing, or committing to a milestone.",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_kq6tjevr",
+        "id": "fwk_2vkc6xjv",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "Searle Commissive Illocution",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "speech_act_commissive",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
+    "fwk_39refb7r": {
+      "collection_name": "argument_components",
+      "definition": "Structured attack in ASPIC+ concluding the contrary of a sub-argument's defeasible-rule conclusion.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_39refb7r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Rebutting Attack",
+      "payload": {
+        "aif_node_role": "conflict_scheme_ca",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Structured attack in ASPIC+ concluding the contrary of a sub-argument's defeasible-rule conclusion.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_fbn18an6",
+        "id": "fwk_39refb7r",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 5,
+        "pref_label": "ASPIC+ Rebutting Attack",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aspic_rebutting_attack",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
     },
     "fwk_3gf521r5": {
       "collection_name": "frameworks",
@@ -576,6 +747,41 @@
         "wiki_slug": "pyramid-principle"
       },
       "wiki_slug": "pyramid-principle"
+    },
+    "fwk_3pk93hfx": {
+      "collection_name": "framework_stages",
+      "definition": "Replace abstract corporate nouns with observable actions, named artefacts, and tangible numbers.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_3pk93hfx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 3: Concrete (Sensory & Operational Specifics)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Replace abstract corporate nouns with observable actions, named artefacts, and tangible numbers.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_qc88h4hf",
+        "id": "fwk_3pk93hfx",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "SUCCESs Principle 3: Concrete (Sensory & Operational Specifics)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "succes_stage_3_concrete",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "succes-framework"
+      },
+      "wiki_slug": "succes-framework"
     },
     "fwk_3xdydyyc": {
       "collection_name": "rhetorical_moves",
@@ -697,84 +903,6 @@
       },
       "wiki_slug": "business-storytelling-frameworks"
     },
-    "fwk_4k8r7ybc": {
-      "collection_name": "framework_stages",
-      "definition": "Stage 4 (Result) of SOAR Value Discovery & Deal Framing.",
-      "facets": [
-        "evangelism",
-        "rhetoric",
-        "pedagogy"
-      ],
-      "id": "fwk_4k8r7ybc",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing Stage 4: Result",
-      "payload": {
-        "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 4 (Result) of SOAR Value Discovery & Deal Framing.",
-        "element_kind": "stage",
-        "facets": [
-          "evangelism",
-          "rhetoric",
-          "pedagogy"
-        ],
-        "former_slugs": [],
-        "framework": "fwk_ygg808d7",
-        "id": "fwk_4k8r7ybc",
-        "nuclearity": null,
-        "observable_action_verbs": [],
-        "ordinal_rank": 4,
-        "pref_label": "SOAR Value Discovery & Deal Framing Stage 4: Result",
-        "premise_roles": [],
-        "scope_note": null,
-        "sense_class": null,
-        "slug": "soar_value_discovery_and_deal_framing_result",
-        "source_uri": null,
-        "status": "active",
-        "wiki_slug": "soar-sales-stage-mapping"
-      },
-      "wiki_slug": "soar-sales-stage-mapping"
-    },
-    "fwk_4mh4es24": {
-      "collection_name": "framework_stages",
-      "definition": "Stage 2 (Opportunity) of SOAR Value Discovery & Deal Framing.",
-      "facets": [
-        "evangelism",
-        "rhetoric",
-        "pedagogy"
-      ],
-      "id": "fwk_4mh4es24",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing Stage 2: Opportunity",
-      "payload": {
-        "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 2 (Opportunity) of SOAR Value Discovery & Deal Framing.",
-        "element_kind": "stage",
-        "facets": [
-          "evangelism",
-          "rhetoric",
-          "pedagogy"
-        ],
-        "former_slugs": [],
-        "framework": "fwk_ygg808d7",
-        "id": "fwk_4mh4es24",
-        "nuclearity": null,
-        "observable_action_verbs": [],
-        "ordinal_rank": 2,
-        "pref_label": "SOAR Value Discovery & Deal Framing Stage 2: Opportunity",
-        "premise_roles": [],
-        "scope_note": null,
-        "sense_class": null,
-        "slug": "soar_value_discovery_and_deal_framing_opportunity",
-        "source_uri": null,
-        "status": "active",
-        "wiki_slug": "soar-sales-stage-mapping"
-      },
-      "wiki_slug": "soar-sales-stage-mapping"
-    },
     "fwk_4qnpra4j": {
       "collection_name": "rhetorical_moves",
       "definition": "Opening rhetorical move anchoring a presentation, video script, or demo on a quantifiable customer bottleneck or high-cost failure moment rather than agenda slides, speaker bios, or company history.",
@@ -814,9 +942,44 @@
       },
       "wiki_slug": "presentation-openings"
     },
+    "fwk_52xy5mmk": {
+      "collection_name": "argument_components",
+      "definition": "Typed gIBIS link recording that a downstream Issue arises naturally from an earlier Issue, Position, or Argument.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_52xy5mmk",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Is-Suggested-By Relation",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Typed gIBIS link recording that a downstream Issue arises naturally from an earlier Issue, Position, or Argument.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_52xy5mmk",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 11,
+        "pref_label": "gIBIS Is-Suggested-By Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_is_suggested_by",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
     "fwk_55r5nsbh": {
       "collection_name": "framework_stages",
-      "definition": "Stage 1 (Define Job Executor & Context) of Jobs to Be Done Discovery.",
+      "definition": "Opening JTBD discovery phase identifying the concrete practitioner or buyer executing the workflow and the situational constraints surrounding them.",
       "facets": [
         "evangelism"
       ],
@@ -825,9 +988,9 @@
       "label": "Jobs to Be Done Discovery Stage 1: Define Job Executor & Context",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Ground discovery in real human workflow context rather than abstract personas.",
         "critical_questions": [],
-        "definition": "Stage 1 (Define Job Executor & Context) of Jobs to Be Done Discovery.",
+        "definition": "Opening JTBD discovery phase identifying the concrete practitioner or buyer executing the workflow and the situational constraints surrounding them.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -845,9 +1008,44 @@
         "slug": "jobs_to_be_done_discovery_define_job_executor_and_context",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "jobs-to-be-done"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "jobs-to-be-done"
+    },
+    "fwk_5fdp90j3": {
+      "collection_name": "argument_components",
+      "definition": "Typed gIBIS pro-link connecting an Argument node in favour of a candidate Position.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_5fdp90j3",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Supports Relation",
+      "payload": {
+        "aif_node_role": "inference_scheme_ra",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Typed gIBIS pro-link connecting an Argument node in favour of a candidate Position.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_5fdp90j3",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 5,
+        "pref_label": "gIBIS Supports Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_supports",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
     },
     "fwk_5gh7zdf0": {
       "collection_name": "frameworks",
@@ -987,6 +1185,41 @@
       },
       "wiki_slug": "duarte-methodology"
     },
+    "fwk_6vrmbyrf": {
+      "collection_name": "argument_components",
+      "definition": "Typed gIBIS link recording that a reformulated Issue supersedes an earlier Issue framing.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_6vrmbyrf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Replaces Relation",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Typed gIBIS link recording that a reformulated Issue supersedes an earlier Issue framing.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_6vrmbyrf",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 9,
+        "pref_label": "gIBIS Replaces Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_replaces",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
     "fwk_6yr4jg8v": {
       "collection_name": "framework_stages",
       "definition": "Evidence-backed demonstration that an unresolved structural problem is actively costing revenue, speed, or compliance safety.",
@@ -1021,6 +1254,41 @@
         "wiki_slug": "monroes-motivated-sequence"
       },
       "wiki_slug": "monroes-motivated-sequence"
+    },
+    "fwk_78rcqv03": {
+      "collection_name": "argument_components",
+      "definition": "Subset-maximal admissible (and complete) extension representing maximal credulous coherent stances.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_78rcqv03",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Preferred Extension",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Subset-maximal admissible (and complete) extension representing maximal credulous coherent stances.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_gkz86bn8",
+        "id": "fwk_78rcqv03",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 5,
+        "pref_label": "Dung Preferred Extension",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "dung_preferred_extension",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
     },
     "fwk_7b783w98": {
       "collection_name": "frameworks",
@@ -1091,7 +1359,7 @@
     },
     "fwk_7ggjhym7": {
       "collection_name": "framework_stages",
-      "definition": "Stage 7 (Champion) of MEDDPICC Qualification Framework.",
+      "definition": "Influential internal stakeholder with personal stake in the outcome who actively sells the value case and coaches the seller when out of the room.",
       "facets": [
         "evangelism"
       ],
@@ -1100,9 +1368,11 @@
       "label": "MEDDPICC Qualification Framework Stage 7: Champion",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 7 (Champion) of MEDDPICC Qualification Framework.",
+        "communicative_intent": "Equip an internal advocate with portable proof to align the wider buying committee.",
+        "critical_questions": [
+          "Has our advocate demonstrated influence, access to the Economic Buyer, and personal upside?"
+        ],
+        "definition": "Influential internal stakeholder with personal stake in the outcome who actively sells the value case and coaches the seller when out of the room.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -1120,9 +1390,44 @@
         "slug": "meddpicc_qualification_framework_champion",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
+    },
+    "fwk_7p1bcpfm": {
+      "collection_name": "discourse_relations",
+      "definition": "Coordinating SDRT relation in which a subsequent segment explicitly negates and replaces a prior disputed claim.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_7p1bcpfm",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Correction & Revision",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Coordinating SDRT relation in which a subsequent segment explicitly negates and replaces a prior disputed claim.",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_b7ds9f9r",
+        "id": "fwk_7p1bcpfm",
+        "nuclearity": "multinuclear",
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "SDRT Correction & Revision",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": "comparison",
+        "slug": "sdrt_correction_and_revision",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "segmented-discourse-representation-theory"
+      },
+      "wiki_slug": "segmented-discourse-representation-theory"
     },
     "fwk_7ycsyfgz": {
       "collection_name": "frameworks",
@@ -1147,9 +1452,46 @@
         "slug": "meddpicc_qualification_framework",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
+    },
+    "fwk_7yrjev5s": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Rhetorical calibration of an argument to the exact regulatory, market, or deal moment when the audience must decide.",
+      "facets": [
+        "rhetoric",
+        "evangelism"
+      ],
+      "id": "fwk_7yrjev5s",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Kairos (Situational Timing & Window)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Rhetorical calibration of an argument to the exact regulatory, market, or deal moment when the audience must decide.",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric",
+          "evangelism"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8dpes96s",
+        "id": "fwk_7yrjev5s",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "Aristotelian Kairos (Situational Timing & Window)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aristotle_kairos",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "aristotelian-rhetoric"
+      },
+      "wiki_slug": "aristotelian-rhetoric"
     },
     "fwk_81z3d9bd": {
       "collection_name": "framework_stages",
@@ -1179,7 +1521,7 @@
         "ordinal_rank": 1,
         "pref_label": "LAER Stage 1: Listen",
         "premise_roles": [],
-        "scope_note": null,
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
         "sense_class": null,
         "slug": "laer_listen",
         "source_uri": null,
@@ -1224,6 +1566,41 @@
         "wiki_slug": "business-storytelling-frameworks"
       },
       "wiki_slug": "business-storytelling-frameworks"
+    },
+    "fwk_881m4tnv": {
+      "collection_name": "argument_components",
+      "definition": "Conflict-free argument set that attacks every argument outside itself in the framework.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_881m4tnv",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Stable Extension",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Conflict-free argument set that attacks every argument outside itself in the framework.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_gkz86bn8",
+        "id": "fwk_881m4tnv",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 6,
+        "pref_label": "Dung Stable Extension",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "dung_stable_extension",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
     },
     "fwk_8dpes96s": {
       "collection_name": "frameworks",
@@ -1279,6 +1656,41 @@
       },
       "wiki_slug": "dialectic"
     },
+    "fwk_93de50t0": {
+      "collection_name": "discourse_relations",
+      "definition": "Non-connective structural cue—such as heading layout, syntactic subordination, or lexical chain repetition—licensing an eRST coherence relation.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_93de50t0",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Layout, Syntactic & Lexical Signal",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Non-connective structural cue—such as heading layout, syntactic subordination, or lexical chain repetition—licensing an eRST coherence relation.",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_r7thy00d",
+        "id": "fwk_93de50t0",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "eRST Layout, Syntactic & Lexical Signal",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "erst_pragmatic_layout_and_lexical_signal",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "rhetorical-structure-theory"
+      },
+      "wiki_slug": "rhetorical-structure-theory"
+    },
     "fwk_98nmptad": {
       "collection_name": "argument_schemes",
       "definition": "Defeasible cascade-warning scheme arguing against a first step because a sequence of intervening steps leads to an unacceptable outcome.",
@@ -1323,6 +1735,111 @@
         "wiki_slug": "inductive-argument-evaluation"
       },
       "wiki_slug": "inductive-argument-evaluation"
+    },
+    "fwk_9eyg50ty": {
+      "collection_name": "framework_stages",
+      "definition": "Connect analytical stakes to one named person's professional craft, relief from drudgery, or reputational safety.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_9eyg50ty",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 5: Emotional (Stakeholder Identity & Relief)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Connect analytical stakes to one named person's professional craft, relief from drudgery, or reputational safety.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_qc88h4hf",
+        "id": "fwk_9eyg50ty",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 5,
+        "pref_label": "SUCCESs Principle 5: Emotional (Stakeholder Identity & Relief)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "succes_stage_5_emotional",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "succes-framework"
+      },
+      "wiki_slug": "succes-framework"
+    },
+    "fwk_9g0dkc58": {
+      "collection_name": "discourse_relations",
+      "definition": "Lexical connective or discourse-marker token anchored directly to a rhetorical relation edge in Enhanced Rhetorical Structure Theory.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_9g0dkc58",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Explicit Discourse Marker Signal",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Lexical connective or discourse-marker token anchored directly to a rhetorical relation edge in Enhanced Rhetorical Structure Theory.",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_r7thy00d",
+        "id": "fwk_9g0dkc58",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "eRST Explicit Discourse Marker Signal",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "erst_explicit_discourse_marker_signal",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "rhetorical-structure-theory"
+      },
+      "wiki_slug": "rhetorical-structure-theory"
+    },
+    "fwk_9ntbda59": {
+      "collection_name": "argument_components",
+      "definition": "Directed conflict relation in argument microstructure challenging either the truth of a target proposition (rebuttal) or its inferential link (undercut).",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_9ntbda59",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Argument Mining Attack Relation",
+      "payload": {
+        "aif_node_role": "conflict_scheme_ca",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Directed conflict relation in argument microstructure challenging either the truth of a target proposition (rebuttal) or its inferential link (undercut).",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_5gh7zdf0",
+        "id": "fwk_9ntbda59",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 5,
+        "pref_label": "Argument Mining Attack Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "arg_mining_attack_link",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "argument-mining-pipeline"
+      },
+      "wiki_slug": "argument-mining-pipeline"
     },
     "fwk_9y94fcf5": {
       "collection_name": "framework_stages",
@@ -1404,12 +1921,48 @@
       },
       "wiki_slug": "inductive-argument-evaluation"
     },
+    "fwk_a28d7d86": {
+      "collection_name": "framework_stages",
+      "definition": "Strip a message to its single highest-priority governing core without dumbing down causal precision.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_a28d7d86",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 1: Simple (Commander's Intent)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Strip a message to its single highest-priority governing core without dumbing down causal precision.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_qc88h4hf",
+        "id": "fwk_a28d7d86",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "SUCCESs Principle 1: Simple (Commander's Intent)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "succes_stage_1_simple",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "succes-framework"
+      },
+      "wiki_slug": "succes-framework"
+    },
     "fwk_a3hpbgew": {
       "collection_name": "framework_stages",
       "definition": "Closing SOAR beat landing verifiable, baseline-anchored operational and financial outcomes alongside honest scope conditions.",
       "facets": [
         "rhetoric",
-        "evangelism"
+        "evangelism",
+        "pedagogy"
       ],
       "id": "fwk_a3hpbgew",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
@@ -1422,7 +1975,8 @@
         "element_kind": "stage",
         "facets": [
           "rhetoric",
-          "evangelism"
+          "evangelism",
+          "pedagogy"
         ],
         "former_slugs": [],
         "framework": "fwk_x41hznbn",
@@ -1440,6 +1994,113 @@
         "wiki_slug": "soar-sales-stage-mapping"
       },
       "wiki_slug": "soar-sales-stage-mapping"
+    },
+    "fwk_a3xwv27e": {
+      "collection_name": "framework_stages",
+      "definition": "Embed rules inside causal Challenge, Connection, or Creativity narratives that rehearse how to act under pressure.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_a3xwv27e",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 6: Stories (Mental Flight Simulation)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Embed rules inside causal Challenge, Connection, or Creativity narratives that rehearse how to act under pressure.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_qc88h4hf",
+        "id": "fwk_a3xwv27e",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 6,
+        "pref_label": "SUCCESs Principle 6: Stories (Mental Flight Simulation)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "succes_stage_6_stories",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "succes-framework"
+      },
+      "wiki_slug": "succes-framework"
+    },
+    "fwk_aaf31a75": {
+      "collection_name": "argument_components",
+      "definition": "Unique minimal complete extension (least fixed point of the characteristic defense function F) representing sceptical acceptability.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_aaf31a75",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Grounded Extension",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Unique minimal complete extension (least fixed point of the characteristic defense function F) representing sceptical acceptability.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_gkz86bn8",
+        "id": "fwk_aaf31a75",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "Dung Grounded Extension",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "dung_grounded_extension",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
+    },
+    "fwk_aaja6s2r": {
+      "collection_name": "framework_stages",
+      "definition": "Brief contextual questions confirming baseline facts that pre-call account research could not establish—kept minimal to avoid buyer interrogation fatigue.",
+      "facets": [
+        "evangelism",
+        "rhetoric"
+      ],
+      "id": "fwk_aaja6s2r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SPIN Stage 1: Situation Questions",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Brief contextual questions confirming baseline facts that pre-call account research could not establish—kept minimal to avoid buyer interrogation fatigue.",
+        "element_kind": "stage",
+        "facets": [
+          "evangelism",
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wrppmxd4",
+        "id": "fwk_aaja6s2r",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "SPIN Stage 1: Situation Questions",
+        "premise_roles": [],
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
+        "sense_class": null,
+        "slug": "spin_stage_1_situation",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "sales-objection-handling"
+      },
+      "wiki_slug": "sales-objection-handling"
     },
     "fwk_aajt9h9t": {
       "collection_name": "framework_stages",
@@ -1476,9 +2137,79 @@
       },
       "wiki_slug": "pyramid-principle"
     },
+    "fwk_abqphh4n": {
+      "collection_name": "argument_components",
+      "definition": "Structured attack in ASPIC+ concluding the contrary of an opponent's ordinary fallible premise.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_abqphh4n",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Undermining Attack",
+      "payload": {
+        "aif_node_role": "conflict_scheme_ca",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Structured attack in ASPIC+ concluding the contrary of an opponent's ordinary fallible premise.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_fbn18an6",
+        "id": "fwk_abqphh4n",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 7,
+        "pref_label": "ASPIC+ Undermining Attack",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aspic_undermining_attack",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
+    },
+    "fwk_am7xe441": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Illocutionary speech act committing the speaker (word-to-world fit) to the truth of an expressed proposition—such as stating, diagnosing, or reporting.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_am7xe441",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Assertive Illocution",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Illocutionary speech act committing the speaker (word-to-world fit) to the truth of an expressed proposition—such as stating, diagnosing, or reporting.",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_kq6tjevr",
+        "id": "fwk_am7xe441",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "Searle Assertive Illocution",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "speech_act_assertive",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
     "fwk_axqbtkmq": {
       "collection_name": "framework_stages",
-      "definition": "Stage 2 (The Reframe) of Challenger Commercial Teaching.",
+      "definition": "Pivotal Challenger step introducing an unrecognised structural flaw or hidden cost inside the customer's accepted operating wisdom.",
       "facets": [
         "evangelism",
         "rhetoric"
@@ -1488,9 +2219,9 @@
       "label": "Challenger Commercial Teaching Stage 2: The Reframe",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Trigger constructive cognitive shift from complacency to curiosity.",
         "critical_questions": [],
-        "definition": "Stage 2 (The Reframe) of Challenger Commercial Teaching.",
+        "definition": "Pivotal Challenger step introducing an unrecognised structural flaw or hidden cost inside the customer's accepted operating wisdom.",
         "element_kind": "stage",
         "facets": [
           "evangelism",
@@ -1509,9 +2240,44 @@
         "slug": "challenger_commercial_teaching_the_reframe",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "business-evidence-arguments"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "business-evidence-arguments"
+    },
+    "fwk_axzryfh2": {
+      "collection_name": "discourse_relations",
+      "definition": "Subordinating SDRT relation supplying surrounding state descriptions that overlap temporally with a foreground event.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_axzryfh2",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Background Framing",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Subordinating SDRT relation supplying surrounding state descriptions that overlap temporally with a foreground event.",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_b7ds9f9r",
+        "id": "fwk_axzryfh2",
+        "nuclearity": "nucleus_satellite",
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "SDRT Background Framing",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": "expansion",
+        "slug": "sdrt_background_framing",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "segmented-discourse-representation-theory"
+      },
+      "wiki_slug": "segmented-discourse-representation-theory"
     },
     "fwk_b7ds9f9r": {
       "collection_name": "frameworks",
@@ -1540,6 +2306,41 @@
       },
       "wiki_slug": "segmented-discourse-representation-theory"
     },
+    "fwk_ba4tpzcp": {
+      "collection_name": "argument_components",
+      "definition": "Typed gIBIS con-link connecting an Argument node against a candidate Position.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_ba4tpzcp",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Objects-To Relation",
+      "payload": {
+        "aif_node_role": "conflict_scheme_ca",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Typed gIBIS con-link connecting an Argument node against a candidate Position.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_ba4tpzcp",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 6,
+        "pref_label": "gIBIS Objects-To Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_objects_to",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
     "fwk_bhfb3vcy": {
       "collection_name": "frameworks",
       "definition": "Compact three-clause causal narrative kernel establishing shared context ('And'), introducing the central tension or bottleneck ('But'), and delivering the consequential resolution ('Therefore').",
@@ -1566,6 +2367,41 @@
         "wiki_slug": "business-storytelling-frameworks"
       },
       "wiki_slug": "business-storytelling-frameworks"
+    },
+    "fwk_bxs46bzk": {
+      "collection_name": "argument_components",
+      "definition": "Typed gIBIS link from a challenging Issue that problematises an existing Issue, Position, or Argument.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_bxs46bzk",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Questions Relation",
+      "payload": {
+        "aif_node_role": "conflict_scheme_ca",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Typed gIBIS link from a challenging Issue that problematises an existing Issue, Position, or Argument.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_bxs46bzk",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 10,
+        "pref_label": "gIBIS Questions Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_questions",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
     },
     "fwk_c6w20smg": {
       "collection_name": "argument_components",
@@ -1640,6 +2476,41 @@
       },
       "wiki_slug": "segmented-discourse-representation-theory"
     },
+    "fwk_cvznq0st": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Illocutionary speech act expressing the speaker's psychological stance toward a presupposed state of affairs (null direction of fit)—such as acknowledging or thanking.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_cvznq0st",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Expressive Illocution",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Illocutionary speech act expressing the speaker's psychological stance toward a presupposed state of affairs (null direction of fit)—such as acknowledging or thanking.",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_kq6tjevr",
+        "id": "fwk_cvznq0st",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "Searle Expressive Illocution",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "speech_act_expressive",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
     "fwk_cw314xew": {
       "collection_name": "discourse_relations",
       "definition": "Expansion relation grounding a general principle or capability claim in a specific, named customer workflow, payload, or scenario instance.",
@@ -1680,7 +2551,8 @@
       "definition": "Third SOAR beat specifying the exact architectural workflow, governance mechanism, and cross-team operating change implemented—never vague 'used AI' hand-waving.",
       "facets": [
         "rhetoric",
-        "evangelism"
+        "evangelism",
+        "pedagogy"
       ],
       "id": "fwk_cyxr4f1x",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
@@ -1693,7 +2565,8 @@
         "element_kind": "stage",
         "facets": [
           "rhetoric",
-          "evangelism"
+          "evangelism",
+          "pedagogy"
         ],
         "former_slugs": [],
         "framework": "fwk_x41hznbn",
@@ -1749,9 +2622,44 @@
       },
       "wiki_slug": "business-storytelling-frameworks"
     },
+    "fwk_dv7n64fx": {
+      "collection_name": "framework_stages",
+      "definition": "Violate an autopilot assumption to open a specific curiosity gap that the explanation then resolves.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_dv7n64fx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 2: Unexpected (Knowledge Gap)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Violate an autopilot assumption to open a specific curiosity gap that the explanation then resolves.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_qc88h4hf",
+        "id": "fwk_dv7n64fx",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "SUCCESs Principle 2: Unexpected (Knowledge Gap)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "succes_stage_2_unexpected",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "succes-framework"
+      },
+      "wiki_slug": "succes-framework"
+    },
     "fwk_dx9215bb": {
       "collection_name": "framework_stages",
-      "definition": "Stage 2 (Economic Buyer) of MEDDPICC Qualification Framework.",
+      "definition": "Executive authority holding discretionary P&L budget power and final veto or sign-off over commercial terms and strategic priority.",
       "facets": [
         "evangelism"
       ],
@@ -1760,9 +2668,11 @@
       "label": "MEDDPICC Qualification Framework Stage 2: Economic Buyer",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 2 (Economic Buyer) of MEDDPICC Qualification Framework.",
+        "communicative_intent": "Verify direct or champion-brokered alignment with the true budget owner.",
+        "critical_questions": [
+          "Who owns final P&L sign-off and can reallocate budget if priorities shift?"
+        ],
+        "definition": "Executive authority holding discretionary P&L budget power and final veto or sign-off over commercial terms and strategic priority.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -1780,9 +2690,9 @@
         "slug": "meddpicc_qualification_framework_economic_buyer",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
     },
     "fwk_eef5thbd": {
       "collection_name": "frameworks",
@@ -1838,9 +2748,9 @@
         "slug": "challenger_commercial_teaching",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "business-evidence-arguments"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "business-evidence-arguments"
     },
     "fwk_ej71ynpf": {
       "collection_name": "rhetorical_moves",
@@ -1878,6 +2788,148 @@
         "wiki_slug": "business-evidence-arguments"
       },
       "wiki_slug": "business-evidence-arguments"
+    },
+    "fwk_f7e50knb": {
+      "collection_name": "argument_components",
+      "definition": "Deliberation node in gIBIS proposing a candidate option or decision answer responding to a specific Issue node.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_f7e50knb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "IBIS Position Node",
+      "payload": {
+        "aif_node_role": "information_component_i",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Deliberation node in gIBIS proposing a candidate option or decision answer responding to a specific Issue node.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_f7e50knb",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "IBIS Position Node",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_position",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
+    "fwk_f8s3ahp8": {
+      "collection_name": "argument_components",
+      "definition": "Contestable argumentative discourse unit asserting a conclusion that requires premise support and either backs or attacks the Major Claim.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_f8s3ahp8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Argument Mining Claim Segment",
+      "payload": {
+        "aif_node_role": "information_component_i",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Contestable argumentative discourse unit asserting a conclusion that requires premise support and either backs or attacks the Major Claim.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_5gh7zdf0",
+        "id": "fwk_f8s3ahp8",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "Argument Mining Claim Segment",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "arg_mining_claim",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "argument-mining-pipeline"
+      },
+      "wiki_slug": "argument-mining-pipeline"
+    },
+    "fwk_fajva4xj": {
+      "collection_name": "argument_components",
+      "definition": "Deductive inference rule in ASPIC+ whose conclusion follows infallibly whenever its antecedents hold.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_fajva4xj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Strict Inference Rule",
+      "payload": {
+        "aif_node_role": "inference_scheme_ra",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Deductive inference rule in ASPIC+ whose conclusion follows infallibly whenever its antecedents hold.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_fbn18an6",
+        "id": "fwk_fajva4xj",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "ASPIC+ Strict Inference Rule",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aspic_strict_rule",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
+    },
+    "fwk_fbfw7k50": {
+      "collection_name": "framework_stages",
+      "definition": "Diagnostic questions surfacing concrete bottlenecks, latency errors, or dissatisfactions inside the customer's current workflow.",
+      "facets": [
+        "evangelism",
+        "rhetoric"
+      ],
+      "id": "fwk_fbfw7k50",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SPIN Stage 2: Problem Questions",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Diagnostic questions surfacing concrete bottlenecks, latency errors, or dissatisfactions inside the customer's current workflow.",
+        "element_kind": "stage",
+        "facets": [
+          "evangelism",
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wrppmxd4",
+        "id": "fwk_fbfw7k50",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "SPIN Stage 2: Problem Questions",
+        "premise_roles": [],
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
+        "sense_class": null,
+        "slug": "spin_stage_2_problem",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "sales-objection-handling"
+      },
+      "wiki_slug": "sales-objection-handling"
     },
     "fwk_fbn18an6": {
       "collection_name": "frameworks",
@@ -1929,9 +2981,9 @@
         "slug": "jobs_to_be_done_discovery",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "jobs-to-be-done"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "jobs-to-be-done"
     },
     "fwk_fqemdz0y": {
       "collection_name": "argument_components",
@@ -2005,6 +3057,41 @@
       },
       "wiki_slug": "monroes-motivated-sequence"
     },
+    "fwk_gaxd38ty": {
+      "collection_name": "argument_components",
+      "definition": "Directed inferential relation in argument microstructure establishing that a source premise or sub-claim strengthens acceptability of its target.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_gaxd38ty",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Argument Mining Support Relation",
+      "payload": {
+        "aif_node_role": "inference_scheme_ra",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Directed inferential relation in argument microstructure establishing that a source premise or sub-claim strengthens acceptability of its target.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_5gh7zdf0",
+        "id": "fwk_gaxd38ty",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "Argument Mining Support Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "arg_mining_support_link",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "argument-mining-pipeline"
+      },
+      "wiki_slug": "argument-mining-pipeline"
+    },
     "fwk_gf4y7d7b": {
       "collection_name": "argument_schemes",
       "definition": "Defeasible causal inference testing whether an observed co-movement between two metrics reflects genuine causal direction rather than a shared confounder or selection bias.",
@@ -2049,9 +3136,44 @@
       },
       "wiki_slug": "inductive-argument-evaluation"
     },
+    "fwk_gh8z2r3x": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Institutional speech act whose successful performance brings about immediate correspondence between propositional content and institutional reality (bidirectional fit).",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_gh8z2r3x",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Declarative Illocution",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Institutional speech act whose successful performance brings about immediate correspondence between propositional content and institutional reality (bidirectional fit).",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_kq6tjevr",
+        "id": "fwk_gh8z2r3x",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 5,
+        "pref_label": "Searle Declarative Illocution",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "speech_act_declaration",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
     "fwk_gkqz6cv8": {
       "collection_name": "framework_stages",
-      "definition": "Stage 3 (Decision Criteria) of MEDDPICC Qualification Framework.",
+      "definition": "Explicit technical, architectural, legal, and commercial yardsticks the buying group uses to score competing options.",
       "facets": [
         "evangelism"
       ],
@@ -2060,9 +3182,11 @@
       "label": "MEDDPICC Qualification Framework Stage 3: Decision Criteria",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 3 (Decision Criteria) of MEDDPICC Qualification Framework.",
+        "communicative_intent": "Ensure evaluation criteria reflect real latency, governance, and TCO requirements.",
+        "critical_questions": [
+          "Which architectural, privacy, and ROI criteria carry decisive weight across evaluators?"
+        ],
+        "definition": "Explicit technical, architectural, legal, and commercial yardsticks the buying group uses to score competing options.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -2080,9 +3204,9 @@
         "slug": "meddpicc_qualification_framework_decision_criteria",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
     },
     "fwk_gkz86bn8": {
       "collection_name": "frameworks",
@@ -2234,6 +3358,41 @@
       },
       "wiki_slug": "dungs-abstract-argumentation"
     },
+    "fwk_hex6degr": {
+      "collection_name": "framework_stages",
+      "definition": "Opening stage of a critical discussion in which a standpoint is externalised and met with explicit doubt or an opposing standpoint.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_hex6degr",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Confrontation Stage",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Opening stage of a critical discussion in which a standpoint is externalised and met with explicit doubt or an opposing standpoint.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8mde1jyq",
+        "id": "fwk_hex6degr",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "Pragma-Dialectical Confrontation Stage",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "pd_confrontation_stage",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dialectic"
+      },
+      "wiki_slug": "dialectic"
+    },
     "fwk_hfjkj3t4": {
       "collection_name": "framework_stages",
       "definition": "Candid baseline diagnosis of current workflow friction, fragmentation, or missed customer moments.",
@@ -2367,7 +3526,7 @@
         "ordinal_rank": 4,
         "pref_label": "LAER Stage 4: Respond",
         "premise_roles": [],
-        "scope_note": null,
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
         "sense_class": null,
         "slug": "laer_respond",
         "source_uri": null,
@@ -2375,6 +3534,76 @@
         "wiki_slug": "sales-objection-handling"
       },
       "wiki_slug": "sales-objection-handling"
+    },
+    "fwk_jfbxrwkj": {
+      "collection_name": "argument_components",
+      "definition": "Defeasible knowledge-base premise in ASPIC+ subject to preference-governed undermining attack.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_jfbxrwkj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Ordinary Fallible Premise",
+      "payload": {
+        "aif_node_role": "information_component_i",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Defeasible knowledge-base premise in ASPIC+ subject to preference-governed undermining attack.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_fbn18an6",
+        "id": "fwk_jfbxrwkj",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "ASPIC+ Ordinary Fallible Premise",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aspic_ordinary_premise",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
+    },
+    "fwk_jrrhwqes": {
+      "collection_name": "discourse_relations",
+      "definition": "Vertical SDRT relation class (such as Elaboration, Explanation, or Background) that keeps both governing and subordinate discourse units open on the Right Frontier for subsequent attachment.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_jrrhwqes",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Subordinating Discourse Structure",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Vertical SDRT relation class (such as Elaboration, Explanation, or Background) that keeps both governing and subordinate discourse units open on the Right Frontier for subsequent attachment.",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_b7ds9f9r",
+        "id": "fwk_jrrhwqes",
+        "nuclearity": "nucleus_satellite",
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "SDRT Subordinating Discourse Structure",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "sdrt_subordinating_structure",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "segmented-discourse-representation-theory"
+      },
+      "wiki_slug": "segmented-discourse-representation-theory"
     },
     "fwk_jyhr6ajq": {
       "collection_name": "frameworks",
@@ -2399,7 +3628,7 @@
         "id": "fwk_jyhr6ajq",
         "originating_authors": "Carew International / House Enablement Standard",
         "pref_label": "LAER Objection Handling Protocol",
-        "scope_note": null,
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
         "slug": "laer_objection_handling",
         "source_uri": null,
         "status": "active",
@@ -2407,9 +3636,44 @@
       },
       "wiki_slug": "sales-objection-handling"
     },
+    "fwk_jzj5925c": {
+      "collection_name": "argument_components",
+      "definition": "Atomic argument vertex in Dung's abstract argumentation framework AF = (Ar, att).",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_jzj5925c",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Abstract Argument Node",
+      "payload": {
+        "aif_node_role": "information_component_i",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Atomic argument vertex in Dung's abstract argumentation framework AF = (Ar, att).",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_gkz86bn8",
+        "id": "fwk_jzj5925c",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "Dung Abstract Argument Node",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "dung_argument_node",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
+    },
     "fwk_k0qmkxqs": {
       "collection_name": "framework_stages",
-      "definition": "Stage 1 (The Warm-Up) of Challenger Commercial Teaching.",
+      "definition": "Opening Challenger step demonstrating empathetic fluency in the peer cohort's operational pressures without prematurely pitching product features.",
       "facets": [
         "evangelism",
         "rhetoric"
@@ -2419,9 +3683,9 @@
       "label": "Challenger Commercial Teaching Stage 1: The Warm-Up",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Earn immediate practitioner credibility by naming recognised industry pressures.",
         "critical_questions": [],
-        "definition": "Stage 1 (The Warm-Up) of Challenger Commercial Teaching.",
+        "definition": "Opening Challenger step demonstrating empathetic fluency in the peer cohort's operational pressures without prematurely pitching product features.",
         "element_kind": "stage",
         "facets": [
           "evangelism",
@@ -2440,13 +3704,13 @@
         "slug": "challenger_commercial_teaching_the_warm_up",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "business-evidence-arguments"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "business-evidence-arguments"
     },
     "fwk_k16nyb3a": {
       "collection_name": "framework_stages",
-      "definition": "Stage 2 (Uncover Struggling Moment & Push Triggers) of Jobs to Be Done Discovery.",
+      "definition": "Second JTBD phase uncovering the acute operational breakdown or external trigger that makes existing workarounds intolerable.",
       "facets": [
         "evangelism"
       ],
@@ -2455,9 +3719,9 @@
       "label": "Jobs to Be Done Discovery Stage 2: Uncover Struggling Moment & Push Triggers",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Isolate the real causal push away from the current tool or process.",
         "critical_questions": [],
-        "definition": "Stage 2 (Uncover Struggling Moment & Push Triggers) of Jobs to Be Done Discovery.",
+        "definition": "Second JTBD phase uncovering the acute operational breakdown or external trigger that makes existing workarounds intolerable.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -2475,13 +3739,13 @@
         "slug": "jobs_to_be_done_discovery_uncover_struggling_moment_and_push_triggers",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "jobs-to-be-done"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "jobs-to-be-done"
     },
     "fwk_k78m7g7b": {
       "collection_name": "framework_stages",
-      "definition": "Stage 5 (Paper Process) of MEDDPICC Qualification Framework.",
+      "definition": "Legal, infosec, AI-governance, privacy, and procurement redlining workflow between technical vendor selection and executed signature.",
       "facets": [
         "evangelism"
       ],
@@ -2490,9 +3754,11 @@
       "label": "MEDDPICC Qualification Framework Stage 5: Paper Process",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 5 (Paper Process) of MEDDPICC Qualification Framework.",
+        "communicative_intent": "Surface IP indemnity, DULE privacy, and MSA review timelines early to prevent quarter-end stalls.",
+        "critical_questions": [
+          "Which legal, AI-ethics, security, and procurement sign-offs govern contract signature?"
+        ],
+        "definition": "Legal, infosec, AI-governance, privacy, and procurement redlining workflow between technical vendor selection and executed signature.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -2510,9 +3776,44 @@
         "slug": "meddpicc_qualification_framework_paper_process",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
+    },
+    "fwk_k9bepbap": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Illocutionary speech act attempting to get the hearer to perform a future action (world-to-word fit)—such as requesting, questioning, or instructing.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_k9bepbap",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Searle Directive Illocution",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Illocutionary speech act attempting to get the hearer to perform a future action (world-to-word fit)—such as requesting, questioning, or instructing.",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_kq6tjevr",
+        "id": "fwk_k9bepbap",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "Searle Directive Illocution",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "speech_act_directive",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
     },
     "fwk_k9y9yyp5": {
       "collection_name": "discourse_relations",
@@ -2598,7 +3899,7 @@
     },
     "fwk_kgekjjav": {
       "collection_name": "framework_stages",
-      "definition": "Stage 4 (Decision Process) of MEDDPICC Qualification Framework.",
+      "definition": "Chronological sequence of technical validations, stakeholder reviews, and committee approvals required to select a preferred vendor.",
       "facets": [
         "evangelism"
       ],
@@ -2607,9 +3908,11 @@
       "label": "MEDDPICC Qualification Framework Stage 4: Decision Process",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 4 (Decision Process) of MEDDPICC Qualification Framework.",
+        "communicative_intent": "Map every evaluator gate and proof milestone from discovery to vendor selection.",
+        "critical_questions": [
+          "What exact sequence of architecture, security, and executive gates precedes selection?"
+        ],
+        "definition": "Chronological sequence of technical validations, stakeholder reviews, and committee approvals required to select a preferred vendor.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -2627,13 +3930,13 @@
         "slug": "meddpicc_qualification_framework_decision_process",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
     },
     "fwk_kgfj5sa0": {
       "collection_name": "framework_stages",
-      "definition": "Stage 3 (Map Desired Progress & Hiring Criteria) of Jobs to Be Done Discovery.",
+      "definition": "Third JTBD phase defining the functional, speed, and risk-reduction outcomes the stakeholder measures to judge a solution successful.",
       "facets": [
         "evangelism"
       ],
@@ -2642,9 +3945,9 @@
       "label": "Jobs to Be Done Discovery Stage 3: Map Desired Progress & Hiring Criteria",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Capture outcome-based hiring criteria in the customer's own words.",
         "critical_questions": [],
-        "definition": "Stage 3 (Map Desired Progress & Hiring Criteria) of Jobs to Be Done Discovery.",
+        "definition": "Third JTBD phase defining the functional, speed, and risk-reduction outcomes the stakeholder measures to judge a solution successful.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -2662,13 +3965,13 @@
         "slug": "jobs_to_be_done_discovery_map_desired_progress_and_hiring_criteria",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "jobs-to-be-done"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "jobs-to-be-done"
     },
     "fwk_km60aewv": {
       "collection_name": "framework_stages",
-      "definition": "Stage 6 (Identify Pain) of MEDDPICC Qualification Framework.",
+      "definition": "Verified operational breakdown, compliance exposure, or revenue leak creating urgent cost of inaction if the status quo persists.",
       "facets": [
         "evangelism"
       ],
@@ -2677,9 +3980,11 @@
       "label": "MEDDPICC Qualification Framework Stage 6: Identify Pain",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 6 (Identify Pain) of MEDDPICC Qualification Framework.",
+        "communicative_intent": "Connect technical symptoms directly to executive business consequences.",
+        "critical_questions": [
+          "What happens to revenue, cost, or compliance risk if the customer delays six months?"
+        ],
+        "definition": "Verified operational breakdown, compliance exposure, or revenue leak creating urgent cost of inaction if the status quo persists.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -2697,9 +4002,9 @@
         "slug": "meddpicc_qualification_framework_identify_pain",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
     },
     "fwk_knj65zfa": {
       "collection_name": "framework_stages",
@@ -2860,6 +4165,41 @@
       },
       "wiki_slug": "business-evidence-arguments"
     },
+    "fwk_m83phz32": {
+      "collection_name": "framework_stages",
+      "definition": "Closing stage of a critical discussion establishing whether the protagonist's standpoint has been conclusively defended or must be retracted in light of undefeated doubt.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_m83phz32",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Concluding Stage",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Closing stage of a critical discussion establishing whether the protagonist's standpoint has been conclusively defended or must be retracted in light of undefeated doubt.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8mde1jyq",
+        "id": "fwk_m83phz32",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "Pragma-Dialectical Concluding Stage",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "pd_concluding_stage",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dialectic"
+      },
+      "wiki_slug": "dialectic"
+    },
     "fwk_mmqfanf1": {
       "collection_name": "framework_stages",
       "definition": "Resolved closing vision anchoring the human, commercial, and operational future unlocked when the audience adopts the proposed path.",
@@ -2894,6 +4234,115 @@
         "wiki_slug": "duarte-methodology"
       },
       "wiki_slug": "duarte-methodology"
+    },
+    "fwk_mqba91f6": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Persuasive proof grounded in the speaker's demonstrated domain competence (phronesis), intellectual honesty (arete), and goodwill toward the audience's interest (eunoia).",
+      "facets": [
+        "rhetoric",
+        "evangelism"
+      ],
+      "id": "fwk_mqba91f6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Ethos (Credibility & Candour Proof)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Persuasive proof grounded in the speaker's demonstrated domain competence (phronesis), intellectual honesty (arete), and goodwill toward the audience's interest (eunoia).",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric",
+          "evangelism"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8dpes96s",
+        "id": "fwk_mqba91f6",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "Aristotelian Ethos (Credibility & Candour Proof)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aristotle_ethos",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "aristotelian-rhetoric"
+      },
+      "wiki_slug": "aristotelian-rhetoric"
+    },
+    "fwk_n16f2d84": {
+      "collection_name": "framework_stages",
+      "definition": "Centering transition maintaining the prior backward-looking centre inside the current utterance while promoting a different entity to preferred-centre focus, signalling an upcoming shift.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_n16f2d84",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Retain Transition",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Centering transition maintaining the prior backward-looking centre inside the current utterance while promoting a different entity to preferred-centre focus, signalling an upcoming shift.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wryfdvs2",
+        "id": "fwk_n16f2d84",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "Centering Retain Transition",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "centering_retain_transition",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
+    "fwk_n71ytjwy": {
+      "collection_name": "framework_stages",
+      "definition": "Constructive value-focused questions prompting the buyer to state in their own words how resolving the problem would help their team and metrics.",
+      "facets": [
+        "evangelism",
+        "rhetoric"
+      ],
+      "id": "fwk_n71ytjwy",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SPIN Stage 4: Need-Payoff Questions",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Constructive value-focused questions prompting the buyer to state in their own words how resolving the problem would help their team and metrics.",
+        "element_kind": "stage",
+        "facets": [
+          "evangelism",
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wrppmxd4",
+        "id": "fwk_n71ytjwy",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "SPIN Stage 4: Need-Payoff Questions",
+        "premise_roles": [],
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
+        "sense_class": null,
+        "slug": "spin_stage_4_need_payoff",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "sales-objection-handling"
+      },
+      "wiki_slug": "sales-objection-handling"
     },
     "fwk_nr4kr99a": {
       "collection_name": "argument_schemes",
@@ -2945,7 +4394,8 @@
       "definition": "Second SOAR beat reframing the operational bottleneck into a specific, achievable commercial or architectural opening.",
       "facets": [
         "rhetoric",
-        "evangelism"
+        "evangelism",
+        "pedagogy"
       ],
       "id": "fwk_nsmzfex9",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
@@ -2958,7 +4408,8 @@
         "element_kind": "stage",
         "facets": [
           "rhetoric",
-          "evangelism"
+          "evangelism",
+          "pedagogy"
         ],
         "former_slugs": [],
         "framework": "fwk_x41hznbn",
@@ -2979,7 +4430,7 @@
     },
     "fwk_nyh4awm1": {
       "collection_name": "framework_stages",
-      "definition": "Stage 3 (Rational Drowning) of Challenger Commercial Teaching.",
+      "definition": "Evidentiary Challenger step quantifying the financial, latency, or compliance cost of the reframed problem using objective benchmarks and diagnostic math.",
       "facets": [
         "evangelism",
         "rhetoric"
@@ -2989,9 +4440,9 @@
       "label": "Challenger Commercial Teaching Stage 3: Rational Drowning",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Prove objectively that status-quo leakage is too expensive to ignore.",
         "critical_questions": [],
-        "definition": "Stage 3 (Rational Drowning) of Challenger Commercial Teaching.",
+        "definition": "Evidentiary Challenger step quantifying the financial, latency, or compliance cost of the reframed problem using objective benchmarks and diagnostic math.",
         "element_kind": "stage",
         "facets": [
           "evangelism",
@@ -3010,9 +4461,9 @@
         "slug": "challenger_commercial_teaching_rational_drowning",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "business-evidence-arguments"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "business-evidence-arguments"
     },
     "fwk_p90w1q9y": {
       "collection_name": "argument_schemes",
@@ -3058,9 +4509,46 @@
       },
       "wiki_slug": "inductive-argument-evaluation"
     },
+    "fwk_pejtvzef": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Persuasive proof aligning the audience's felt urgency, relief, or professional pride with the concrete human consequences of action versus inaction.",
+      "facets": [
+        "rhetoric",
+        "evangelism"
+      ],
+      "id": "fwk_pejtvzef",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Pathos (Stakes & Motivational Proof)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Persuasive proof aligning the audience's felt urgency, relief, or professional pride with the concrete human consequences of action versus inaction.",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric",
+          "evangelism"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8dpes96s",
+        "id": "fwk_pejtvzef",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "Aristotelian Pathos (Stakes & Motivational Proof)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aristotle_pathos",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "aristotelian-rhetoric"
+      },
+      "wiki_slug": "aristotelian-rhetoric"
+    },
     "fwk_pfx3dvqh": {
       "collection_name": "framework_stages",
-      "definition": "Stage 8 (Competition) of MEDDPICC Qualification Framework.",
+      "definition": "Competing alternatives vying for budget and attention—including external software vendors, in-house warehouse/DIY builds, and status-quo inaction.",
       "facets": [
         "evangelism"
       ],
@@ -3069,9 +4557,11 @@
       "label": "MEDDPICC Qualification Framework Stage 8: Competition",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 8 (Competition) of MEDDPICC Qualification Framework.",
+        "communicative_intent": "Position honestly against competing vendors and DIY inertia without disparagement.",
+        "critical_questions": [
+          "Are we competing against a rival vendor, an internal engineering build, or doing nothing?"
+        ],
+        "definition": "Competing alternatives vying for budget and attention—including external software vendors, in-house warehouse/DIY builds, and status-quo inaction.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -3089,9 +4579,9 @@
         "slug": "meddpicc_qualification_framework_competition",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
     },
     "fwk_pj89fh13": {
       "collection_name": "frameworks",
@@ -3186,7 +4676,7 @@
     },
     "fwk_qthx1yxg": {
       "collection_name": "framework_stages",
-      "definition": "Stage 6 (Your Solution) of Challenger Commercial Teaching.",
+      "definition": "Closing Challenger step proving how your specific platform mechanisms fulfil the agreed New Way criteria better than alternatives.",
       "facets": [
         "evangelism",
         "rhetoric"
@@ -3196,9 +4686,9 @@
       "label": "Challenger Commercial Teaching Stage 6: Your Solution",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
+        "communicative_intent": "Map differentiated product capabilities cleanly onto buyer-endorsed criteria.",
         "critical_questions": [],
-        "definition": "Stage 6 (Your Solution) of Challenger Commercial Teaching.",
+        "definition": "Closing Challenger step proving how your specific platform mechanisms fulfil the agreed New Way criteria better than alternatives.",
         "element_kind": "stage",
         "facets": [
           "evangelism",
@@ -3217,13 +4707,13 @@
         "slug": "challenger_commercial_teaching_your_solution",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "business-evidence-arguments"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "business-evidence-arguments"
     },
     "fwk_r03n12xk": {
       "collection_name": "framework_stages",
-      "definition": "Stage 1 (Metrics) of MEDDPICC Qualification Framework.",
+      "definition": "Quantified operational and financial KPIs—baseline vs target conversion, cycle time, or cost—that justify executive investment in the opportunity.",
       "facets": [
         "evangelism"
       ],
@@ -3232,9 +4722,11 @@
       "label": "MEDDPICC Qualification Framework Stage 1: Metrics",
       "payload": {
         "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 1 (Metrics) of MEDDPICC Qualification Framework.",
+        "communicative_intent": "Anchor the deal business case in customer-owned baseline numbers.",
+        "critical_questions": [
+          "What current baseline metric is broken, and what target lift justifies action?"
+        ],
+        "definition": "Quantified operational and financial KPIs—baseline vs target conversion, cycle time, or cost—that justify executive investment in the opportunity.",
         "element_kind": "stage",
         "facets": [
           "evangelism"
@@ -3252,9 +4744,44 @@
         "slug": "meddpicc_qualification_framework_metrics",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "sales-objection-handling"
+        "wiki_slug": "buying-group-decision-making"
       },
-      "wiki_slug": "sales-objection-handling"
+      "wiki_slug": "buying-group-decision-making"
+    },
+    "fwk_r6b30hhk": {
+      "collection_name": "argument_components",
+      "definition": "Structured attack in ASPIC+ denying applicability of a defeasible inference rule itself without contesting truth of its premises or conclusion—succeeding regardless of preferences.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_r6b30hhk",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Undercutting Attack",
+      "payload": {
+        "aif_node_role": "conflict_scheme_ca",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Structured attack in ASPIC+ denying applicability of a defeasible inference rule itself without contesting truth of its premises or conclusion—succeeding regardless of preferences.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_fbn18an6",
+        "id": "fwk_r6b30hhk",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 6,
+        "pref_label": "ASPIC+ Undercutting Attack",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aspic_undercutting_attack",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
     },
     "fwk_r7thy00d": {
       "collection_name": "frameworks",
@@ -3355,6 +4882,41 @@
       },
       "wiki_slug": "business-storytelling-frameworks"
     },
+    "fwk_s1b36g97": {
+      "collection_name": "discourse_relations",
+      "definition": "Horizontal SDRT relation class (such as Narration, Contrast, or Continuation) that advances the discourse timeline and closes the prior constituent off the Right Frontier.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_s1b36g97",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Coordinating Discourse Structure",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Horizontal SDRT relation class (such as Narration, Contrast, or Continuation) that advances the discourse timeline and closes the prior constituent off the Right Frontier.",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_b7ds9f9r",
+        "id": "fwk_s1b36g97",
+        "nuclearity": "multinuclear",
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "SDRT Coordinating Discourse Structure",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "sdrt_coordinating_structure",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "segmented-discourse-representation-theory"
+      },
+      "wiki_slug": "segmented-discourse-representation-theory"
+    },
     "fwk_sbwah14k": {
       "collection_name": "framework_stages",
       "definition": "Validate the engineering, risk, or commercial merit of the concern non-defensively.",
@@ -3383,7 +4945,7 @@
         "ordinal_rank": 2,
         "pref_label": "LAER Stage 2: Acknowledge",
         "premise_roles": [],
-        "scope_note": null,
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
         "sense_class": null,
         "slug": "laer_acknowledge",
         "source_uri": null,
@@ -3427,6 +4989,113 @@
       },
       "wiki_slug": "penn-discourse-treebank"
     },
+    "fwk_snmrbxr3": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Persuasive proof grounded in explicit causal mechanisms, deductive/inductive reasoning (enthymeme and example), and verifiable empirical data.",
+      "facets": [
+        "rhetoric",
+        "evangelism"
+      ],
+      "id": "fwk_snmrbxr3",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Aristotelian Logos (Rational & Mechanistic Proof)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Persuasive proof grounded in explicit causal mechanisms, deductive/inductive reasoning (enthymeme and example), and verifiable empirical data.",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric",
+          "evangelism"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8dpes96s",
+        "id": "fwk_snmrbxr3",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "Aristotelian Logos (Rational & Mechanistic Proof)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aristotle_logos",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "aristotelian-rhetoric"
+      },
+      "wiki_slug": "aristotelian-rhetoric"
+    },
+    "fwk_sssm8gcf": {
+      "collection_name": "framework_stages",
+      "definition": "Highest-coherence Centering transition in which the backward-looking centre stays invariant from the prior utterance and remains the preferred centre of the current utterance.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_sssm8gcf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Continue Transition",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Highest-coherence Centering transition in which the backward-looking centre stays invariant from the prior utterance and remains the preferred centre of the current utterance.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wryfdvs2",
+        "id": "fwk_sssm8gcf",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "Centering Continue Transition",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "centering_continue_transition",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
+    "fwk_t4r2c40h": {
+      "collection_name": "discourse_relations",
+      "definition": "Secondary non-projective or concurrent rhetorical edge in eRST capturing simultaneous pragmatic and semantic links beyond strict single-parent trees.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_t4r2c40h",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Tree-Breaking Concurrent Relation",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Secondary non-projective or concurrent rhetorical edge in eRST capturing simultaneous pragmatic and semantic links beyond strict single-parent trees.",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_r7thy00d",
+        "id": "fwk_t4r2c40h",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "eRST Tree-Breaking Concurrent Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "erst_tree_breaking_concurrent_relation",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "rhetorical-structure-theory"
+      },
+      "wiki_slug": "rhetorical-structure-theory"
+    },
     "fwk_t57pzfgj": {
       "collection_name": "frameworks",
       "definition": "Six-role practical argument layout: Claim, Grounds, Warrant, Backing, Qualifier, and Rebuttal.",
@@ -3453,6 +5122,111 @@
         "wiki_slug": "business-evidence-arguments"
       },
       "wiki_slug": "business-evidence-arguments"
+    },
+    "fwk_tbb7m77c": {
+      "collection_name": "argument_components",
+      "definition": "Typed gIBIS link from a narrower sub-Issue to the broader parent Issue it refines.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_tbb7m77c",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Specializes Relation",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Typed gIBIS link from a narrower sub-Issue to the broader parent Issue it refines.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_tbb7m77c",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 8,
+        "pref_label": "gIBIS Specializes Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_specializes",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
+    "fwk_tbg6agby": {
+      "collection_name": "framework_stages",
+      "definition": "Lowest-coherence Centering transition in which the backward-looking centre changes and fails to align with the current utterance's preferred centre, taxing listener entity tracking.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_tbg6agby",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Centering Rough-Shift Transition",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Lowest-coherence Centering transition in which the backward-looking centre changes and fails to align with the current utterance's preferred centre, taxing listener entity tracking.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wryfdvs2",
+        "id": "fwk_tbg6agby",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "Centering Rough-Shift Transition",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "centering_rough_shift_transition",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
+    "fwk_tgk0kjmb": {
+      "collection_name": "argument_components",
+      "definition": "Conflict-free argument set S containing exactly the arguments acceptable with respect to S (S = F(S)).",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_tgk0kjmb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Complete Extension",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Conflict-free argument set S containing exactly the arguments acceptable with respect to S (S = F(S)).",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_gkz86bn8",
+        "id": "fwk_tgk0kjmb",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "Dung Complete Extension",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "dung_complete_extension",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
     },
     "fwk_vn62htmx": {
       "collection_name": "argument_schemes",
@@ -3498,6 +5272,41 @@
         "wiki_slug": "inductive-argument-evaluation"
       },
       "wiki_slug": "inductive-argument-evaluation"
+    },
+    "fwk_vyg79gfy": {
+      "collection_name": "argument_components",
+      "definition": "Directed conflict edge (a, b) in att subset Ar x Ar indicating argument a attacks argument b.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_vyg79gfy",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Binary Attack Relation",
+      "payload": {
+        "aif_node_role": "conflict_scheme_ca",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Directed conflict edge (a, b) in att subset Ar x Ar indicating argument a attacks argument b.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_gkz86bn8",
+        "id": "fwk_vyg79gfy",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "Dung Binary Attack Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "dung_binary_attack_relation",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
     },
     "fwk_vz54s4b8": {
       "collection_name": "frameworks",
@@ -3561,6 +5370,41 @@
       },
       "wiki_slug": "pyramid-principle"
     },
+    "fwk_w6hs9br6": {
+      "collection_name": "discourse_relations",
+      "definition": "Salience-ranked set of discourse entities evoked by an utterance (ordered Subject > Object > Oblique) whose top member is the Preferred Center (Cp).",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_w6hs9br6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Forward-Looking Centers (Cf)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Salience-ranked set of discourse entities evoked by an utterance (ordered Subject > Object > Oblique) whose top member is the Preferred Center (Cp).",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wryfdvs2",
+        "id": "fwk_w6hs9br6",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "Forward-Looking Centers (Cf)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "centering_forward_looking_centers",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
     "fwk_wc1k2hg4": {
       "collection_name": "argument_schemes",
       "definition": "Defeasible diagnostic-indicator scheme inferring an underlying state from an observable finding or telemetry trace.",
@@ -3603,6 +5447,41 @@
         "wiki_slug": "inductive-argument-evaluation"
       },
       "wiki_slug": "inductive-argument-evaluation"
+    },
+    "fwk_whsactvc": {
+      "collection_name": "framework_stages",
+      "definition": "Third stage of a critical discussion in which the protagonist defends the standpoint against critical reactions without violating reasonableness rules (fallacies).",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_whsactvc",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Argumentation Stage",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Third stage of a critical discussion in which the protagonist defends the standpoint against critical reactions without violating reasonableness rules (fallacies).",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8mde1jyq",
+        "id": "fwk_whsactvc",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "Pragma-Dialectical Argumentation Stage",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "pd_argumentation_stage",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dialectic"
+      },
+      "wiki_slug": "dialectic"
     },
     "fwk_wpyhzr2t": {
       "collection_name": "argument_components",
@@ -3664,7 +5543,7 @@
         "id": "fwk_wrppmxd4",
         "originating_authors": "Neil Rackham (1988)",
         "pref_label": "SPIN Diagnostic Questioning",
-        "scope_note": null,
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
         "slug": "spin_discovery_questioning",
         "source_uri": null,
         "status": "active",
@@ -3699,12 +5578,48 @@
       },
       "wiki_slug": "intentional-discourse-structure"
     },
+    "fwk_ws0z64ev": {
+      "collection_name": "argument_components",
+      "definition": "Typed gIBIS link attaching a candidate Position directly to the single Issue it answers.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_ws0z64ev",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Responds-To Relation",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Typed gIBIS link attaching a candidate Position directly to the single Issue it answers.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_ws0z64ev",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "gIBIS Responds-To Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_responds_to",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
     "fwk_wxzxzf8s": {
       "collection_name": "framework_stages",
       "definition": "Opening SOAR beat establishing the customer's industry operating context, strategic mandate, and structural constraint slowing progress.",
       "facets": [
         "rhetoric",
-        "evangelism"
+        "evangelism",
+        "pedagogy"
       ],
       "id": "fwk_wxzxzf8s",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
@@ -3717,7 +5632,8 @@
         "element_kind": "stage",
         "facets": [
           "rhetoric",
-          "evangelism"
+          "evangelism",
+          "pedagogy"
         ],
         "former_slugs": [],
         "framework": "fwk_x41hznbn",
@@ -3808,28 +5724,67 @@
       },
       "wiki_slug": "business-storytelling-frameworks"
     },
+    "fwk_x3549hng": {
+      "collection_name": "argument_components",
+      "definition": "Typed gIBIS link from a broader Issue to a more specific Issue it subsumes.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_x3549hng",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "gIBIS Generalizes Relation",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Typed gIBIS link from a broader Issue to a more specific Issue it subsumes.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_x3549hng",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 7,
+        "pref_label": "gIBIS Generalizes Relation",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_generalizes",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
     "fwk_x41hznbn": {
       "collection_name": "frameworks",
-      "definition": "Four-stage commercial storytelling structure—Situation, Opportunity, Action, Result—connecting a customer's operational context and urgent gap to concrete capability execution and verified business outcomes.",
+      "definition": "Four-stage commercial storytelling and deal-framing structure—Situation, Opportunity, Action, Result—connecting a customer's operational context and urgent gap to concrete capability execution and verified business outcomes.",
       "facets": [
         "rhetoric",
-        "evangelism"
+        "evangelism",
+        "pedagogy"
       ],
       "id": "fwk_x41hznbn",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SOAR Customer Value Framework",
       "payload": {
-        "definition": "Four-stage commercial storytelling structure—Situation, Opportunity, Action, Result—connecting a customer's operational context and urgent gap to concrete capability execution and verified business outcomes.",
+        "definition": "Four-stage commercial storytelling and deal-framing structure—Situation, Opportunity, Action, Result—connecting a customer's operational context and urgent gap to concrete capability execution and verified business outcomes.",
         "facets": [
           "rhetoric",
-          "evangelism"
+          "evangelism",
+          "pedagogy"
         ],
-        "former_slugs": [],
+        "former_slugs": [
+          "soar_value_discovery_and_deal_framing"
+        ],
         "framework_kind": "story_structure",
         "id": "fwk_x41hznbn",
         "originating_authors": null,
         "pref_label": "SOAR Customer Value Framework",
-        "scope_note": "Frame customer proof stories, executive value cases, and solution briefs around measurable customer transformation rather than product feature lists.",
+        "scope_note": "Canonical single SOAR framework governing executive customer proof stories, Sales Mastery Practice Missions, and stage-mapped value discovery.",
         "slug": "soar_customer_value_framework",
         "source_uri": null,
         "status": "active",
@@ -3907,6 +5862,216 @@
       },
       "wiki_slug": "business-storytelling-frameworks"
     },
+    "fwk_xh8ngrb8": {
+      "collection_name": "framework_stages",
+      "definition": "Second stage of a critical discussion allocating protagonist/antagonist burden of proof and establishing shared material and procedural starting points.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_xh8ngrb8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Opening Stage",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Second stage of a critical discussion allocating protagonist/antagonist burden of proof and establishing shared material and procedural starting points.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8mde1jyq",
+        "id": "fwk_xh8ngrb8",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 2,
+        "pref_label": "Pragma-Dialectical Opening Stage",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "pd_opening_stage",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dialectic"
+      },
+      "wiki_slug": "dialectic"
+    },
+    "fwk_xmkj8b8t": {
+      "collection_name": "discourse_relations",
+      "definition": "Single highest-ranked discourse entity from the preceding utterance realised in the current utterance, anchoring local attentional continuity.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_xmkj8b8t",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Backward-Looking Center (Cb)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Single highest-ranked discourse entity from the preceding utterance realised in the current utterance, anchoring local attentional continuity.",
+        "element_kind": "discourse_relation",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_wryfdvs2",
+        "id": "fwk_xmkj8b8t",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "Backward-Looking Center (Cb)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "centering_backward_looking_center",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "intentional-discourse-structure"
+      },
+      "wiki_slug": "intentional-discourse-structure"
+    },
+    "fwk_xpyxkb97": {
+      "collection_name": "argument_components",
+      "definition": "Evidentiary or reason-giving argumentative discourse unit cited to support or undercut a target Claim or another Premise.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_xpyxkb97",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Argument Mining Premise Segment",
+      "payload": {
+        "aif_node_role": "information_component_i",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Evidentiary or reason-giving argumentative discourse unit cited to support or undercut a target Claim or another Premise.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_5gh7zdf0",
+        "id": "fwk_xpyxkb97",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "Argument Mining Premise Segment",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "arg_mining_premise",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "argument-mining-pipeline"
+      },
+      "wiki_slug": "argument-mining-pipeline"
+    },
+    "fwk_xwcd255r": {
+      "collection_name": "argument_components",
+      "definition": "Deliberation node in Kunz & Rittel's IBIS grammar framing an open design, policy, or architectural question requiring resolution.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_xwcd255r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "IBIS Issue Node",
+      "payload": {
+        "aif_node_role": "information_component_i",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Deliberation node in Kunz & Rittel's IBIS grammar framing an open design, policy, or architectural question requiring resolution.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_m2z05128",
+        "id": "fwk_xwcd255r",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "IBIS Issue Node",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "ibis_issue",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "business-evidence-arguments"
+      },
+      "wiki_slug": "business-evidence-arguments"
+    },
+    "fwk_y0ed4hz1": {
+      "collection_name": "rhetorical_moves",
+      "definition": "Simultaneous calibration of topical potential, audience demand, and presentational devices to maximise rhetorical persuasiveness without derailing dialectical reasonableness.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_y0ed4hz1",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Pragma-Dialectical Strategic Manoeuvring",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Simultaneous calibration of topical potential, audience demand, and presentational devices to maximise rhetorical persuasiveness without derailing dialectical reasonableness.",
+        "element_kind": "rhetorical_move",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_8mde1jyq",
+        "id": "fwk_y0ed4hz1",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": null,
+        "pref_label": "Pragma-Dialectical Strategic Manoeuvring",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "pd_strategic_manoeuvring",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dialectic"
+      },
+      "wiki_slug": "dialectic"
+    },
+    "fwk_y33dc3rn": {
+      "collection_name": "argument_components",
+      "definition": "Infallible knowledge-base premise in ASPIC+ immune to undermining attack.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_y33dc3rn",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ASPIC+ Axiom Premise",
+      "payload": {
+        "aif_node_role": "information_component_i",
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Infallible knowledge-base premise in ASPIC+ immune to undermining attack.",
+        "element_kind": "argument_component",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_fbn18an6",
+        "id": "fwk_y33dc3rn",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 1,
+        "pref_label": "ASPIC+ Axiom Premise",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "aspic_axiom_premise",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "dungs-abstract-argumentation"
+      },
+      "wiki_slug": "dungs-abstract-argumentation"
+    },
     "fwk_y6d4yf10": {
       "collection_name": "framework_stages",
       "definition": "Apex declarative recommendation answering the Question directly before unpacking supporting MECE pillars.",
@@ -3942,36 +6107,77 @@
       },
       "wiki_slug": "pyramid-principle"
     },
-    "fwk_ygg808d7": {
-      "collection_name": "frameworks",
-      "definition": "Customer-centric commercial framing aligning discovery and proof around Situation, Opportunity, Action, and measurable Result.",
+    "fwk_ywdy7b94": {
+      "collection_name": "framework_stages",
+      "definition": "Consequence-tracing questions helping the buyer connect an operational problem to downstream revenue loss, SLA slippage, or compliance risk across adjacent teams.",
       "facets": [
         "evangelism",
-        "rhetoric",
-        "pedagogy"
+        "rhetoric"
       ],
-      "id": "fwk_ygg808d7",
+      "id": "fwk_ywdy7b94",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing",
+      "label": "SPIN Stage 3: Implication Questions",
       "payload": {
-        "definition": "Customer-centric commercial framing aligning discovery and proof around Situation, Opportunity, Action, and measurable Result.",
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Consequence-tracing questions helping the buyer connect an operational problem to downstream revenue loss, SLA slippage, or compliance risk across adjacent teams.",
+        "element_kind": "stage",
         "facets": [
           "evangelism",
-          "rhetoric",
-          "pedagogy"
+          "rhetoric"
         ],
         "former_slugs": [],
-        "framework_kind": "sales_methodology",
-        "id": "fwk_ygg808d7",
-        "originating_authors": null,
-        "pref_label": "SOAR Value Discovery & Deal Framing",
-        "scope_note": null,
-        "slug": "soar_value_discovery_and_deal_framing",
+        "framework": "fwk_wrppmxd4",
+        "id": "fwk_ywdy7b94",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 3,
+        "pref_label": "SPIN Stage 3: Implication Questions",
+        "premise_roles": [],
+        "scope_note": "Practitioner consultative sales protocol rather than a controlled randomized-trial causal law; use to structure empathetic buyer diagnosis while grounding every claim in verified product guardrails.",
+        "sense_class": null,
+        "slug": "spin_stage_3_implication",
         "source_uri": null,
         "status": "active",
-        "wiki_slug": "soar-sales-stage-mapping"
+        "wiki_slug": "sales-objection-handling"
       },
-      "wiki_slug": "soar-sales-stage-mapping"
+      "wiki_slug": "sales-objection-handling"
+    },
+    "fwk_z9b2ht7a": {
+      "collection_name": "framework_stages",
+      "definition": "Back assertions with human-scale statistics, live testable demonstrations, and honest anti-authority caveats.",
+      "facets": [
+        "rhetoric"
+      ],
+      "id": "fwk_z9b2ht7a",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SUCCESs Principle 4: Credible (Testable Proof)",
+      "payload": {
+        "aif_node_role": null,
+        "communicative_intent": null,
+        "critical_questions": [],
+        "definition": "Back assertions with human-scale statistics, live testable demonstrations, and honest anti-authority caveats.",
+        "element_kind": "stage",
+        "facets": [
+          "rhetoric"
+        ],
+        "former_slugs": [],
+        "framework": "fwk_qc88h4hf",
+        "id": "fwk_z9b2ht7a",
+        "nuclearity": null,
+        "observable_action_verbs": [],
+        "ordinal_rank": 4,
+        "pref_label": "SUCCESs Principle 4: Credible (Testable Proof)",
+        "premise_roles": [],
+        "scope_note": null,
+        "sense_class": null,
+        "slug": "succes_stage_4_credible",
+        "source_uri": null,
+        "status": "active",
+        "wiki_slug": "succes-framework"
+      },
+      "wiki_slug": "succes-framework"
     },
     "fwk_zhc7x4pn": {
       "collection_name": "rhetorical_moves",
@@ -4009,45 +6215,6 @@
         "wiki_slug": "governing-units"
       },
       "wiki_slug": "governing-units"
-    },
-    "fwk_zzre9hhs": {
-      "collection_name": "framework_stages",
-      "definition": "Stage 1 (Situation) of SOAR Value Discovery & Deal Framing.",
-      "facets": [
-        "evangelism",
-        "rhetoric",
-        "pedagogy"
-      ],
-      "id": "fwk_zzre9hhs",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SOAR Value Discovery & Deal Framing Stage 1: Situation",
-      "payload": {
-        "aif_node_role": null,
-        "communicative_intent": null,
-        "critical_questions": [],
-        "definition": "Stage 1 (Situation) of SOAR Value Discovery & Deal Framing.",
-        "element_kind": "stage",
-        "facets": [
-          "evangelism",
-          "rhetoric",
-          "pedagogy"
-        ],
-        "former_slugs": [],
-        "framework": "fwk_ygg808d7",
-        "id": "fwk_zzre9hhs",
-        "nuclearity": null,
-        "observable_action_verbs": [],
-        "ordinal_rank": 1,
-        "pref_label": "SOAR Value Discovery & Deal Framing Stage 1: Situation",
-        "premise_roles": [],
-        "scope_note": null,
-        "sense_class": null,
-        "slug": "soar_value_discovery_and_deal_framing_situation",
-        "source_uri": null,
-        "status": "active",
-        "wiki_slug": "soar-sales-stage-mapping"
-      },
-      "wiki_slug": "soar-sales-stage-mapping"
     },
     "rub_gmppxkbt": {
       "collection_name": "rubrics",
@@ -4212,7 +6379,7 @@
             ],
             "linked_concepts": [
               "fwk_7ycsyfgz",
-              "fwk_ygg808d7"
+              "fwk_x41hznbn"
             ],
             "linked_metrics": [],
             "pref_label": "Diagnostic Questioning & Root-Problem Quantification",
@@ -5074,5 +7241,5 @@
   "description": "Projected Central_Configs v6.0.0 frameworks, framework stages, argument components, argument schemes, discourse relations, rhetorical moves, rubrics, and diagnostic signals.",
   "scheme": "https://steve-allison.github.io/Central_Configs/v6",
   "source": "../Central_Configs/dist/central.sqlite",
-  "source_sha256": "c4d31176056d9f96f42e94d260b68d31e9dc72e48ceb6f5b27a09270c0ffc92d"
+  "source_sha256": "8c2742dd8bc7f2acd40b7cf72aa45ec20548f3fb5a452a0ac4e58dc3fcd47951"
 }

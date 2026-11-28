@@ -33,6 +33,22 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_0mzr800q",
+      "pref_label": "Adobe Workfront Fusion",
+      "definition": "Low-code integration and workflow-automation capability connecting Adobe Workfront with Experience Cloud, Creative Cloud, CRM, ERP, and enterprise ticketing systems.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_0r1z08va",
+      "pref_label": "Amplitude",
+      "definition": "Digital product analytics, event-cohort retention, and experimentation vendor competing with Adobe Product Analytics and Customer Journey Analytics.",
+      "collection_name": "organisation",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_0rykmhc5",
       "pref_label": "Brand Governance Agent",
       "definition": "Compliance domain agent inside AEM Sites and Assets auditing published pages and media against enterprise brand, legal, and accessibility policies.",
@@ -45,6 +61,14 @@
       "pref_label": "W3C Speech Synthesis Markup Language 1.1",
       "definition": "W3C XML markup recommendation controlling pronunciation, prosodic rate and pitch, emphasis, and boundary pauses in speech synthesis engines.",
       "collection_name": "technical_standard",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_0w4m6c4y",
+      "pref_label": "Enhance Speech in Premiere Pro",
+      "definition": "AI speech-restoration capability removing room reverberation and background noise from spoken dialogue recordings inside Adobe Premiere Pro.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -113,10 +137,26 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_20sdbxvg",
+      "pref_label": "Adobe Commerce Live Search",
+      "definition": "AI-powered facet merchandising, synonym rules, and sub-second storefront search capability in Adobe Commerce and Commerce Optimizer.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_2dg9k63d",
       "pref_label": "Adobe Experience Manager as a Cloud Service",
       "definition": "Cloud-native auto-scaling edition of Adobe Experience Manager delivering always-current Sites, Assets, and Forms releases via Cloud Manager CI/CD.",
       "collection_name": "edition",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_2knb8fdh",
+      "pref_label": "AI-Recommended Learning in Adobe Learning Manager",
+      "definition": "Skill-graph and peer-activity recommendation capability in Adobe Learning Manager personalising customer, partner, and employee learning pathways.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -157,6 +197,22 @@
       "pref_label": "Adobe FrameMaker",
       "definition": "Structured XML/DITA technical authoring and long-document publishing application.",
       "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_3a8fbzrw",
+      "pref_label": "commercetools",
+      "definition": "Headless API-first MACH digital commerce vendor competing with Adobe Commerce and Adobe Commerce as a Cloud Service.",
+      "collection_name": "organisation",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_3a9f0k14",
+      "pref_label": "Docebo",
+      "definition": "Cloud enterprise learning management vendor competing with Adobe Learning Manager across customer, partner, and employee training portals.",
+      "collection_name": "organisation",
       "status": "active",
       "replaced_by": null
     },
@@ -204,6 +260,14 @@
       "curie": "ent_47jfzmnw",
       "pref_label": "Adobe Animate",
       "definition": "2D vector animation and interactive HTML5 Canvas authoring application in Creative Cloud (formerly Flash Professional).",
+      "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_4gqpq669",
+      "pref_label": "Shopify Plus",
+      "definition": "Enterprise hosted B2C and wholesale digital commerce offering from Shopify.",
       "collection_name": "offering",
       "status": "active",
       "replaced_by": null
@@ -337,6 +401,22 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_6sy5j1yh",
+      "pref_label": "Generative Extend in Premiere Pro",
+      "definition": "Firefly Video-powered timeline editing capability extending clip handles and ambient room tone seamlessly to cover editorial transitions and timing beats.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_6xe67nb5",
+      "pref_label": "Frame.io Camera to Cloud",
+      "definition": "Instantaneous on-set proxy media upload workflow transmitting camera takes directly into Frame.io and Premiere Pro timelines over cellular or Wi-Fi networks.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_75madx80",
       "pref_label": "Customer Experience Orchestration",
       "definition": "Adobe enterprise business unit (formerly Digital Experience) accountable for Adobe Experience Cloud, CX Enterprise, Adobe Experience Platform, and B2B/B2C customer experience orchestration offerings.",
@@ -373,6 +453,14 @@
       "pref_label": "Adobe Experience Cloud",
       "definition": "Adobe enterprise suite uniting customer data management, cross-channel journey orchestration, content management, commerce, analytics, and marketing workflow applications.",
       "collection_name": "suite",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_83rvfewm",
+      "pref_label": "Articulate",
+      "definition": "Workplace e-learning authoring software vendor (Articulate 360, Storyline, Rise) competing with Adobe Captivate.",
+      "collection_name": "organisation",
       "status": "active",
       "replaced_by": null
     },
@@ -417,9 +505,33 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_8sgw0g8t",
+      "pref_label": "DaVinci Resolve Studio",
+      "definition": "Integrated colour grading, non-linear video editing, Fusion visual effects, and Fairlight audio post-production application from Blackmagic Design.",
+      "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_8yj15p08",
       "pref_label": "Tealium AudienceStream",
       "definition": "Tag- and event-stream customer data platform offered by Tealium for real-time visitor badge assignment and connector forwarding.",
+      "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_9c48x1mk",
+      "pref_label": "Adobe Commerce Catalog Service",
+      "definition": "Multi-tenant SaaS product-catalogue read service delivering sub-100ms storefront product-detail, pricing, and category GraphQL responses.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_9ctd8ppx",
+      "pref_label": "Docebo Learn LMS",
+      "definition": "Multi-audience SaaS learning management system offered by Docebo for employee, customer, and partner onboarding.",
       "collection_name": "offering",
       "status": "active",
       "replaced_by": null
@@ -649,6 +761,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_d51nvddp",
+      "pref_label": "Articulate 360",
+      "definition": "Workplace e-learning authoring subscription suite (Storyline 360 and Rise 360) offered by Articulate.",
+      "collection_name": "suite",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_d986a355",
       "pref_label": "Adobe Brand Visibility",
       "definition": "AI-first brand discoverability and citation optimisation application combining Adobe LLM Optimizer capabilities with Semrush AI Optimization to measure and improve how generative answer engines represent brand facts.",
@@ -689,6 +809,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_dsf09ddr",
+      "pref_label": "Algorithmic Attribution in Customer Journey Analytics",
+      "definition": "Data-driven Shapley-value multi-touch attribution capability in Customer Journey Analytics and Adobe Analytics estimating incremental conversion contribution across channels.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_dt78q8es",
       "pref_label": "Journey Agent",
       "definition": "Purpose-built CX Enterprise agent designing, diagnosing, and optimising customer and buying-group journeys in Adobe Journey Optimizer.",
@@ -705,6 +833,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_dwgywhek",
+      "pref_label": "Blackmagic Design",
+      "definition": "Cinema hardware and post-production software company developing DaVinci Resolve Studio, competing with Adobe Premiere Pro, After Effects, and Frame.io.",
+      "collection_name": "organisation",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_dxcdjam7",
       "pref_label": "Adobe Illustrator (web)",
       "definition": "Browser-hosted vector creation and editing surface of Adobe Illustrator.",
@@ -717,6 +853,14 @@
       "pref_label": "Adobe Journey Optimizer Experimentation Accelerator",
       "definition": "AI-assisted high-velocity experimentation application on Adobe Experience Platform surfacing, prioritising, and analysing journey and web lift hypotheses.",
       "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_e55vmne2",
+      "pref_label": "Shopify",
+      "definition": "Cloud commerce platform vendor offering hosted B2C and B2B storefronts (Shopify Plus) competing with Adobe Commerce and Commerce Optimizer.",
+      "collection_name": "organisation",
       "status": "active",
       "replaced_by": null
     },
@@ -772,6 +916,14 @@
       "curie": "ent_fjyjc5x8",
       "pref_label": "Adobe Learning Manager",
       "definition": "Cloud-native enterprise learning management system (formerly Adobe Captivate Prime) supporting customer, partner, and employee enablement with headless Fluidic Player, xAPI, and LTI interoperability.",
+      "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_fmjx4w86",
+      "pref_label": "monday work management",
+      "definition": "Visual board-based project, task, and portfolio tracking offering from monday.com.",
       "collection_name": "offering",
       "status": "active",
       "replaced_by": null
@@ -889,10 +1041,26 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_jngs6b5h",
+      "pref_label": "Substance 3D Text to Texture",
+      "definition": "Firefly-powered PBR material and tileable photorealistic texture synthesis capability inside Adobe Substance 3D Sampler and Painter.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_jvd991wq",
       "pref_label": "Adobe Color",
       "definition": "Web colour-harmony generator, palette extractor, and colour-blindness / WCAG contrast checker integrated with Creative Cloud Libraries.",
       "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_jxj8hfat",
+      "pref_label": "Fluidic Player in Adobe Learning Manager",
+      "definition": "Unified, embeddable headless playback surface in Adobe Learning Manager rendering SCORM, xAPI, video, PDF, and Captivate modules seamlessly without browser pop-ups.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -1057,6 +1225,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_nr5xzm6v",
+      "pref_label": "Acrobat Sign Mega Sign",
+      "definition": "Bulk personalised electronic-signature dispatch capability in Adobe Acrobat Sign sending individual legally binding agreements to hundreds of recipients simultaneously.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_nxe1nfkn",
       "pref_label": "Generative Expand",
       "definition": "Firefly-powered canvas outpainting and aspect-ratio extension capability in Adobe Photoshop.",
@@ -1193,6 +1369,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_qr1dwqnc",
+      "pref_label": "monday.com",
+      "definition": "Work-operating-system and project-tracking SaaS vendor competing with Adobe Workfront across departmental task boards.",
+      "collection_name": "organisation",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_qtjj9tkc",
       "pref_label": "Content Fragments in Adobe Experience Manager",
       "definition": "Presentation-agnostic, structured headless content entities in AEM delivered via GraphQL APIs or rendered across channels.",
@@ -1236,6 +1420,14 @@
       "curie": "ent_raqqe39v",
       "pref_label": "Adobe Real-Time CDP",
       "definition": "Enterprise customer data platform built natively on Adobe Experience Platform that unifies known and pseudonymous streaming and batch data into governed B2C, B2B, and B2P audiences for real-time activation.",
+      "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_rfz2j75h",
+      "pref_label": "Amplitude Analytics",
+      "definition": "Self-service digital product analytics, behavioural cohorting, and funnel measurement application offered by Amplitude.",
       "collection_name": "offering",
       "status": "active",
       "replaced_by": null
@@ -1361,6 +1553,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_t07mja7d",
+      "pref_label": "API Mesh for Adobe Developer App Builder",
+      "definition": "Edge GraphQL federation layer unifying Adobe Commerce, AEM, and third-party ERP, OMS, and payment APIs behind a single low-latency storefront endpoint.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_t0bkz1xv",
       "pref_label": "Adobe Prelude",
       "definition": "Discontinued media ingest and rough-cut logging tool consolidated into Adobe Premiere Pro.",
@@ -1389,6 +1589,14 @@
       "pref_label": "Adobe Acrobat Studio",
       "definition": "All-in-one knowledge and content workspace edition uniting Acrobat Pro, Acrobat AI Assistant, PDF Spaces, and Adobe Express Premium.",
       "collection_name": "edition",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_t95mpaet",
+      "pref_label": "Analysis Workspace",
+      "definition": "Interactive freeform analytical canvas in Adobe Analytics and Customer Journey Analytics for ad-hoc cohort, fallout, flow, and attribution exploration.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -1425,6 +1633,22 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_tpypzdw6",
+      "pref_label": "Asana",
+      "definition": "Collaborative work and task-management software vendor competing with Adobe Workfront in enterprise marketing operations.",
+      "collection_name": "organisation",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_v1q3nt69",
+      "pref_label": "Event Forwarding in Adobe Experience Platform",
+      "definition": "Server-side Edge Network event-streaming capability forwarding XDM payloads to advertising, analytics, and cloud destinations without client-side third-party JavaScript tags.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_v6606mpv",
       "pref_label": "Adobe Experience Platform Agent Orchestrator",
       "definition": "Multi-agent reasoning, planning, and governance control plane in Adobe Experience Platform coordinating Adobe and partner AI agents over XDM profiles, content, and DULE guardrails.",
@@ -1447,6 +1671,14 @@
       "collection_name": "offering",
       "status": "deprecated",
       "replaced_by": "ent_1b272xk0"
+    },
+    {
+      "curie": "ent_v923ev8y",
+      "pref_label": "Adobe Experience Manager Content Hub",
+      "definition": "Brand-governed self-service asset portal atop AEM Assets enabling distributed marketers and partners to discover, remix via Adobe Express, and download approved assets.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
     },
     {
       "curie": "ent_vcbtjmvq",
@@ -1477,6 +1709,14 @@
       "pref_label": "Adobe Commerce as a Cloud Service",
       "definition": "Multi-tenant SaaS cloud edition of Adobe Commerce providing continuous versionless upgrades, native Edge Delivery storefronts, and App Builder extensibility.",
       "collection_name": "edition",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_vm157928",
+      "pref_label": "Universal Editor in Adobe Experience Manager",
+      "definition": "WYSIWYG in-context visual authoring surface for headless, Edge Delivery Services, and composable storefront implementations in Adobe Experience Manager.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -1545,6 +1785,22 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_ws9k0hws",
+      "pref_label": "Dynamic Media in Adobe Experience Manager",
+      "definition": "On-demand smart-crop, responsive image rendition, adaptive video streaming, and OpenAPI asset-delivery capability in Adobe Experience Manager Assets.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_wsvhcxxc",
+      "pref_label": "Asana Enterprise",
+      "definition": "Collaborative team task, workflow, and cross-departmental project-tracking offering from Asana.",
+      "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_wtzy1hz6",
       "pref_label": "Adobe Real-Time CDP Collaboration",
       "definition": "Privacy-centric clean-room collaboration application enabling advertisers and publishers to discover overlaps, activate first-party audiences, and measure outcomes without exposing raw PII.",
@@ -1553,10 +1809,34 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_wwbk4sa9",
+      "pref_label": "Customer Journey Analytics Derived Fields",
+      "definition": "Report-time rule, regex-free string, and math transformation engine in Customer Journey Analytics creating retroactive dimensions and metrics without mutating underlying AEP datasets.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_wxr7gggm",
       "pref_label": "Adobe Document Cloud",
       "definition": "Adobe document productivity and e-signature suite uniting Adobe Acrobat, Acrobat Studio, Acrobat Sign, Scan, and developer PDF Services APIs.",
       "collection_name": "suite",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_x20k9bj0",
+      "pref_label": "Generative Shape Fill in Illustrator",
+      "definition": "Firefly Vector-powered capability filling closed vector paths in Adobe Illustrator with editable, style-matched Bezier vector detail and C2PA Content Credentials.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_x5j5abaz",
+      "pref_label": "commercetools Composable Commerce",
+      "definition": "Headless API-first B2C and B2B commerce microservice offering from commercetools.",
+      "collection_name": "offering",
       "status": "active",
       "replaced_by": null
     },
@@ -1613,6 +1893,14 @@
       "pref_label": "Adobe Acrobat Reader",
       "definition": "Free viewing, commenting, form-filling, and signature edition of Adobe Acrobat.",
       "collection_name": "edition",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_yxg1c1qb",
+      "pref_label": "Adobe Workfront Proof",
+      "definition": "Multi-format digital proofing, side-by-side version comparison, annotation, and compliance sign-off capability inside Adobe Workfront.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -1755,6 +2043,56 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_0mzr800q",
+      "pref_label": "Adobe Workfront Fusion",
+      "collection_name": "capability",
+      "surface": "Adobe Workfront Fusion",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_0mzr800q",
+      "pref_label": "Adobe Workfront Fusion",
+      "collection_name": "capability",
+      "surface": "Workfront Fusion",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_0r1z08va",
+      "pref_label": "Amplitude",
+      "collection_name": "organisation",
+      "surface": "Amplitude",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "analytics",
+        "product analytics",
+        "cohort",
+        "funnel",
+        "retention",
+        "CJA",
+        "GA4"
+      ],
+      "negative_phrases": [
+        "pitch amplitude",
+        "signal amplitude",
+        "vocal amplitude",
+        "wave amplitude",
+        "peak amplitude"
+      ],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_0rykmhc5",
       "pref_label": "Brand Governance Agent",
       "collection_name": "ai_agent",
@@ -1799,6 +2137,18 @@
       "pref_label": "W3C Speech Synthesis Markup Language 1.1",
       "collection_name": "technical_standard",
       "surface": "W3C Speech Synthesis Markup Language 1.1",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_0w4m6c4y",
+      "pref_label": "Enhance Speech in Premiere Pro",
+      "collection_name": "capability",
+      "surface": "Enhance Speech in Premiere Pro",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -2003,6 +2353,18 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_20sdbxvg",
+      "pref_label": "Adobe Commerce Live Search",
+      "collection_name": "capability",
+      "surface": "Adobe Commerce Live Search",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_2dg9k63d",
       "pref_label": "Adobe Experience Manager as a Cloud Service",
       "collection_name": "edition",
@@ -2031,6 +2393,18 @@
       "pref_label": "Adobe Experience Manager as a Cloud Service",
       "collection_name": "edition",
       "surface": "Adobe Experience Manager as a Cloud Service",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_2knb8fdh",
+      "pref_label": "AI-Recommended Learning in Adobe Learning Manager",
+      "collection_name": "capability",
+      "surface": "AI-Recommended Learning in Adobe Learning Manager",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -2152,6 +2526,30 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_3a8fbzrw",
+      "pref_label": "commercetools",
+      "collection_name": "organisation",
+      "surface": "commercetools",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_3a9f0k14",
+      "pref_label": "Docebo",
+      "collection_name": "organisation",
+      "surface": "Docebo",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_3bzfhr2d",
       "pref_label": "Adobe Substance 3D Painter",
       "collection_name": "offering",
@@ -2244,6 +2642,18 @@
       "pref_label": "Adobe Animate",
       "collection_name": "offering",
       "surface": "Flash Professional",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_4gqpq669",
+      "pref_label": "Shopify Plus",
+      "collection_name": "offering",
+      "surface": "Shopify Plus",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -2708,6 +3118,58 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_6sy5j1yh",
+      "pref_label": "Generative Extend in Premiere Pro",
+      "collection_name": "capability",
+      "surface": "Generative Extend in Premiere Pro",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_6sy5j1yh",
+      "pref_label": "Generative Extend in Premiere Pro",
+      "collection_name": "capability",
+      "surface": "Premiere Pro Generative Extend",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_6xe67nb5",
+      "pref_label": "Frame.io Camera to Cloud",
+      "collection_name": "capability",
+      "surface": "Camera to Cloud",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Frame.io",
+        "Adobe",
+        "Premiere Pro"
+      ],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_6xe67nb5",
+      "pref_label": "Frame.io Camera to Cloud",
+      "collection_name": "capability",
+      "surface": "Frame.io Camera to Cloud",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_75madx80",
       "pref_label": "Customer Experience Orchestration",
       "collection_name": "organisation",
@@ -2848,6 +3310,18 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_83rvfewm",
+      "pref_label": "Articulate",
+      "collection_name": "organisation",
+      "surface": "Articulate Global, LLC",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_85er88j7",
       "pref_label": "PDF Spaces",
       "collection_name": "capability",
@@ -2978,10 +3452,58 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_8sgw0g8t",
+      "pref_label": "DaVinci Resolve Studio",
+      "collection_name": "offering",
+      "surface": "DaVinci Resolve",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_8sgw0g8t",
+      "pref_label": "DaVinci Resolve Studio",
+      "collection_name": "offering",
+      "surface": "DaVinci Resolve Studio",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_8yj15p08",
       "pref_label": "Tealium AudienceStream",
       "collection_name": "offering",
       "surface": "Tealium AudienceStream",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_9c48x1mk",
+      "pref_label": "Adobe Commerce Catalog Service",
+      "collection_name": "capability",
+      "surface": "Adobe Commerce Catalog Service",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_9ctd8ppx",
+      "pref_label": "Docebo Learn LMS",
+      "collection_name": "offering",
+      "surface": "Docebo Learn LMS",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -3403,6 +3925,8 @@
         "RTCDP",
         "AJO",
         "Analysis Workspace",
+        "Algorithmic Attribution",
+        "Derived Fields",
         "analytics"
       ],
       "negative_phrases": [],
@@ -3713,6 +4237,42 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_d51nvddp",
+      "pref_label": "Articulate 360",
+      "collection_name": "suite",
+      "surface": "Articulate 360",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_d51nvddp",
+      "pref_label": "Articulate 360",
+      "collection_name": "suite",
+      "surface": "Articulate Rise 360",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_d51nvddp",
+      "pref_label": "Articulate 360",
+      "collection_name": "suite",
+      "surface": "Articulate Storyline 360",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_d986a355",
       "pref_label": "Adobe Brand Visibility",
       "collection_name": "offering",
@@ -3818,6 +4378,35 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_dsf09ddr",
+      "pref_label": "Algorithmic Attribution in Customer Journey Analytics",
+      "collection_name": "capability",
+      "surface": "Algorithmic Attribution",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Adobe",
+        "CJA",
+        "Customer Journey Analytics",
+        "Adobe Analytics"
+      ],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_dsf09ddr",
+      "pref_label": "Algorithmic Attribution in Customer Journey Analytics",
+      "collection_name": "capability",
+      "surface": "Algorithmic Attribution in Customer Journey Analytics",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_dt78q8es",
       "pref_label": "Journey Agent",
       "collection_name": "ai_agent",
@@ -3859,6 +4448,18 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_dwgywhek",
+      "pref_label": "Blackmagic Design",
+      "collection_name": "organisation",
+      "surface": "Blackmagic Design",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_dxcdjam7",
       "pref_label": "Adobe Illustrator (web)",
       "collection_name": "surface",
@@ -3875,6 +4476,18 @@
       "pref_label": "Adobe Journey Optimizer Experimentation Accelerator",
       "collection_name": "offering",
       "surface": "Adobe Journey Optimizer Experimentation Accelerator",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_e55vmne2",
+      "pref_label": "Shopify",
+      "collection_name": "organisation",
+      "surface": "Shopify",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -4131,6 +4744,18 @@
         "Amazon Prime"
       ],
       "requires_llm_disambiguation": true
+    },
+    {
+      "curie": "ent_fmjx4w86",
+      "pref_label": "monday work management",
+      "collection_name": "offering",
+      "surface": "monday work management",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
     },
     {
       "curie": "ent_fphjqtpj",
@@ -4479,6 +5104,18 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_jngs6b5h",
+      "pref_label": "Substance 3D Text to Texture",
+      "collection_name": "capability",
+      "surface": "Substance 3D Text to Texture",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_jvd991wq",
       "pref_label": "Adobe Color",
       "collection_name": "offering",
@@ -4525,6 +5162,30 @@
         "primary color"
       ],
       "requires_llm_disambiguation": true
+    },
+    {
+      "curie": "ent_jxj8hfat",
+      "pref_label": "Fluidic Player in Adobe Learning Manager",
+      "collection_name": "capability",
+      "surface": "ALM Fluidic Player",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_jxj8hfat",
+      "pref_label": "Fluidic Player in Adobe Learning Manager",
+      "collection_name": "capability",
+      "surface": "Fluidic Player in Adobe Learning Manager",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
     },
     {
       "curie": "ent_k405f3fr",
@@ -4946,6 +5607,18 @@
       "pref_label": "Data Governance in Adobe Experience Platform",
       "collection_name": "capability",
       "surface": "Data Governance in Adobe Experience Platform",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_nr5xzm6v",
+      "pref_label": "Acrobat Sign Mega Sign",
+      "collection_name": "capability",
+      "surface": "Acrobat Sign Mega Sign",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -5433,6 +6106,18 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_qr1dwqnc",
+      "pref_label": "monday.com",
+      "collection_name": "organisation",
+      "surface": "monday.com",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_qtjj9tkc",
       "pref_label": "Content Fragments in Adobe Experience Manager",
       "collection_name": "capability",
@@ -5611,6 +6296,30 @@
       "pref_label": "Adobe Real-Time CDP",
       "collection_name": "offering",
       "surface": "Real-Time Customer Data Platform",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_rfz2j75h",
+      "pref_label": "Amplitude Analytics",
+      "collection_name": "offering",
+      "surface": "Amplitude Analytics",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_rfz2j75h",
+      "pref_label": "Amplitude Analytics",
+      "collection_name": "offering",
+      "surface": "Amplitude Digital Analytics",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -6051,6 +6760,30 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_t07mja7d",
+      "pref_label": "API Mesh for Adobe Developer App Builder",
+      "collection_name": "capability",
+      "surface": "API Mesh for Adobe Developer App Builder",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_t07mja7d",
+      "pref_label": "API Mesh for Adobe Developer App Builder",
+      "collection_name": "capability",
+      "surface": "Adobe Commerce API Mesh",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_t22y0wfe",
       "pref_label": "Offer Decisioning",
       "collection_name": "capability",
@@ -6133,6 +6866,35 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_t95mpaet",
+      "pref_label": "Analysis Workspace",
+      "collection_name": "capability",
+      "surface": "Adobe Analysis Workspace",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_t95mpaet",
+      "pref_label": "Analysis Workspace",
+      "collection_name": "capability",
+      "surface": "Analysis Workspace",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Adobe",
+        "Adobe Analytics",
+        "CJA",
+        "Customer Journey Analytics"
+      ],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_tbrdsppy",
       "pref_label": "Adobe Audition",
       "collection_name": "offering",
@@ -6198,6 +6960,42 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_tpypzdw6",
+      "pref_label": "Asana",
+      "collection_name": "organisation",
+      "surface": "Asana",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_v1q3nt69",
+      "pref_label": "Event Forwarding in Adobe Experience Platform",
+      "collection_name": "capability",
+      "surface": "AEP Event Forwarding",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_v1q3nt69",
+      "pref_label": "Event Forwarding in Adobe Experience Platform",
+      "collection_name": "capability",
+      "surface": "Event Forwarding in Adobe Experience Platform",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_v6606mpv",
       "pref_label": "Adobe Experience Platform Agent Orchestrator",
       "collection_name": "capability",
@@ -6243,6 +7041,30 @@
       "pref_label": "Salesforce",
       "collection_name": "organisation",
       "surface": "Salesforce",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_v923ev8y",
+      "pref_label": "Adobe Experience Manager Content Hub",
+      "collection_name": "capability",
+      "surface": "AEM Content Hub",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_v923ev8y",
+      "pref_label": "Adobe Experience Manager Content Hub",
+      "collection_name": "capability",
+      "surface": "Adobe Experience Manager Content Hub",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -6328,6 +7150,47 @@
       "pref_label": "Adobe Commerce as a Cloud Service",
       "collection_name": "edition",
       "surface": "Adobe Commerce as a Cloud Service",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_vm157928",
+      "pref_label": "Universal Editor in Adobe Experience Manager",
+      "collection_name": "capability",
+      "surface": "AEM Universal Editor",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_vm157928",
+      "pref_label": "Universal Editor in Adobe Experience Manager",
+      "collection_name": "capability",
+      "surface": "Universal Editor",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Adobe",
+        "AEM",
+        "AEMaaCS",
+        "Edge Delivery"
+      ],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_vm157928",
+      "pref_label": "Universal Editor in Adobe Experience Manager",
+      "collection_name": "capability",
+      "surface": "Universal Editor in Adobe Experience Manager",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -6468,10 +7331,70 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_ws9k0hws",
+      "pref_label": "Dynamic Media in Adobe Experience Manager",
+      "collection_name": "capability",
+      "surface": "AEM Dynamic Media",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_ws9k0hws",
+      "pref_label": "Dynamic Media in Adobe Experience Manager",
+      "collection_name": "capability",
+      "surface": "Dynamic Media in Adobe Experience Manager",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_wsvhcxxc",
+      "pref_label": "Asana Enterprise",
+      "collection_name": "offering",
+      "surface": "Asana Enterprise",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_wtzy1hz6",
       "pref_label": "Adobe Real-Time CDP Collaboration",
       "collection_name": "offering",
       "surface": "Adobe Real-Time CDP Collaboration",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_wwbk4sa9",
+      "pref_label": "Customer Journey Analytics Derived Fields",
+      "collection_name": "capability",
+      "surface": "CJA Derived Fields",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_wwbk4sa9",
+      "pref_label": "Customer Journey Analytics Derived Fields",
+      "collection_name": "capability",
+      "surface": "Customer Journey Analytics Derived Fields",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -6504,6 +7427,42 @@
         "Acrobat",
         "PDF"
       ],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_x20k9bj0",
+      "pref_label": "Generative Shape Fill in Illustrator",
+      "collection_name": "capability",
+      "surface": "Generative Shape Fill in Illustrator",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_x5j5abaz",
+      "pref_label": "commercetools Composable Commerce",
+      "collection_name": "offering",
+      "surface": "commercetools Composable Commerce",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_x5j5abaz",
+      "pref_label": "commercetools Composable Commerce",
+      "collection_name": "offering",
+      "surface": "commercetools Foundry",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
       "negative_phrases": [],
       "requires_llm_disambiguation": false
     },
@@ -6636,6 +7595,30 @@
       "pref_label": "Adobe Acrobat Reader",
       "collection_name": "edition",
       "surface": "Adobe Acrobat Reader",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_yxg1c1qb",
+      "pref_label": "Adobe Workfront Proof",
+      "collection_name": "capability",
+      "surface": "Adobe Workfront Proof",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_yxg1c1qb",
+      "pref_label": "Adobe Workfront Proof",
+      "collection_name": "capability",
+      "surface": "Workfront Proof",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -6972,5 +7955,5 @@
       "requires_llm_disambiguation": false
     }
   ],
-  "content_digest": "eab508eebfb431adc6b692c479957549a7082d317ee33dac344949b10bd34b5d"
+  "content_digest": "d60f3a2fa83c7cb766407beb53e5e25ee77ea84573ae99cdb51b136c27a4828f"
 }

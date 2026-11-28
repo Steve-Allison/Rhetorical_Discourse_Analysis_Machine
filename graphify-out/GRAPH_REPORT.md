@@ -1,17 +1,17 @@
-# Graph Report - Rhetorical_Discourse_Analysis_Machine  (2026-11-16)
+# Graph Report - Rhetorical_Discourse_Analysis_Machine  (2026-11-28)
 
 ## Corpus Check
-- 1153 files · ~899,137 words
+- 1153 files · ~908,076 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 200 file(s) not represented in the graph (top: .dclg 143, .log 12, .rs4 10)
 
 ## Summary
-- 39344 nodes · 60245 edges · 1981 communities (1694 shown, 287 thin omitted)
+- 39142 nodes · 60004 edges · 1964 communities (1672 shown, 292 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 2418 edges (avg confidence: 0.92)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `011bb7d2`
+- Built from commit: `ca95eaaa`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -21,24 +21,24 @@
 - SecondaryEdgeCandidate
 - test_erst_checkpoint.py
 - legacy.py
-- Machine
+- serialize
 - RstAnalysis
 - BoundaryConfiguration
-- test_comparison_foundations.py
-- .for_text
-- parser_result.py
+- research/erst/contracts.py
+- preparation.py
+- Sha256Identity
 - properties
-- grammar.py
-- NetworkStructureDecision
+- ibis/test_output.py
+- WaltonProvider
 - StructuredAnalyst
 - rdam/ingest/__init__.py
-- pydantic
+- _StrictModel
 - properties
-- linker.py
+- pathlib
 - OutputDestination
-- grid.py
+- substrate.py
 - StrictModel
-- run_screening.py
+- protocol.py
 - .from_payload
 - properties
 - OntologyAdapter
@@ -48,42 +48,42 @@
 - ParserCapacity
 - theory.py
 - main.py
-- test_segmentation_evaluation.py
+- run_comparison.py
 - properties
 - thaw_json
-- doclang/decoder.py
-- clean_install.py
+- test_model_promotion.py
+- _install_and_run
 - rstweb_sql.py
-- GraphAttentionAdapter
-- StrictModel
+- ._graph_inputs
+- performance.py
 - properties
 - AnchorKind
 - argument_mining/test_provider.py
-- load_doclang_archive
+- doclang/loader.py
 - unirst/utils_rs3.py
 - TrainingManager
 - test_production_smoke.py
-- ingest/identity.py
-- export.py
-- SdrtProvider
+- load_contract
+- rdam/rst/__init__.py
+- Machine
 - Universal Parser SpanNode
 - ingest/public_surface.py
 - dmrst/utils_rs3.py
 - test_failure_stages.py
 - test_gum_gold.py
-- test_baseline_corrections.py
-- test_runtime_vocabulary.py
+- diff_records
+- test_unirst_pickle_security.py
 - build.py
-- GenerativeDecoderAdapter
+- test_model_backed.py
 - unirst/common.py
 - $defs
-- PredictorUniRST
-- candidates.py
+- inventory.py
+- Self
 - rdam/dung/__init__.py
-- test_frameworks.py
+- MonkeyPatch
 - BiMPM
 - schemes.py
-- PredictorDMRST
+- PredictorUniRST
 - signal_detection.py
 - Path
 - test_version_compat.py
@@ -91,31 +91,31 @@
 - type
 - type
 - type
-- test_erst_decoder.py
-- rst_diag.py
+- docling_rst_quality_check.py
+- TrainingManager
 - classify
 - dmrst/common.py
 - dmrst/data.py
 - dmrst_parser/src/parser/metrics.py
-- assessor.py
+- test_promotion_assessor.py
 - $ref
 - $ref
 - rst_baseline.py
 - Tensor
-- universal_parser/src/parser/modules.py
+- EncoderRNN
 - TestDetectFamilyFromModelDir
 - StrictModel
 - Tensor
 - EncoderRNN
-- http.py
+- test_contract_inventory.py
 - TemperatureScaler
 - dmrst/utils_dis_thiago.py
-- _compatible_parser_release
+- production_boundary/evidence.py
 - Parser
 - artifacts.py
 - kind
 - properties
-- doclang/loader.py
+- BinaryTree
 - technology.py
 - OwnershipAuthority
 - StandardParsevalScorer
@@ -128,36 +128,36 @@
 - test_blake3_hashing.py
 - properties
 - properties
-- .prime_analysis
+- DiscourseMarkerPrimer
 - ontology.py
-- canonical_json_bytes
+- ResultCache
 - MarkdownIt
 - BaseModel
 - ParsingNet
 - context_anchors
-- AnalysedDocument
+- ParserAnalysisResult
 - properties
 - properties
-- .__init__
+- neural_scorer.py
 - properties
 - context_anchors
 - properties
 - $defs
 - type
 - load_repository_environment
-- SemanticResource
+- concept-index.serialization.schema.json
 - $defs
 - compilers.py
 - $defs
 - DataManager
-- SemanticResource
+- concept-index.validation.schema.json
 - SourcePathAnchor
 - SourcePathAnchor
 - DataManager
 - required
-- .from_model_release
-- MpsMemorySampler
-- research/erst/contracts.py
+- unirst/data_manager.py
+- universal_parser/src/parser/modules.py
+- erst/runner.py
 - calibration_metrics
 - test_alignment.py
 - Retryability
@@ -165,8 +165,8 @@
 - entries
 - local_name
 - RstProvider
-- concept-index.serialization.schema.json
-- concept-index.validation.schema.json
+- semantics.py
+- test_graph_storage.py
 - properties
 - Code standards
 - production_boundary/conftest.py
@@ -177,7 +177,7 @@
 - anchor_window_tokens
 - LexicalEntry
 - TestWarrantIsNotRestatement
-- EvidenceDetailPolicy
+- ProviderConfigurationError
 - properties
 - properties
 - read_rst
@@ -185,26 +185,26 @@
 - DoclangDocument
 - erst/data.py
 - properties
-- contract_version
-- contract_version
+- DeterministicParser
+- TemperatureCalibration
 - Quickstart: ModernBERT Pure Transformer Discourse Parser
-- collection_name
+- Discriminator
 - properties
-- collection_name
+- Tasks: RST Provider Adapter
 - release.py
 - properties
 - properties
-- final_data.py
-- _set_failure_identity
+- test_runner.py
+- TestCoreTriad
 - .validate_char_spans
 - CandidateSpan
 - ConceptLinkRequest
 - ConceptLinkResult
-- test_schemes.py
+- _filled
 - benchmark_modernbert.py
 - MatchingOptions
 - ObservedVocabularyAlignment
-- rdam.linkml.yaml
+- SemanticResource
 - Operation
 - DerivationSpec
 - StrEnum
@@ -225,38 +225,45 @@
 - BoundaryViolation
 - $defs
 - ValueError
-- .compile_derivation
+- SemanticResource
 - $defs
-- SpeechActOutputItem
-- smoke_iterate
-- SemanticVersion
+- speech_acts/test_provider.py
+- ProductionCapabilitiesSemantic
+- contract
 - .attachment_evidence_agrees
 - properties
 - Path
-- Technique
+- rdam/serialization.py
 - StrictModel
 - bindings
 - properties
 - PurePosixPath
+- contract
+- curie
 - kind
 - docs/README.md
 - properties
 - rs3tohtml
-- framework
-- ProviderBindings
+- curie
+- publication_state
 - ParserInput
+- publication_state
+- TestInstructions
+- ParserInputLimitError
+- .normalized_release_triplet
 - Production API Contract Specification
+- configured_key
 - required
 - Research and Decisions: Unified Machine Interfaces
 - kind
 - Parser Attention Tests
 - read_release_identity
-- attributes
-- research/erst/__init__.py
+- T
+- ExperimentIndexStore
 - properties
-- CrossEncoderAdapter
+- HarnessCandidate
 - properties
-- diff_records
+- test_rst_baseline.py
 - ComponentFileIdentity
 - BaseModel
 - Production Codeline Split Specification
@@ -267,7 +274,7 @@
 - required
 - Adversarial Discriminator Model
 - BasePredictor
-- PromotionReceipt
+- promote_model_release
 - 020-doclang-decoder/plan.md
 - Feature Specification: Rhetorical Discourse Analysis Machine Architecture
 - properties
@@ -280,17 +287,13 @@
 - Cleanup Script Tests
 - Offline Command Smoke Tests
 - contract_version
-- RST and eRST Discourse Schema
+- Forensic Remediation Data Model Specification
 - User Scenarios & Testing *(mandatory)*
 - $defs
 - properties
 - test_candidate_runner.py
 - Feature Specification: Universal Source Pipeline
 - Contract: Analytical Quality Testing
-- byte_length
-- bindings
-- boundary
-- formalism_id
 - Feature 017 implementation verification
 - properties
 - shared_runtime_mutation_test.py
@@ -303,7 +306,6 @@
 - PDTB Provider Specifications
 - Implementation Plan: Consolidate DocLang decoding
 - properties
-- byte_length
 - EDU Document Parsing
 - parseXML
 - DMRST Configuration Reader
@@ -316,7 +318,7 @@
 - test_public_api.py
 - test_relations.py
 - Nucleus and Relation Tests
-- RstDocument
+- test_erst_signals.py
 - CLAUDE.md
 - Pytest Session Fixtures
 - LSTM Dropout Validation Tests
@@ -346,7 +348,7 @@
 - offline/erst/__init__.py
 - Cleanup Script
 - Build and Ingest Handoff
-- test_doclang_decoder.py
+- inventory_source
 - properties
 - ProductionIngestor
 - $defs
@@ -388,7 +390,6 @@
 - Forensic Code Review
 - RST Performance Baseline
 - Feature 020 implementation tasks
-- formalisms
 - properties
 - CompatibilityRedeclaration
 - production_ingest/contracts.py
@@ -402,11 +403,10 @@
 - properties
 - properties
 - $defs
-- requires_structured_input
 - $defs
 - $defs
 - .__post_init__
-- semantics.py
+- ArgumentationFramework
 - $defs
 - $ref
 - $ref
@@ -486,7 +486,7 @@
 - ContentClass
 - ContentInventoryItem
 - properties
-- SourceArtifact
+- service.py
 - properties
 - SourceArtifact
 - SourceContractIdentity
@@ -785,10 +785,10 @@
 - OntologyIdentity
 - properties
 - OntologyIdentity
-- anchors
+- Candidate
 - properties
 - OntologyIdentity
-- anchors
+- Candidate
 - verify_doclang_fixtures.py
 - type
 - properties
@@ -897,9 +897,7 @@
 - MediaReferenceRepresentation
 - semantic_digest
 - semantic_digest
-- gold.py
-- Candidate
-- Candidate
+- production_ingest/__main__.py
 - properties
 - mapping
 - $ref
@@ -1070,15 +1068,15 @@
 - properties
 - properties
 - $ref
-- enum
+- $defs
 - properties
-- required
+- InstanceOutput
 - properties
 - properties
 - $ref
-- enum
+- $defs
 - properties
-- required
+- InstanceOutput
 - kind
 - FormalismDeclaration
 - ContractSupport
@@ -1150,8 +1148,8 @@
 - properties
 - contract_version
 - IbisInputLink
-- enum
-- enum
+- operation
+- operation
 - IbisInputNode
 - IbisInputLink
 - IbisInputNode
@@ -1213,14 +1211,13 @@
 - end
 - properties
 - properties
-- end
+- SourceEvidenceSpan
 - critical_questions
 - enum
 - critical_questions
 - enum
-- end
+- SourceEvidenceSpan
 - MetadataEntry
-- errors.py
 - AnnotationRepresentation
 - kind
 - mapping
@@ -1230,13 +1227,11 @@
 - enum
 - enum
 - PageAnchor
-- ExcludedSurface
+- properties
+- properties
 - PageAnchor
-- ExcludedSurface
-- PageAnchor
-- PageAnchor
-- enum
-- enum
+- category
+- category
 - PageAnchor
 - ComplexDiscourseUnit
 - ElementaryDiscourseUnit
@@ -1297,8 +1292,6 @@
 - EntityGridRowOutput
 - properties
 - span
-- required
-- required
 - properties
 - properties
 - span
@@ -1341,8 +1334,8 @@
 - PreparedRange
 - PageAnchor
 - PreparedRange
-- Retryability
-- Retryability
+- InputIssue
+- InputIssue
 - ExtractionRecord
 - ExtractionRecord
 - AnnotationRepresentation
@@ -1365,15 +1358,11 @@
 - ArchiveMemberAnchor
 - mapping
 - ExtractionRecord
-- SourceEvidenceSpan
 - ExtractionRecord
-- ExtractionRecord
-- ExtractionRecord
-- SourceEvidenceSpan
 - AnnotationRepresentation
 - AnnotationRepresentation
 - ArchiveMemberAnchor
-- StructuralOnlyAdapter
+- _StructuralClassifier
 - ListRepresentation
 - ListRepresentation
 - mapping
@@ -1390,8 +1379,6 @@
 - IbisInputNode
 - AnnotationRepresentation
 - AnnotationRepresentation
-- InputIssue
-- InputIssue
 - AnnotationRepresentation
 - AnnotationRepresentation
 - end
@@ -1404,10 +1391,8 @@
 - HistoricalLayoutOutput
 - HistoricalLayoutOutput
 - $defs
-- CriticalQuestionStatus
 - $defs
 - $defs
-- CriticalQuestionStatus
 - Tasks: Aggregate Analysis Contract
 - UnavailableCapability
 - enum
@@ -1849,7 +1834,7 @@
 - FormalismDeclaration
 - FormalismDeclaration
 - arguments
-- rdam/rst/__init__.py
+- utils/analysis.py
 - arguments
 - SourceIdentity
 - media_type
@@ -1865,7 +1850,7 @@
 - StrictRuleInput
 - axioms
 - parseXML
-- semantic_sha256
+- Technique
 - contraries
 - StrictRuleInput
 - discriminator
@@ -1948,8 +1933,6 @@
 - 021-shared-concept-links/data-model.md
 - 021-shared-concept-links/research.md
 - Implementation tasks
-- contract
-- contract
 - render
 - Verification, 2026-09-12
 - Docling NLP 1.4.0 evaluation
@@ -1989,16 +1972,16 @@
 10. `ProviderRequest` - 101 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Memory management` --references--> `DiscourseUnit`  [INFERRED]
-  .agents/rules/architecture.md → rdam/rst/annotation_rst.py
-- `Capability reports checked local prerequisites` --references--> `unavailable()`  [INFERRED]
-  .agents/rules/architecture.md → tests/ingest/production_ingest/test_provider_unavailability.py
-- `Help acceptance` --references--> `serve()`  [INFERRED]
-  specs/019-unified-machine-interfaces/contracts/cli.md → rdam/http.py
 - `One package, one wheel` --references--> `production_machine()`  [INFERRED]
   .agents/rules/architecture.md → rdam/composition.py
+- `Capability reports checked local prerequisites` --references--> `unavailable()`  [INFERRED]
+  .agents/rules/architecture.md → tests/ingest/production_ingest/test_provider_unavailability.py
+- `Memory management` --references--> `DiscourseUnit`  [INFERRED]
+  .agents/rules/architecture.md → rdam/rst/annotation_rst.py
 - `Wire interfaces` --references--> `create_app()`  [INFERRED]
   docs/concept-linking.md → rdam/http.py
+- `Help acceptance` --references--> `serve()`  [INFERRED]
+  specs/019-unified-machine-interfaces/contracts/cli.md → rdam/http.py
 
 ## Import Cycles
 - 3-file cycle: `workbench/corpus/dmrst/__init__.py -> workbench/corpus/dmrst/data_manager.py -> workbench/corpus/dmrst/data.py -> workbench/corpus/dmrst/__init__.py`
@@ -2028,131 +2011,131 @@
 - **RDAM Machine Build and Handoffs** — docs_plans_2026_09_02_machine_build, docs_plans_2026_09_02_universal_ingest_handoff, ontology_data_rdam_providers [INFERRED 0.90]
 - **Test Fixtures Suite** — tests_fixtures_doclang_readme, tests_fixtures_docling_readme, tests_fixtures_gum_readme, tests_fixtures_markdown_readme, tests_fixtures_production_api_retained_content_readme [INFERRED 0.90]
 
-## Communities (1981 total, 287 thin omitted)
+## Communities (1964 total, 292 thin omitted)
 
 ### Community 0 - "test_llm_rst_protocol.py"
-Cohesion: 0.12
-Nodes (21): Create an RstDocument from pre-segmented EDU strings. Note: Character offsets…, slow, test_real_parser_preserves_edus_across_obsolete_capacity_boundaries(), parametrize, LLM comparison rejects malformed trees without inventing replacement parses., test_incomplete_prefix_is_neither_rejected_nor_accepted(), test_invalid_response_never_becomes_a_repaired_tree(), test_missing_prediction_keeps_every_gold_attachment_in_denominator() (+13 more)
+Cohesion: 0.11
+Nodes (24): Create an RstDocument from pre-segmented EDU strings. Note: Character offsets…, slow, test_real_parser_preserves_edus_across_obsolete_capacity_boundaries(), parametrize, Path, LLM comparison rejects malformed trees without inventing replacement parses., test_incomplete_prefix_is_neither_rejected_nor_accepted(), test_invalid_response_never_becomes_a_repaired_tree() (+16 more)
 
 ### Community 1 - "interfaces/test_cli.py"
-Cohesion: 0.11
-Nodes (55): CompletedProcess, serialize_config(), parametrize, Path, Real CLI acquisition and canonical Python operations preserve identical source…, test_cli_malformed_input_is_a_canonical_safe_failure(), test_cli_routes_path_source_forms_through_source_artifact(), test_cli_routes_presegmented_edus_without_flattening() (+47 more)
+Cohesion: 0.03
+Nodes (126): CompletedProcess, CenteringProvider, ContentRequirement, Deterministic Centering Theory & Entity Grid provider., _LlmArguments, production_machine(), Assemble the supported providers without coupling orchestration to techniques., Construct the supported thirteen-technique production composition. Provider… (+118 more)
 
 ### Community 2 - "SecondaryEdgeCandidate"
 Cohesion: 0.03
-Nodes (130): main(), Derive the raw eRST relation inventory from the official GUM train partition., Persist a text-free train-derived raw relation inventory., compute_edge_metrics(), epoch_improves(), Any, Path, Training script for fine-tuning NeuralSecondaryEdgeScorer on GUM eRST treebanks. (+122 more)
+Nodes (137): compute_edge_metrics(), epoch_improves(), Any, Path, Training script for fine-tuning NeuralSecondaryEdgeScorer on GUM eRST treebanks., Reject zero-step runs before a scheduler or success receipt can exist., Treat the first finite metric as the baseline, including an exact zero., Reject absent, empty, pickle-capable, or unreadable training state. (+129 more)
 
 ### Community 3 - "test_erst_checkpoint.py"
 Cohesion: 0.03
-Nodes (130): main(), Path, Fail-closed clean-process verifier for an eRST completion bundle., Strict-reload a bundle, run its test vector, and emit a typed receipt., verify_checkpoint(), _bundle_inputs(), _BundleInputs, _canonical_hash() (+122 more)
+Nodes (150): main(), Path, Fail-closed clean-process verifier for an eRST completion bundle., Strict-reload a bundle, run its test vector, and emit a typed receipt., verify_checkpoint(), _bundle_inputs(), _BundleInputs, _canonical_hash() (+142 more)
 
 ### Community 4 - "legacy.py"
-Cohesion: 0.06
-Nodes (52): _analysis_semantic_payload(), AnalysisAnchor, AnalysisStatus, AnalysisUnit, AnchorKind, AuthorshipRole, CacheStatus, _canonical_edus() (+44 more)
+Cohesion: 0.05
+Nodes (53): _analysis_semantic_payload(), AnalysisAnchor, AnalysisStatus, AnalysisUnit, AnchorKind, AuthorshipRole, CacheStatus, _canonical_edus() (+45 more)
 
-### Community 5 - "Machine"
-Cohesion: 0.02
-Nodes (235): Capability reports checked local prerequisites, HistoricalMachinePreparation, HTTPResponse, PersistedRecord, _LlmArguments, production_machine(), Assemble the supported providers without coupling orchestration to techniques., Construct the supported thirteen-technique production composition. Provider… (+227 more)
+### Community 5 - "serialize"
+Cohesion: 0.03
+Nodes (145): HTTPResponse, PersistedRecord, DungOutput, create_app(), __call__(), endpoint(), finished(), ErstOutput (+137 more)
 
 ### Community 6 - "RstAnalysis"
 Cohesion: 0.02
-Nodes (194): DirectedSpanKey, K, Persist graph text as references to the owning analysed document., Node coordinates; retain distinct native text only when it differs from source., StoredRstNode, DiscourseSignal, FormatRstAnalysis, PrimaryRelationEdge (+186 more)
+Nodes (250): DiGraph, Persist graph text as references to the owning analysed document., DiscourseSignal, FormatRstAnalysis, PrimaryRelationEdge, BaseModel, Discourse analysis result models and graph structures., Execution timing profile in milliseconds. (+242 more)
 
-### Community 8 - "test_comparison_foundations.py"
-Cohesion: 0.06
-Nodes (72): _protocol(), Regression tests for calibration, statistics, resources, and system constraints., _receipt(), _resource(), test_bootstrap_and_holm_are_reproducible_and_content_hashed(), test_screening_completeness_requires_every_system_seed_disposition(), AblationDefinition, AblationPlan (+64 more)
-
-### Community 9 - ".for_text"
+### Community 8 - "research/erst/contracts.py"
 Cohesion: 0.03
-Nodes (83): AvailableCapability, CapabilityState, ProviderDependencyReference, ProviderConfiguration, ExecutionPolicy, Bounded execution settings for one local machine composition., SemanticVersion, SourceIdentity (+75 more)
+Nodes (128): _protocol(), Regression tests for calibration, statistics, resources, and system constraints., _receipt(), _resource(), test_bootstrap_and_holm_are_reproducible_and_content_hashed(), test_screening_completeness_requires_every_system_seed_disposition(), _protocol(), Contract tests for executable eRST comparison evidence. (+120 more)
 
-### Community 10 - "parser_result.py"
+### Community 9 - "preparation.py"
 Cohesion: 0.04
-Nodes (113): ComponentIdentity, ErstCandidateDecision, ErstDecision, AnalysisPolicy, NetworkTransitionDecision, Backend-independent immutable decoder transition evidence., Actual bottom-up action logits and the state constraining their execution.…, ComponentFileIdentity (+105 more)
+Nodes (112): BoundaryPreference, PreparationSemanticEvidence, Normalized public-contract version with no prerelease or local suffix., SemanticVersion, AnalysisCapacity, AnalysisPlanStatus, AnalysisUnit, BoundaryPreference (+104 more)
+
+### Community 10 - "Sha256Identity"
+Cohesion: 0.04
+Nodes (117): ComponentIdentity, ErstCandidateDecision, ErstDecision, AnalysisPolicy, Unambiguous SHA-256 identity used by every semantic digest field., Sha256Identity, NetworkTransitionDecision, Backend-independent immutable decoder transition evidence. (+109 more)
 
 ### Community 11 - "properties"
 Cohesion: 0.04
 Nodes (51): items, title, type, additionalProperties, properties, required, title, type (+43 more)
 
-### Community 12 - "grammar.py"
-Cohesion: 0.04
-Nodes (59): DeliberationMap, NodeKind, deliberation_map(), ExtractedIbisNode, ExtractedIbisProposal, IbisInputLink, IbisInputNode, IbisStructure (+51 more)
+### Community 12 - "ibis/test_output.py"
+Cohesion: 0.36
+Nodes (8): isolated_issue(), parametrize, Persisted deliberation summaries cannot contradict their native structure., test_derivation_requires_reference(), test_invented_position_rejected(), test_native_round_trip(), test_omitted_issue_evidence_rejected(), test_supplied_input_cannot_claim_derivation()
 
-### Community 13 - "NetworkStructureDecision"
-Cohesion: 0.05
-Nodes (43): NetworkTransitionDecision, ParsingNet, Data, getLabelOrdered(), nucs_and_rels(), ArrayLike, Get the right order of lable for stacks manner. E.g. [8,3,9,2,6,10,1,5,7,11,4]…, One batched parser example. Field order matches the historical constructor. (+35 more)
+### Community 13 - "WaltonProvider"
+Cohesion: 0.07
+Nodes (24): ContentRequirement, Sha256Identity, SourceSelection, Declare this native schema's source-bearing fields explicitly., Walton scheme analysis over raw text, backed by a language model., source_identity(), source_selections(), WaltonProvider (+16 more)
 
 ### Community 14 - "StructuredAnalyst"
 Cohesion: 0.02
-Nodes (111): Agent, AgentRunResult, asyncio, Event, live, ModelMessage, ModelRequestContext, ModelRequestParameters (+103 more)
+Nodes (100): Agent, AgentRunResult, Event, ModelMessage, ModelRequestContext, ModelRequestParameters, ModelResponse, ModelSettings (+92 more)
 
 ### Community 15 - "rdam/ingest/__init__.py"
-Cohesion: 0.03
-Nodes (192): AnalysedEdu, AnalysedToken, BoundaryPreference, CompletedStageEvidence, Disposition, PreparedSegment, _RangeResolver, AnalysedEdu (+184 more)
+Cohesion: 0.04
+Nodes (119): CompletedStageEvidence, Disposition, AnalysedEdu, AnalysedOutcome, AnalysisExecutionEvidence, AnalysisRequest, AnalysisSemanticEvidence, AnalysisStatus (+111 more)
 
-### Community 16 - "pydantic"
+### Community 16 - "_StrictModel"
 Cohesion: 0.02
-Nodes (114): dataclasses, pydantic, pydantic_ai_models_function, Classical Rhetoric (Aristotelian pisteis, kairos, Hermagorean stasis, and…, AppealOutput, ClassicalRhetoricOutput, KairosCueOutput, PistisBalanceOutput (+106 more)
+Nodes (145): DeliberationMap, NodeKind, CenteringOutput, DiscourseEntityOutput, EntityGridRowOutput, EntityMentionOutput, model_validator, Self (+137 more)
 
 ### Community 17 - "properties"
 Cohesion: 0.04
 Nodes (51): items, title, type, additionalProperties, properties, required, title, type (+43 more)
 
-### Community 18 - "linker.py"
-Cohesion: 0.03
-Nodes (167): ahocorasick_rs, argparse, bisect, Python, main(), native_locations(), AggregateAnalysis, Any (+159 more)
+### Community 18 - "pathlib"
+Cohesion: 0.01
+Nodes (281): argparse, ast, bisect, collections, copy, dataclasses, datetime, Python (+273 more)
 
 ### Community 19 - "OutputDestination"
 Cohesion: 0.13
 Nodes (36): OutputDestination, Path, Sha256Identity, MonkeyPatch, parametrize, Path, Publication preserves inputs and existing results unless replacement is…, _temporaries() (+28 more)
 
-### Community 20 - "grid.py"
+### Community 20 - "substrate.py"
 Cohesion: 0.06
-Nodes (41): GrammaticalRole, razdel, analyse_centering(), _assign_role(), CenteringGridAnalysis, DiscourseEntity, EntityMention, _find_main_verb_offset() (+33 more)
+Nodes (52): AhoCorasick, ahocorasick_rs, GrammaticalRole, razdel, analyse_centering(), _assign_role(), CenteringGridAnalysis, DiscourseEntity (+44 more)
 
-### Community 22 - "run_screening.py"
-Cohesion: 0.05
-Nodes (56): PrivateCorpusVerificationReceipt, Full-source and sampled-candidate verification for the private corpus., ExperimentConfigurationBundle, GenerativeDecoderConfig, GraphAttentionConfig, HierarchicalAdapterConfig, BaseModel, Frozen executable configuration for every mandatory eRST system. (+48 more)
+### Community 22 - "protocol.py"
+Cohesion: 0.08
+Nodes (30): ExperimentConfigurationBundle, HierarchicalAdapterConfig, BaseModel, XLM-R hierarchical adapter and contrastive objective configuration., Exact typed configuration for all ten mandatory systems., build_experiment_protocol(), _environment_lock_sha256(), freeze_protocol_artifacts() (+22 more)
 
 ### Community 23 - ".from_payload"
-Cohesion: 0.14
-Nodes (8): model_validator, Self, model_validator, Self, Validate ``{"arguments": [...], "attacks": [[from, to], ...]}``., parametrize, TestInvariants, TestValidation
+Cohesion: 0.17
+Nodes (7): model_validator, Self, model_validator, Self, Validate ``{"arguments": [...], "attacks": [[from, to], ...]}``., parametrize, TestValidation
 
 ### Community 24 - "properties"
 Cohesion: 0.04
 Nodes (51): items, title, type, additionalProperties, properties, required, title, type (+43 more)
 
 ### Community 25 - "OntologyAdapter"
-Cohesion: 0.07
-Nodes (39): OntologyLockData, OntologyAdapter, Resolve a raw corpus label to its canonical label and coarse concept., Resolve a predicted model class integer index into canonical label, concept,…, A model class resolved within the local inventory., Resolve model outputs and corpus labels against the bundled local mappings., Project suffix variants while preserving negative attribution. RST-DT's…, ResolvedRelation (+31 more)
+Cohesion: 0.06
+Nodes (41): OntologyLockData, OntologyAdapter, Resolve trained local mappings and explicitly scoped Central vocabulary labels.…, Resolve a raw corpus label to its canonical label and coarse concept., Resolve a predicted model class integer index into canonical label, concept,…, A model class resolved within the local inventory., Resolve model outputs and corpus labels against the bundled local mappings., Project suffix variants while preserving negative attribution. RST-DT's… (+33 more)
 
 ### Community 26 - "SdrtAnalysis"
 Cohesion: 0.07
 Nodes (49): ElementaryDiscourseUnit, _ClosedModel, ComplexDiscourseUnit, _connected(), _elementary_members(), ElementaryDiscourseUnit, GraphError, _has_cycle() (+41 more)
 
 ### Community 27 - "DiscourseUnit"
-Cohesion: 0.04
-Nodes (77): Native RST tree representation (`DiscourseUnit`), DiscourseUnit, Exporter, ForestExporter, Group, Path, Native Rhetorical Structure Theory (RST) tree annotations and RS3…, Populate text across an arbitrarily deep tree from character spans. (+69 more)
+Cohesion: 0.03
+Nodes (90): Native RST tree representation (`DiscourseUnit`), DmrstParsingNet, DiscourseUnit, Exporter, ForestExporter, Group, Path, Native Rhetorical Structure Theory (RST) tree annotations and RS3… (+82 more)
 
 ### Community 28 - "$defs"
 Cohesion: 0.04
 Nodes (46): enum, title, type, enum, title, type, description, enum (+38 more)
 
 ### Community 29 - "ParserCapacity"
-Cohesion: 0.18
-Nodes (11): ModelReleaseIdentity, ParserCapacity, Declared planning bound; null means no verified numerical capacity is…, Complete released-model identity used by analytical caches., Return the immutable identity consumed by production analysis., build_model_identity(), Build a complete immutable identity without requiring pytest fixture discovery., Path (+3 more)
+Cohesion: 0.15
+Nodes (13): ModelReleaseIdentity, ParserCapacity, BaseModel, Declared planning bound; null means no verified numerical capacity is…, Complete released-model identity used by analytical caches., Return the immutable identity consumed by production analysis., _StrictModel, build_model_identity() (+5 more)
 
 ### Community 30 - "theory.py"
-Cohesion: 0.04
-Nodes (62): itertools, OrderingPrinciple, ASPIC+ structured argumentation (Modgil & Prakken 2013) subpackage., AspicAttackOutput, AspicEvidenceRecord, AspicOutput, ConstructedArgumentOutput, DefeatFrameworkOutput (+54 more)
+Cohesion: 0.05
+Nodes (60): itertools, OrderingPrinciple, ASPIC+ structured argumentation (Modgil & Prakken 2013) subpackage., AspicAttackOutput, AspicEvidenceRecord, AspicOutput, ConstructedArgumentOutput, DefeatFrameworkOutput (+52 more)
 
 ### Community 31 - "main.py"
 Cohesion: 0.07
 Nodes (50): AsyncBrowser, AsyncPage, AsyncPlaywright, Browser, Page, Playwright, attach_navigation_guard(), attach_navigation_guard_async() (+42 more)
 
-### Community 32 - "test_segmentation_evaluation.py"
-Cohesion: 0.46
-Nodes (7): _leaves(), Segmentation scoring uses source coordinates, not renumbered EDU identities., test_document_end_is_not_credited_as_an_internal_segmentation_decision(), test_empty_predictions_do_not_gain_boundary_credit(), test_inserted_boundary_does_not_shift_later_coordinate_matches(), Exact source-character EDU spans and internal end boundaries, without tolerance., segmentation_counts()
+### Community 32 - "run_comparison.py"
+Cohesion: 0.11
+Nodes (24): AblationAdapter, AblationDefinition, AblationPlan, AblationResult, canonical_ablation_plan(), BaseModel, model_validator, Frozen, model-neutral ablation definitions and evidence boundaries. (+16 more)
 
 ### Community 33 - "properties"
 Cohesion: 0.04
@@ -2160,71 +2143,71 @@ Nodes (53): properties, additionalProperties, properties, title, type, additiona
 
 ### Community 34 - "thaw_json"
 Cohesion: 0.08
-Nodes (25): Never, field_serializer, field_validator, JsonValue, field_serializer, field_validator, JsonValue, field_serializer (+17 more)
+Nodes (22): field_serializer, field_validator, JsonValue, field_serializer, field_validator, JsonValue, field_serializer, field_validator (+14 more)
 
-### Community 35 - "doclang/decoder.py"
-Cohesion: 0.17
-Nodes (23): cue_interval(), decode_document(), DecodedDoclangCell, DecodedTrackCue, DecodedTrackTurn, FragmentRange, _interval_slots(), _intervals() (+15 more)
+### Community 35 - "test_model_promotion.py"
+Cohesion: 0.16
+Nodes (25): canonical_json_bytes(), compatibility_redeclaration_path(), ModelReleaseManifest, Where a release's compatibility re-declaration lives: beside, never inside, the…, Complete identity, compatibility, provenance, and byte inventory., _candidate(), Path, Production model-release validation and offline promotion tests. (+17 more)
 
-### Community 36 - "clean_install.py"
-Cohesion: 0.12
-Nodes (25): CaptureFixture, email_parser, packaging_markers, packaging_requirements, packaging_utils, Requirement, sysconfig, MonkeyPatch (+17 more)
+### Community 36 - "_install_and_run"
+Cohesion: 0.15
+Nodes (19): CaptureFixture, Requirement, MonkeyPatch, Path, _run(), test_fixture_wheel_installs_without_checkout_or_system_site_packages(), test_full_clean_install_requires_explicit_release_id(), test_full_clean_install_runs_inference_in_core_and_formats() (+11 more)
 
 ### Community 37 - "rstweb_sql.py"
 Cohesion: 0.13
 Nodes (48): add_node(), add_seg(), count_children(), count_multinuc_children(), count_span_children(), delete_document(), delete_node(), generic_query() (+40 more)
 
-### Community 38 - "GraphAttentionAdapter"
+### Community 38 - "._graph_inputs"
 Cohesion: 0.14
-Nodes (11): _edge_feature(), _EdgeGraphAttentionLayer, GraphAttentionAdapter, _GraphScorer, device, Path, PreTrainedModel, PreTrainedTokenizerBase (+3 more)
+Nodes (11): GraphAttentionConfig, Complete-primary-tree edge-featured graph-attention configuration., _edge_feature(), _EdgeGraphAttentionLayer, _GraphScorer, device, Path, PreTrainedModel (+3 more)
 
-### Community 39 - "StrictModel"
-Cohesion: 0.07
-Nodes (34): parametrize, Reference-machine preparation performance acceptance., test_preparation_meets_reference_threshold_on_every_measured_run(), test_source_text_has_the_requested_character_count(), ArtifactReceipt, EvidenceRecord, GateResult, PreparationPerformanceCase (+26 more)
+### Community 39 - "performance.py"
+Cohesion: 0.11
+Nodes (17): parametrize, Reference-machine preparation performance acceptance., test_preparation_meets_reference_threshold_on_every_measured_run(), test_source_text_has_the_requested_character_count(), ArtifactReceipt, PreparationPerformanceCase, PreparationPerformanceEvidence, field_validator (+9 more)
 
 ### Community 40 - "properties"
 Cohesion: 0.04
 Nodes (53): properties, additionalProperties, properties, title, type, additionalProperties, properties, title (+45 more)
 
 ### Community 42 - "argument_mining/test_provider.py"
-Cohesion: 0.07
+Cohesion: 0.08
 Nodes (34): AduNodeProposal, ArgumentMiningError, EnthymemeProposal, has_cycle(), IatGraphProposal, IatRelationProposal, model_validator, Self (+26 more)
 
-### Community 43 - "load_doclang_archive"
-Cohesion: 0.17
-Nodes (35): InvalidDoclangError, A DocLang archive violates bounded local ZIP safety invariants., The XML file is not a valid DocLang document., UnsafeDoclangArchiveError, load_doclang_archive(), Validate and read a bounded current-contract DocLang OPC package., _validate_archive_member(), _validate_document_references() (+27 more)
+### Community 43 - "doclang/loader.py"
+Cohesion: 0.12
+Nodes (45): InvalidDoclangError, A DocLang archive violates bounded local ZIP safety invariants., The XML file is not a valid DocLang document., UnsafeDoclangArchiveError, DoclangArchive, load_doclang_archive(), parse_control_xml(), _parse_page_image_number() (+37 more)
 
 ### Community 44 - "unirst/utils_rs3.py"
 Cohesion: 0.10
 Nodes (46): areAdjacent(), binarizeTreeGeneral(), buildNodes(), cleanEDU(), cleanEmbedded(), cleanLonelyCDU(), cleanLonelyEDU(), cleanTree() (+38 more)
 
 ### Community 45 - "TrainingManager"
-Cohesion: 0.07
-Nodes (25): _metrics_as_floats(), NpEncoder, Any, Data, no_grad, Path, TrainingManager, Offline DMRST and UniRST training orchestration. (+17 more)
+Cohesion: 0.12
+Nodes (17): Any, Data, no_grad, Path, Tensor, Default DMRST method for linear learning rate adjustment (deprecated)., Trains the model. Returns: dict: best_metrics, Trains the model for one epoch. Args: epoch: Current epoch number. batches:… (+9 more)
 
 ### Community 46 - "test_production_smoke.py"
 Cohesion: 0.11
 Nodes (13): _assert_aligned(), _leaves(), loaded(), fixture, FixtureRequest, Parser, Path, slow (+5 more)
 
-### Community 47 - "ingest/identity.py"
-Cohesion: 0.15
-Nodes (22): analysis_outcome_semantic_identity(), analysis_outcome_semantic_projection(), _normalize_analysis_semantic(), parser_result_semantic_identity(), parser_result_semantic_projection(), preparation_semantic_identity(), preparation_semantic_projection(), Any (+14 more)
+### Community 47 - "load_contract"
+Cohesion: 0.04
+Nodes (79): PersistedContract, _decode(), HistoricalProductionRecord, load_historical_contract(), _projection(), Any, Lossless archival reading of v2 ingest evidence, without current-analysis…, Canonical historical bytes with digest integrity, never a current result.… (+71 more)
 
-### Community 48 - "export.py"
-Cohesion: 0.11
-Nodes (32): MultiDiGraph, networkx, rdam_rst_contracts, rdam_rst_graph, Any, RstAnalysis, RstDocument, Knowledge graph export bridges for Rhetorical Structure Theory analyses. (+24 more)
+### Community 48 - "rdam/rst/__init__.py"
+Cohesion: 0.09
+Nodes (34): MultiDiGraph, networkx, rdam_rst_graph, Any, RstAnalysis, RstDocument, Knowledge graph export bridges for Rhetorical Structure Theory analyses., Serialize discourse units and relations into formal W3C RDF triples. Args:… (+26 more)
 
-### Community 49 - "SdrtProvider"
-Cohesion: 0.03
-Nodes (102): FunctionModel, jsonschema, jsonschema_protocols, JsonValue, ProviderFactory, pydantic_ai, pydantic_ai_messages, rdam_argument_mining (+94 more)
+### Community 49 - "Machine"
+Cohesion: 0.02
+Nodes (182): Capability reports checked local prerequisites, FunctionModel, jsonschema, jsonschema_protocols, JsonValue, live, rdam_argument_mining, rdam_aspic (+174 more)
 
 ### Community 50 - "Universal Parser SpanNode"
 Cohesion: 0.11
 Nodes (44): RST tree node used by the universal parser corpus readers., SpanNode, _apply_node_content(), binarizeTreeRight(), binarizeTreeRightThiago(), bTree(), buildTree(), buildTreeThiago() (+36 more)
 
 ### Community 51 - "ingest/public_surface.py"
-Cohesion: 0.06
-Nodes (44): CompatibilityGuarantee, _documentation_anchor_exists(), load_public_surface(), PublicEntryKind, PublicEntryStatus, PublicSurfaceEntry, PublicSurfaceInventory, PublicSurfaceReconciliation (+36 more)
+Cohesion: 0.07
+Nodes (37): CompatibilityGuarantee, _documentation_anchor_exists(), load_public_surface(), PublicEntryKind, PublicEntryStatus, PublicSurfaceEntry, PublicSurfaceInventory, PublicSurfaceReconciliation (+29 more)
 
 ### Community 52 - "dmrst/utils_rs3.py"
 Cohesion: 0.10
@@ -2232,27 +2215,27 @@ Nodes (47): areAdjacent(), binarizeTreeGeneral(), buildNodes(), cleanEDU(), clea
 
 ### Community 53 - "test_failure_stages.py"
 Cohesion: 0.08
-Nodes (27): LifecycleStage, _erst_policy(), AnalysisPolicy, Any, MonkeyPatch, parametrize, ParserBuilder, Stable nine-stage production failure taxonomy and causality. (+19 more)
+Nodes (26): LifecycleStage, _erst_policy(), AnalysisPolicy, Any, MonkeyPatch, parametrize, ParserBuilder, Stable nine-stage production failure taxonomy and causality. (+18 more)
 
 ### Community 54 - "test_gum_gold.py"
 Cohesion: 0.07
-Nodes (38): quality, GumCorpusValidationReport, Macro-averaged validation metrics across a corpus of GUM documents., _corpus_metrics(), gold_edus(), _gold_path(), parser_cpu(), parser_quality_report() (+30 more)
+Nodes (36): quality, GumCorpusValidationReport, Macro-averaged validation metrics across a corpus of GUM documents., _corpus_metrics(), gold_edus(), _gold_path(), parser_cpu(), parser_quality_report() (+28 more)
 
-### Community 55 - "test_baseline_corrections.py"
-Cohesion: 0.20
-Nodes (15): copy, fixture, parametrize, Path, SourceArtifact, SourceForm, Approved repairs are proven against real historical records, never allowlisted., records() (+7 more)
+### Community 55 - "diff_records"
+Cohesion: 0.24
+Nodes (14): fixture, parametrize, SourceArtifact, SourceForm, records(), test_corrected_to_corrected_comparison_does_not_reapply_repairs(), test_corrections_reject_deliberate_corruption(), test_corrections_require_the_materialized_source() (+6 more)
 
-### Community 56 - "test_runtime_vocabulary.py"
-Cohesion: 0.16
-Nodes (23): capture_runtime_vocabulary(), _native_labels(), model_validator, Self, StrictContractModel, Check captured labels against the loaded corpus or shared classifier table., RuntimeRelationVocabulary, rdam_rst_ontology (+15 more)
+### Community 56 - "test_unirst_pickle_security.py"
+Cohesion: 0.13
+Nodes (26): dump_relation_inventory(), _EvilReduce, _local_shell(), parametrize, Path, Adversarial / inventory-load tests for UniRST pickle handling. No HF downloads,…, A planted eval-gadget pickle must not load; loader returns None., Pickle-only packaging (no relation_table_*.txt) still yields labels. (+18 more)
 
 ### Community 57 - "build.py"
 Cohesion: 0.09
-Nodes (45): Path, Exact-commit, via-sdist, deterministic build tests., _run(), test_double_build_publishes_expected_pair(), test_rebuild_replaces_a_previous_pair_but_refuses_foreign_files(), test_source_release_record_identifies_exact_clean_commit(), test_tag_naming_another_version_is_an_error(), _archive_commit() (+37 more)
+Nodes (47): Path, Exact-commit, via-sdist, deterministic build tests., _run(), test_double_build_publishes_expected_pair(), test_rebuild_replaces_a_previous_pair_but_refuses_foreign_files(), test_source_release_record_identifies_exact_clean_commit(), test_tag_naming_another_version_is_an_error(), _archive_commit() (+39 more)
 
-### Community 58 - "GenerativeDecoderAdapter"
-Cohesion: 0.11
-Nodes (14): test_generative_outcomes_are_unique_and_include_explicit_no_edge(), GenerativeDecoderAdapter, _label_tokens(), _load_peft(), _PeftApi, device, Module, Path (+6 more)
+### Community 58 - "test_model_backed.py"
+Cohesion: 0.28
+Nodes (27): _analyse(), _assert_explicit_licence(), _expert_questions(), _objects(), JsonValue, live, NativeTechniqueResult, parametrize (+19 more)
 
 ### Community 59 - "unirst/common.py"
 Cohesion: 0.07
@@ -2262,33 +2245,29 @@ Nodes (43): addLabels(), backprop(), BFTbin(), checkTree(), countLabels(), Docum
 Cohesion: 0.04
 Nodes (46): enum, title, type, enum, title, type, description, enum (+38 more)
 
-### Community 61 - "PredictorUniRST"
-Cohesion: 0.04
-Nodes (54): Parse explicit boolean spellings and reject ambiguous configuration., str2bool(), declared_analysis_capacity(), family_for_runtime_contract(), published_rst_revision(), ParserCapacity, Immutable upstream model revisions and static family authority used by the…, Resolve a supported public version name to its immutable source commit. (+46 more)
+### Community 61 - "inventory.py"
+Cohesion: 0.14
+Nodes (17): _ensure_parent_module(), ensure_unirst_module_aliases(), import_relation_table_from_legacy_pickle(), load_relation_inventory_json(), ModuleType, Path, Relation-inventory I/O for UniRST. Native format is JSON (or a plain…, One-way import: published HF pickles → ``relation_table`` labels only. (+9 more)
 
-### Community 62 - "candidates.py"
-Cohesion: 0.11
-Nodes (37): DiGraph, _analysis(), _document(), DiscourseSignal, Formal completeness and identity tests for the shared eRST candidate generator., _signal(), test_batched_candidate_stream_is_complete_and_untruncated(), test_candidate_features_include_heads_context_direction_and_primary_relation() (+29 more)
+### Community 62 - "Self"
+Cohesion: 0.14
+Nodes (7): Any, field_validator, model_validator, Self, T, ValidationInfo, _set_outcome_identity()
 
 ### Community 63 - "rdam/dung/__init__.py"
-Cohesion: 0.12
-Nodes (11): rdam.dung — Dung abstract argumentation provider for the Rhetorical Discourse…, Sha256Identity, source_identity(), _enumerate_complete_masks_sat(), FrameworkCapacityError, _grounded_masks(), ValueError, Every extension under each semantics, in a deterministic order. (+3 more)
-
-### Community 64 - "test_frameworks.py"
-Cohesion: 0.06
-Nodes (31): fixture, MonkeyPatch, Distribution and source-revision provenance owned by the machine runtime., rdam_rst, Compatibility re-exports for provenance now owned by the machine runtime., re, sqlite3, MonkeyPatch (+23 more)
+Cohesion: 0.20
+Nodes (8): rdam.dung — Dung abstract argumentation provider for the Rhetorical Discourse…, FrameworkCapacityError, FrameworkError, ValueError, Every extension under each semantics, in a deterministic order., The supplied structure is not a well-formed argumentation framework., The framework exceeds the declared enumeration capacity., Semantics
 
 ### Community 65 - "BiMPM"
 Cohesion: 0.22
 Nodes (8): LSTM, BiMPM, device, Tensor, :param v1: (batch, seq_len, hidden_size) :param v2: (batch, seq_len,…, :param v1: (batch, seq_len1, hidden_size) :param v2: (batch, seq_len2,…, :param v1: (batch, seq_len1, hidden_size) :param v2: (batch, seq_len2,…, Inputs can be of infinite length, hence BiMPM matching can cause OOM. This is a…
 
 ### Community 66 - "schemes.py"
-Cohesion: 0.06
-Nodes (43): rdam.walton — Walton argumentation-scheme provider for the Rhetorical Discourse…, CriticalQuestion, CriticalQuestionStatus, BaseModel, JsonValue, model_validator, Self, StrEnum (+35 more)
+Cohesion: 0.08
+Nodes (33): rdam.walton — Walton argumentation-scheme provider for the Rhetorical Discourse…, CriticalQuestion, CriticalQuestionStatus, BaseModel, JsonValue, model_validator, Self, StrEnum (+25 more)
 
-### Community 67 - "PredictorDMRST"
-Cohesion: 0.05
-Nodes (39): Device handling, Memory management, Mixed precision (`dtype=`), Production families, The RST parser (`rdam.rst`), Visualisation (`rdam.rst.rstviewer`), PredictorDMRST, Any (+31 more)
+### Community 67 - "PredictorUniRST"
+Cohesion: 0.02
+Nodes (108): Device handling, Memory management, Mixed precision (`dtype=`), Production families, The RST parser (`rdam.rst`), Visualisation (`rdam.rst.rstviewer`), NetworkTransitionDecision, ParsingNet (+100 more)
 
 ### Community 68 - "signal_detection.py"
 Cohesion: 0.20
@@ -2318,13 +2297,13 @@ Nodes (21): default, items, title, type, default, items, title, type (+13 more)
 Cohesion: 0.10
 Nodes (21): default, items, title, type, default, items, title, type (+13 more)
 
-### Community 75 - "test_erst_decoder.py"
-Cohesion: 0.10
-Nodes (29): _analysis(), _candidate(), _decoder(), parametrize, Synthetic formal-conformance matrix for eRST secondary-edge decoding., test_decoder_calibration_claim_comes_from_supplied_state(), test_formally_permitted_graph_shapes_are_accepted(), test_invalid_score_shapes_and_values_fail_instead_of_disappearing() (+21 more)
+### Community 75 - "docling_rst_quality_check.py"
+Cohesion: 0.15
+Nodes (21): DoclingDocument, PictureItem, main(), Any, Phase 0 steps 6 and 7 — long-input smoke and determinism check. Step 6: parse a…, Build a structural signature of a tree for equality comparison. Captures…, tree_signature(), collect_leaves() (+13 more)
 
-### Community 76 - "rst_diag.py"
-Cohesion: 0.23
-Nodes (14): _artifact(), _coverage_ratio(), _discover(), DocMetrics, main(), _metrics(), _print_table(), Path (+6 more)
+### Community 76 - "TrainingManager"
+Cohesion: 0.15
+Nodes (8): _metrics_as_floats(), NpEncoder, Any, Data, no_grad, Path, TrainingManager, Offline DMRST and UniRST training orchestration.
 
 ### Community 77 - "classify"
 Cohesion: 0.24
@@ -2342,9 +2321,9 @@ Nodes (16): associate_tree_edus(), Corpus, DisDocument, Document, getFiles(), Pa
 Cohesion: 0.11
 Nodes (34): MetricQuadruple, calc_metrics(), get_batch_metrics(), get_eval_data_parseval(), get_eval_data_rst_parseval(), get_macro_metrics(), get_measurement(), get_micro_metrics() (+26 more)
 
-### Community 81 - "assessor.py"
-Cohesion: 0.19
-Nodes (16): _analysis(), Promotion assessment protects EDU quality and structural-boundary gains., test_edu_boundary_f1_detects_regression_without_using_source_text(), test_preparation_identity_requires_exact_contract_preparation_and_text(), test_structural_gate_counts_pre_feature_cross_boundary_relation_and_macro_fix(), test_structural_gate_rejects_cross_boundary_relation_mislabelled_local(), assess_candidate_preparation(), _edu_boundary_f1() (+8 more)
+### Community 81 - "test_promotion_assessor.py"
+Cohesion: 0.31
+Nodes (9): _analysis(), Promotion assessment protects EDU quality and structural-boundary gains., test_edu_boundary_f1_detects_regression_without_using_source_text(), test_preparation_identity_requires_exact_contract_preparation_and_text(), test_structural_gate_counts_pre_feature_cross_boundary_relation_and_macro_fix(), test_structural_gate_rejects_cross_boundary_relation_mislabelled_local(), _edu_boundary_f1(), _preparation_identity_matches() (+1 more)
 
 ### Community 82 - "$ref"
 Cohesion: 0.07
@@ -2355,16 +2334,16 @@ Cohesion: 0.07
 Nodes (29): items, title, type, items, title, type, items, title (+21 more)
 
 ### Community 84 - "rst_baseline.py"
-Cohesion: 0.26
-Nodes (12): packaging_version, _artifacts(), capture(), compare(), Difference, _digest(), main(), Path (+4 more)
+Cohesion: 0.18
+Nodes (14): packaging_version, Path, test_real_comparison_cli_checks_contents_and_preserves_baseline(), _artifacts(), capture(), compare(), Difference, _digest() (+6 more)
 
 ### Community 85 - "Tensor"
 Cohesion: 0.10
 Nodes (10): CRF, LinearSegmenter, PointerSegmenter, device, Module, Tensor, Conditional random field. modified from https://github.com/kmkurn/pytorch-…, Compute the conditional negative log likelihood of a sequence of tags given… (+2 more)
 
-### Community 86 - "universal_parser/src/parser/modules.py"
-Cohesion: 0.07
-Nodes (27): math, numpy, DecoderRNN, DefaultLabelClassifier, DefaultPlusBiMPMClassifier, EncoderRNN, PointerAtten, Any (+19 more)
+### Community 86 - "EncoderRNN"
+Cohesion: 0.09
+Nodes (18): DecoderRNN, DefaultLabelClassifier, DefaultPlusBiMPMClassifier, EncoderRNN, PointerAtten, Any, device, Module (+10 more)
 
 ### Community 89 - "Tensor"
 Cohesion: 0.10
@@ -2374,9 +2353,9 @@ Nodes (10): CRF, LinearSegmenter, PointerSegmenter, device, Module, Tensor, Cond
 Cohesion: 0.09
 Nodes (18): DecoderRNN, DefaultLabelClassifier, DefaultPlusBiMPMClassifier, EncoderRNN, PointerAtten, Any, device, Module (+10 more)
 
-### Community 91 - "http.py"
-Cohesion: 0.11
-Nodes (26): Category, logging, LogRecord, Machine, error(), failure(), Operation, Sha256Identity (+18 more)
+### Community 91 - "test_contract_inventory.py"
+Cohesion: 0.04
+Nodes (92): AggregateRequest, ArgumentParser, Category, contextlib, DerivationSpec, logging, LogRecord, Machine (+84 more)
 
 ### Community 92 - "TemperatureScaler"
 Cohesion: 0.27
@@ -2386,17 +2365,17 @@ Nodes (11): ndarray, parametrize, Path, Fitting provenance must survive export w
 Cohesion: 0.10
 Nodes (45): Offline DMRST corpus span node., RST tree node used by the DMRST corpus readers., SpanNode, _apply_node_content(), binarizeTreeRight(), binarizeTreeRightThiago(), bTree(), buildTree() (+37 more)
 
-### Community 94 - "_compatible_parser_release"
-Cohesion: 0.21
-Nodes (12): _compatible_parser_release(), DiscourseUnit, parametrize, Path, Use a real, validated local release; missing evidence is a test failure., Compare every semantic tree field, including probability and entropy., T073: share loaded model state across four simultaneous calls on CPU and MPS., test_real_parser_concurrency_matches_sequential_trees() (+4 more)
+### Community 94 - "production_boundary/evidence.py"
+Cohesion: 0.17
+Nodes (15): EvidenceRecord, GateResult, model_validator, Path, Self, Canonical lifecycle record used by every Feature 004 JSON evidence file., Atomically write one canonical record and return its SHA-256 identity., write_canonical_record() (+7 more)
 
 ### Community 95 - "Parser"
-Cohesion: 0.02
-Nodes (125): DoclingDocument, ModelReleaseIdentity, PictureItem, Self, Graph topology and metadata with document-owned constituent text., StoredRstGraph, _analysis_with_document_identity(), Parser (+117 more)
+Cohesion: 0.03
+Nodes (101): dtype, ModelReleaseIdentity, _analysis_with_document_identity(), Parser, AnalysisPolicy, Any, CompositeAnalysisIdentity, device (+93 more)
 
 ### Community 96 - "artifacts.py"
 Cohesion: 0.11
-Nodes (32): ArtifactReceipt, base64, csv, DefaultT, ReleaseIdentity, rfc8785, tarfile, Path (+24 more)
+Nodes (32): ArtifactReceipt, base64, csv, DefaultT, email_parser, ReleaseIdentity, tarfile, Path (+24 more)
 
 ### Community 97 - "kind"
 Cohesion: 0.06
@@ -2406,21 +2385,21 @@ Nodes (33): title, type, MetadataRepresentation, PageAnchor, items, title, type,
 Cohesion: 0.04
 Nodes (58): items, title, type, additionalProperties, properties, required, title, type (+50 more)
 
-### Community 99 - "doclang/loader.py"
-Cohesion: 0.27
-Nodes (9): DoclangArchive, parse_control_xml(), _parse_page_image_number(), Private DocLang addressing and bounded archive loading for ingest. The…, Validated archive container material required by production inventory., _validate_content_types(), _validate_page_images(), _validate_root_relationships() (+1 more)
+### Community 99 - "BinaryTree"
+Cohesion: 0.16
+Nodes (10): BinaryTree, Node, Path, Offline DMRST binary-tree corpus conversion., :return: convert a dmrg file into a string., :return: find a index which separate the left and right child., :return: a binary tree., :param text_file_path: text contains sentence and paragraph information. :param… (+2 more)
 
 ### Community 100 - "technology.py"
 Cohesion: 0.09
 Nodes (40): HfApi, Technology-matrix tests for completeness, evidence, and non-substitution., _required_revision(), test_frozen_live_matrix_has_weight_evidence_for_every_model_row(), test_hub_evidence_must_cover_every_model_and_preserve_revision_and_license(), test_matrix_rejects_dropped_system(), test_matrix_retains_all_systems_and_explicit_constraints(), Hashed Python/Transformers/MPS compatibility receipt for mandatory tokenizers. (+32 more)
 
 ### Community 101 - "OwnershipAuthority"
-Cohesion: 0.12
-Nodes (18): BoundaryViolation, DependencyRule, OwnershipClass, OwnershipRule, PurePosixPath, test_authority_classifies_each_surface(), Path, test_codex_controls_have_one_non_publishable_repository_owner() (+10 more)
+Cohesion: 0.19
+Nodes (10): DependencyRule, OwnershipClass, OwnershipRule, PurePosixPath, test_authority_classifies_each_surface(), test_openai_runtime_requires_tokenizer_and_boundary_classifies_it_correctly(), OwnershipAuthority, Path (+2 more)
 
 ### Community 102 - "StandardParsevalScorer"
 Cohesion: 0.02
-Nodes (161): Collection, Counter, Atomic local publication with no-clobber default and input-alias protection., extract_headers_from_path(), main(), Path, CLI tool to extract declared relation and signal inventories from RS4 files., Scan a path (file or directory) and extract unique relations and signal types. (+153 more)
+Nodes (198): Collection, Counter, DirectedSpanKey, K, du_to_analysis(), Any, Convert an isanlp.annotation_rst.DiscourseUnit tree into a typed RstAnalysis., main() (+190 more)
 
 ### Community 103 - "properties"
 Cohesion: 0.15
@@ -2431,8 +2410,8 @@ Cohesion: 0.22
 Nodes (9): Acquisition and exclusivity, Commands, Common options, Configuration precedence, Contract: Unified rdam CLI, Exit statuses and precedence, Help acceptance, Output and diagnostics (+1 more)
 
 ### Community 105 - "build_analysis_validation_receipt"
-Cohesion: 0.07
-Nodes (51): AnalysedDocument, AnalysisAnchor, AnalysisPolicy, CompositeAnalysisIdentity, ErstCompletionEvidence, PrimaryInferenceEvidence, ContentInventoryItem, PreparationOutcome (+43 more)
+Cohesion: 0.06
+Nodes (55): AnalysedDocument, AnalysisAnchor, AnalysisPolicy, CompositeAnalysisIdentity, ErstCompletionEvidence, PrimaryInferenceEvidence, AnchorTargetKind, ContentInventoryItem (+47 more)
 
 ### Community 106 - "Tree Node Manipulation"
 Cohesion: 0.18
@@ -2458,41 +2437,41 @@ Nodes (16): default, title, type, properties, default, $ref, case_sensitive, mat
 Cohesion: 0.12
 Nodes (16): default, title, type, const, default, title, type, title (+8 more)
 
-### Community 112 - ".prime_analysis"
-Cohesion: 0.17
-Nodes (10): DocumentToken, MarkerRule, Pattern, _compile_rule_pattern(), RstAnalysis, RstDocument, Match original text so Unicode case conversion cannot shift offsets., Return the first lexical cue occurrence, without classifying its use. (+2 more)
+### Community 112 - "DiscourseMarkerPrimer"
+Cohesion: 0.11
+Nodes (17): DocumentToken, MarkerRule, Pattern, English relation classification, feature priming, and refinement., Discourse marker feature priming and relation classification refinement for…, _compile_rule_pattern(), DiscourseMarkerPrimer, RstAnalysis (+9 more)
 
 ### Community 113 - "ontology.py"
-Cohesion: 0.08
-Nodes (56): MatchingRule, ObservedVocabularyId, ProjectionIdentity, Return a lower-case SHA-256 digest for immutable bytes., sha256_bytes(), _alignment(), Shared vocabulary evidence and capture from declared parser runtime data., _observed_section() (+48 more)
+Cohesion: 0.06
+Nodes (71): MatchingRule, ObservedVocabularyId, ProjectionIdentity, _alignment(), capture_runtime_vocabulary(), _native_labels(), model_validator, Self (+63 more)
 
-### Community 114 - "canonical_json_bytes"
-Cohesion: 0.03
-Nodes (96): Lock, canonical_json_bytes(), json_projection(), Any, Path, One canonical JSON and SHA-256 kernel for every RDAM runtime contract., Project supported Python values onto the JSON data model without loss., Reject values outside the interoperable JSON subset used by contracts. (+88 more)
+### Community 114 - "ResultCache"
+Cohesion: 0.05
+Nodes (47): Lock, _provider_lock(), ExecutionPolicy, Share a weakly held lock, never retaining its provider (including slotted…, _remove_provider_lock(), installed_package_version(), load_build_provenance(), Distribution and source-revision provenance owned by the machine runtime. (+39 more)
 
 ### Community 117 - "ParsingNet"
-Cohesion: 0.09
-Nodes (16): Discriminator, device, Module, Tensor, (batch, colors, height, width) (5, 3, 20, 80) 16 * 19 * 1 = 304, Discriminator used in adversarial learning; Based on the code from…, ParsingNet, Any (+8 more)
+Cohesion: 0.15
+Nodes (10): ParsingNet, Any, device, Module, NetworkStructureDecision, Tensor, Input: input_sentence: [batch_size, length] input_EDU_breaks: e.g.…, :param cur_encoder_outputs: torch.FloatTensor - EDU embeddings of shape… (+2 more)
 
 ### Community 118 - "context_anchors"
 Cohesion: 0.13
 Nodes (15): default, items, title, type, items, title, type, type (+7 more)
 
-### Community 119 - "AnalysedDocument"
-Cohesion: 0.03
-Nodes (74): CacheDirectoryBuilder, ModelIdentityBuilder, PreparedRange, PrivateMarkerBuilder, AnalysedDocument, AnalysisAnchor, AnalysisSemanticEvidence, AnchorTargetKind (+66 more)
+### Community 119 - "ParserAnalysisResult"
+Cohesion: 0.04
+Nodes (90): AnalysedEdu, AnalysedToken, CacheDirectoryBuilder, ModelIdentityBuilder, PreparedRange, PreparedSegment, PrivateMarkerBuilder, _RangeResolver (+82 more)
 
 ### Community 120 - "properties"
-Cohesion: 0.13
-Nodes (15): pattern, title, type, title, type, minLength, title, type (+7 more)
+Cohesion: 0.11
+Nodes (19): minLength, title, type, title, type, minLength, title, type (+11 more)
 
 ### Community 121 - "properties"
 Cohesion: 0.22
 Nodes (9): properties, type, path, sha256, size_bytes, pattern, type, minimum (+1 more)
 
-### Community 122 - ".__init__"
-Cohesion: 0.11
-Nodes (15): _encoder(), Exact lexical-boundary tests for padded and unpadded fast-tokenizer batches., test_empty_lexical_span_fails_instead_of_selecting_sep_or_pad(), test_padding_and_special_tokens_never_become_lexical_boundaries(), AttentionPooling, BoundaryAwareSpanEncoder, device, dtype (+7 more)
+### Community 122 - "neural_scorer.py"
+Cohesion: 0.10
+Nodes (17): _encoder(), Exact lexical-boundary tests for padded and unpadded fast-tokenizer batches., test_empty_lexical_span_fails_instead_of_selecting_sep_or_pad(), test_padding_and_special_tokens_never_become_lexical_boundaries(), Pinned encoder defaults for experimental eRST scoring., AttentionPooling, BoundaryAwareSpanEncoder, device (+9 more)
 
 ### Community 123 - "properties"
 Cohesion: 0.05
@@ -2503,8 +2482,8 @@ Cohesion: 0.13
 Nodes (15): default, items, title, type, items, title, type, type (+7 more)
 
 ### Community 125 - "properties"
-Cohesion: 0.13
-Nodes (15): pattern, title, type, title, type, minLength, title, type (+7 more)
+Cohesion: 0.11
+Nodes (19): minLength, title, type, title, type, minLength, title, type (+11 more)
 
 ### Community 126 - "$defs"
 Cohesion: 0.04
@@ -2515,32 +2494,32 @@ Cohesion: 0.07
 Nodes (30): default, items, title, type, default, items, title, type (+22 more)
 
 ### Community 128 - "load_repository_environment"
-Cohesion: 0.11
-Nodes (31): _encoding_payload(), main(), _payload_hash(), probe_mandatory_tokenizers(), _probe_target(), Any, Path, Probe every mandatory eRST tokenizer at an immutable revision. (+23 more)
+Cohesion: 0.09
+Nodes (37): _encoding_payload(), main(), _payload_hash(), probe_mandatory_tokenizers(), _probe_target(), Any, Path, Probe every mandatory eRST tokenizer at an immutable revision. (+29 more)
 
-### Community 129 - "SemanticResource"
-Cohesion: 0.15
-Nodes (13): $defs, MatchPolicy, ResourceStatus, SemanticResource, enum, type, enum, type (+5 more)
+### Community 129 - "concept-index.serialization.schema.json"
+Cohesion: 0.14
+Nodes (13): additionalProperties, $defs, MatchPolicy, ResourceStatus, $id, enum, type, required (+5 more)
 
 ### Community 130 - "$defs"
 Cohesion: 0.04
 Nodes (46): enum, title, type, enum, title, type, description, enum (+38 more)
 
 ### Community 131 - "compilers.py"
-Cohesion: 0.20
-Nodes (25): _as_list(), _as_map(), compile_by_spec(), compile_derived_framework(), derive_from_argument_mining(), derive_from_aspic(), derive_from_ibis(), derive_from_toulmin() (+17 more)
+Cohesion: 0.21
+Nodes (23): _as_list(), _as_map(), compile_by_spec(), compile_derived_framework(), derive_from_argument_mining(), derive_from_aspic(), derive_from_ibis(), derive_from_toulmin() (+15 more)
 
 ### Community 132 - "$defs"
 Cohesion: 0.04
 Nodes (46): enum, title, type, enum, title, type, description, enum (+38 more)
 
 ### Community 133 - "DataManager"
-Cohesion: 0.07
-Nodes (20): BinaryTree, Node, Path, Offline UniRST binary-tree corpus conversion., :return: convert a dmrg file into a string., :return: find a index which separate the left and right child., :return: a binary tree., :param text_file_path: text contains sentence and paragraph information. :param… (+12 more)
+Cohesion: 0.13
+Nodes (10): DataManager, Any, Node, Path, One-way import of a published HF pickle → relation labels only., :param corpus: str - from {'GUM', 'RST-DT', 'RuRSTB', 'RST-DT-tr',} :param…, Makes self.mixed_train_* versions with 100% train files from first language and…, Take all rs3 documents and save them in the same directory as *.edus and *.lisp… (+2 more)
 
-### Community 134 - "SemanticResource"
-Cohesion: 0.15
-Nodes (13): $defs, MatchPolicy, ResourceStatus, SemanticResource, enum, type, enum, type (+5 more)
+### Community 134 - "concept-index.validation.schema.json"
+Cohesion: 0.14
+Nodes (13): additionalProperties, $defs, MatchPolicy, ResourceStatus, $id, enum, type, required (+5 more)
 
 ### Community 135 - "SourcePathAnchor"
 Cohesion: 0.15
@@ -2551,32 +2530,32 @@ Cohesion: 0.15
 Nodes (13): SourcePathAnchor, enum, title, type, title, type, path, path_kind (+5 more)
 
 ### Community 137 - "DataManager"
-Cohesion: 0.08
-Nodes (19): BinaryTree, Node, Path, Offline DMRST binary-tree corpus conversion., :return: convert a dmrg file into a string., :return: find a index which separate the left and right child., :return: a binary tree., :param text_file_path: text contains sentence and paragraph information. :param… (+11 more)
+Cohesion: 0.13
+Nodes (9): DataManager, Node, Path, :param corpus: str - from {'GUM', 'RST-DT', 'RuRSTB'} :param cross_validation:…, One-way import of a published HF pickle → relation labels only., Makes self.mixed_train_* versions with 100% train files from first language and…, Take all rs3 documents and save them in the same directory as *.edus and *.lisp…, Scatter examples on folds divided into train/val/test. Preserve subclasses… (+1 more)
 
 ### Community 138 - "required"
 Cohesion: 0.06
 Nodes (46): required, additionalProperties, required, title, type, additionalProperties, required, title (+38 more)
 
-### Community 139 - ".from_model_release"
-Cohesion: 0.22
-Nodes (6): dtype, Any, device, Resolve canonical parser family from runtime contract string., Validate and load one immutable child of the production model store., Parse a document using predefined EDUs.
+### Community 139 - "unirst/data_manager.py"
+Cohesion: 0.16
+Nodes (10): BinaryTree, Node, Path, Offline UniRST binary-tree corpus conversion., :return: convert a dmrg file into a string., :return: find a index which separate the left and right child., :return: a binary tree., :param text_file_path: text contains sentence and paragraph information. :param… (+2 more)
 
-### Community 140 - "MpsMemorySampler"
-Cohesion: 0.22
-Nodes (4): test_disabled_mps_sampler_has_no_measurement_side_effect(), MpsMemorySampler, Measured MPS allocation sampling for independent experiment runs., Sample driver allocations during a run because PyTorch exposes no MPS peak API.
+### Community 140 - "universal_parser/src/parser/modules.py"
+Cohesion: 0.23
+Nodes (8): numpy, orthogonal_(), Tensor, Device-aware orthogonal weight initialisation for Apple Silicon MPS. PyTorch's…, Drop-in replacement for ``torch.nn.init.orthogonal_`` that is safe on Apple…, torch, torch_nn, torch_nn_functional
 
-### Community 141 - "research/erst/contracts.py"
+### Community 141 - "erst/runner.py"
 Cohesion: 0.05
-Nodes (70): test_temperature_fit_is_deterministic_and_does_not_increase_development_nll(), IncompatibleAdapter, Synthetic measured incompatibility proving durable unsuccessful evidence., Explicit, non-logging repository environment loading for eRST operations., AblationAdapter, Frozen, model-neutral ablation definitions and evidence boundaries., Apply one frozen feature intervention before invoking the unchanged system…, apply_temperature() (+62 more)
+Nodes (73): IncompatibleAdapter, Synthetic measured incompatibility proving durable unsuccessful evidence., Explicit, non-logging repository environment loading for eRST operations., canonical_threshold_grid(), Frozen development threshold grid, including the neutral 0.5 point., GenerativeDecoderConfig, Frozen executable configuration for every mandatory eRST system., Qwen3 PEFT edge/no-edge decoder configuration. (+65 more)
 
 ### Community 142 - "calibration_metrics"
 Cohesion: 0.47
 Nodes (5): Hand-computed likelihood, Brier and selective-error checks., test_metrics_match_hand_computed_scores_and_keep_coverage_denominators(), test_metrics_reject_invalid_target_class(), calibration_metrics(), Any
 
 ### Community 143 - "test_alignment.py"
-Cohesion: 0.13
-Nodes (34): align_payload(), model_validator, Self, StrictModel, A provider-owned payload field and its declared evidence relationship., Validate selected fields and preserve every eligible literal occurrence., SourceSelection, model_validator (+26 more)
+Cohesion: 0.09
+Nodes (45): align_payload(), model_validator, Self, StrictModel, A provider-owned payload field and its declared evidence relationship., Validate selected fields and preserve every eligible literal occurrence., SourceSelection, model_validator (+37 more)
 
 ### Community 145 - "entries"
 Cohesion: 0.22
@@ -2591,16 +2570,16 @@ Cohesion: 0.14
 Nodes (25): _Element, _ElementTree, local_name(), local_path(), Return a local-name canonical XPath for ``element``. Each step is…, Return the element's tag with any XML namespace stripped., _parse_fixture(), parametrize (+17 more)
 
 ### Community 148 - "RstProvider"
-Cohesion: 0.05
-Nodes (32): ProductionIngestor, AnalysisPolicy, UnavailableReason, Can this configuration produce a parser? Checked without loading one., Validate the configured immutable release once without constructing a parser., The terms the loaded weights carry, read from the release manifest when there…, One configured ``rdam.rst`` parser, declared to the machine (006 data-model…, RstProvider (+24 more)
+Cohesion: 0.03
+Nodes (66): AvailableCapability, CapabilityState, ProviderDependencyReference, ProviderFactory, model_validator, Self, declared_analysis_capacity(), ParserCapacity (+58 more)
 
-### Community 149 - "concept-index.serialization.schema.json"
-Cohesion: 0.29
-Nodes (6): additionalProperties, $id, required, $schema, title, type
+### Community 149 - "semantics.py"
+Cohesion: 0.17
+Nodes (14): pysat_solvers, _bitmask_graph(), complete_extensions(), _enumerate_complete_masks_sat(), grounded_extension(), _grounded_masks(), _mask_to_frozenset(), _ordered() (+6 more)
 
-### Community 150 - "concept-index.validation.schema.json"
-Cohesion: 0.29
-Nodes (6): additionalProperties, $id, required, $schema, title, type
+### Community 150 - "test_graph_storage.py"
+Cohesion: 0.16
+Nodes (11): Self, Node coordinates; retain distinct native text only when it differs from source., Graph topology and metadata with document-owned constituent text., StoredRstGraph, StoredRstNode, parser_result(), fixture, Constituent text resolves from canonical source; distinct native text survives. (+3 more)
 
 ### Community 151 - "properties"
 Cohesion: 0.08
@@ -2638,9 +2617,9 @@ Nodes (6): default, maximum, minimum, title, type, anchor_window_tokens
 Cohesion: 0.33
 Nodes (6): LexicalEntry, additionalProperties, description, required, title, type
 
-### Community 161 - "EvidenceDetailPolicy"
-Cohesion: 0.29
-Nodes (6): MarkerRefinementMode, EvidenceDetailPolicy, enum, title, type, Path
+### Community 161 - "ProviderConfigurationError"
+Cohesion: 0.20
+Nodes (9): MarkerRefinementMode, EvidenceDetailPolicy, enum, title, type, ProviderConfigurationError, Path, ValueError (+1 more)
 
 ### Community 162 - "properties"
 Cohesion: 0.05
@@ -2659,44 +2638,44 @@ Cohesion: 0.06
 Nodes (46): required, additionalProperties, required, title, type, additionalProperties, required, title (+38 more)
 
 ### Community 166 - "DoclangDocument"
-Cohesion: 0.15
-Nodes (17): FragmentSelector, DoclangDocument, ElementTextSlot, NonElementTailSlot, Request-local validated DocLang documents and exact private fragment selectors., Private decode context; its tree never enters public immutable results., DoclangArchiveMember, local_path_index() (+9 more)
+Cohesion: 0.12
+Nodes (21): FragmentSelector, DoclangDocument, ElementTextSlot, NonElementTailSlot, Request-local validated DocLang documents and exact private fragment selectors., Private decode context; its tree never enters public immutable results., DoclangIngestError, ValueError (+13 more)
 
 ### Community 167 - "erst/data.py"
-Cohesion: 0.06
-Nodes (49): _candidate(), Focused system serialization and private candidate-cache contract tests., test_candidate_cache_round_trips_gold_fields_and_overlapping_signal_spans(), test_signal_aware_serialization_preserves_each_exact_overlapping_anchor(), test_text_only_serialization_contains_no_signal_or_structure_tokens(), CorpusLicenseClass, HardNegativeSamplingConfig, HardNegativeStrategy (+41 more)
+Cohesion: 0.07
+Nodes (36): CorpusLicenseClass, Conservative release-safety class for underlying document text., _ablate_candidate(), AblatedScreeningCorpusPayload, _build_cache(), CandidateRecord, CandidateShard, _canonical_hash() (+28 more)
 
 ### Community 168 - "properties"
 Cohesion: 0.05
 Nodes (46): items, title, type, additionalProperties, properties, required, title, type (+38 more)
 
-### Community 169 - "contract_version"
-Cohesion: 0.40
-Nodes (5): const, default, title, type, contract_version
+### Community 169 - "DeterministicParser"
+Cohesion: 0.15
+Nodes (10): SimpleNamespace, DeterministicParser, AnalysisPolicy, CompositeAnalysisIdentity, Small immutable parser double with stable capacity and model identity., AnalysisPolicy, ParserBuilder, RecordingParser (+2 more)
 
-### Community 170 - "contract_version"
-Cohesion: 0.40
-Nodes (5): const, default, title, type, contract_version
+### Community 170 - "TemperatureCalibration"
+Cohesion: 0.20
+Nodes (12): test_temperature_fit_is_deterministic_and_does_not_increase_development_nll(), apply_temperature(), _binary_nll(), fit_temperature(), BaseModel, model_validator, ndarray, Deterministic dev-only temperature and edge-threshold calibration. (+4 more)
 
 ### Community 171 - "Quickstart: ModernBERT Pure Transformer Discourse Parser"
 Cohesion: 0.40
 Nodes (5): Specification Quality Checklist: ModernBERT Pure Transformer Discourse Parser Release, Quickstart: ModernBERT Pure Transformer Discourse Parser, Research & Technical Background: ModernBERT Pure Transformer Discourse Parser Release, Feature Specification: ModernBERT Pure Transformer Discourse Parser Release & Operational Certification, Tasks: ModernBERT Pure Transformer Discourse Parser Release & Operational Certification
 
-### Community 172 - "collection_name"
-Cohesion: 0.50
-Nodes (4): minLength, title, type, collection_name
+### Community 172 - "Discriminator"
+Cohesion: 0.18
+Nodes (6): Discriminator, device, Module, Tensor, (batch, colors, height, width) (5, 3, 20, 80) 16 * 19 * 1 = 304, Discriminator used in adversarial learning; Based on the code from…
 
 ### Community 173 - "properties"
 Cohesion: 0.05
 Nodes (44): title, type, $ref, additionalProperties, properties, required, title, type (+36 more)
 
-### Community 174 - "collection_name"
-Cohesion: 0.50
-Nodes (4): minLength, title, type, collection_name
+### Community 174 - "Tasks: RST Provider Adapter"
+Cohesion: 0.33
+Nodes (7): ProductionIngestor, Production Source Ingest Research, Data Model: RST Provider Adapter, Implementation Plan: RST Provider Adapter, RST Provider Adapter Research, Feature Specification: RST Provider Adapter, Tasks: RST Provider Adapter
 
 ### Community 175 - "release.py"
-Cohesion: 0.07
-Nodes (62): Production-safe released-model contracts and loaders., canonical_json_bytes(), compatibility_redeclaration_path(), load_compatibility_redeclaration(), load_model_release(), ModelFile, ModelReleaseError, ModelReleaseManifest (+54 more)
+Cohesion: 0.12
+Nodes (26): Production-safe released-model contracts and loaders., load_compatibility_redeclaration(), load_model_release(), ModelFile, ModelReleaseError, peek_runtime_contract(), model_validator, Path (+18 more)
 
 ### Community 176 - "properties"
 Cohesion: 0.05
@@ -2706,29 +2685,25 @@ Nodes (44): items, minItems, title, type, items, minItems, title, type (+36 more
 Cohesion: 0.05
 Nodes (44): items, minItems, title, type, items, minItems, title, type (+36 more)
 
-### Community 178 - "final_data.py"
-Cohesion: 0.05
-Nodes (62): PayloadT, _data(), _protocol(), Path, Execution-path tests for the isolated eRST technology-comparison harness., Synthetic system proving the shared runner without private corpus access., _request(), SuccessfulAdapter (+54 more)
-
-### Community 179 - "_set_failure_identity"
-Cohesion: 0.43
-Nodes (4): model_validator, Self, T, _set_failure_identity()
+### Community 178 - "test_runner.py"
+Cohesion: 0.08
+Nodes (30): PayloadT, test_disabled_mps_sampler_has_no_measurement_side_effect(), _data(), _protocol(), Path, Execution-path tests for the isolated eRST technology-comparison harness., Synthetic system proving the shared runner without private corpus access., _request() (+22 more)
 
 ### Community 180 - ".validate_char_spans"
 Cohesion: 0.29
 Nodes (4): field_validator, Require unique non-negative token identifiers without reordering., Require valid half-open anchors while retaining overlap and order., Require non-empty, unique raw relation labels.
 
-### Community 184 - "test_schemes.py"
-Cohesion: 0.11
-Nodes (14): _filled(), _premises(), parametrize, SchemeId, _question_source(), _questions(), The Walton scheme table and its validator, checked exhaustively over every…, Every premise role the scheme names, filled once. (+6 more)
+### Community 184 - "_filled"
+Cohesion: 0.13
+Nodes (12): _filled(), _premises(), parametrize, SchemeId, _question_source(), _questions(), Every premise role the scheme names, filled once., A minimally well-formed instance of any scheme: every role filled once. (+4 more)
 
 ### Community 185 - "benchmark_modernbert.py"
 Cohesion: 0.10
 Nodes (29): main(), Path, Genuine held-out benchmark runner for Pure Transformer ModernBERT on GUM 12.1.0., Run genuine benchmark on held-out GUM split using a promoted model release., run_benchmark(), align_edus_with_tokenizer(), build_target_matrices(), extract_edus_from_tree() (+21 more)
 
-### Community 188 - "rdam.linkml.yaml"
-Cohesion: 0.15
-Nodes (12): default_prefix, default_range, description, id, imports, name, prefixes, coe (+4 more)
+### Community 188 - "SemanticResource"
+Cohesion: 0.33
+Nodes (6): SemanticResource, additionalProperties, description, required, title, type
 
 ### Community 194 - "properties"
 Cohesion: 0.05
@@ -2754,33 +2729,33 @@ Nodes (46): title, type, $ref, properties, items, title, type, $ref (+38 more)
 Cohesion: 0.05
 Nodes (42): additionalProperties, description, required, title, type, enum, type, enum (+34 more)
 
-### Community 209 - ".compile_derivation"
+### Community 209 - "SemanticResource"
 Cohesion: 0.33
-Nodes (5): Any, DerivationCompiler, JsonValue, Technique, Compile upstream Wave-1 payloads into a Dung framework or raise `ProviderError`.
+Nodes (6): SemanticResource, additionalProperties, description, required, title, type
 
 ### Community 210 - "$defs"
 Cohesion: 0.05
 Nodes (42): additionalProperties, description, required, title, type, enum, type, enum (+34 more)
 
-### Community 211 - "SpeechActOutputItem"
-Cohesion: 0.50
-Nodes (3): model_validator, Self, SpeechActOutputItem
+### Community 211 - "speech_acts/test_provider.py"
+Cohesion: 0.06
+Nodes (40): pydantic_ai_messages, rdam_speech_acts, model_validator, Self, SourceEvidenceSpan, ValueError, Searle (1969/1976) & ISO 24617-2 speech-act structures with deterministic…, Raised when a speech-act proposal violates Searle/ISO 24617-2 or source… (+32 more)
 
-### Community 212 - "smoke_iterate"
-Cohesion: 0.50
-Nodes (4): main(), Path, Smoke-iterate Docling JSON fixtures via docling-core's canonical walker. Phase…, smoke_iterate()
+### Community 212 - "ProductionCapabilitiesSemantic"
+Cohesion: 0.40
+Nodes (5): ProductionCapabilitiesSemantic, additionalProperties, required, title, type
 
-### Community 213 - "SemanticVersion"
-Cohesion: 0.50
-Nodes (4): SemanticVersion, description, title, type
+### Community 213 - "contract"
+Cohesion: 0.40
+Nodes (5): const, default, title, type, contract
 
 ### Community 215 - "properties"
 Cohesion: 0.06
 Nodes (42): $ref, anyOf, default, const, default, title, type, const (+34 more)
 
-### Community 217 - "Technique"
+### Community 217 - "rdam/serialization.py"
 Cohesion: 0.02
-Nodes (281): AggregateRequest, AnalysisReadingGuide, ArgumentParser, collections_abc, contextlib, contextvars, DerivationSpec, enum (+273 more)
+Nodes (136): AnalysisReadingGuide, FailedOutcome, HistoricalMachinePreparation, HistoricalNativeTechniqueResult, NativeSectionDescription, Return a lower-case SHA-256 digest for immutable bytes., sha256_bytes(), FailedOutcome (+128 more)
 
 ### Community 219 - "bindings"
 Cohesion: 0.20
@@ -2790,9 +2765,17 @@ Nodes (9): bindings, accepts_structured_input, boundary, formalisms, framework, 
 Cohesion: 0.06
 Nodes (33): title, type, $ref, minimum, title, type, ErstCandidateDecision, $ref (+25 more)
 
+### Community 222 - "contract"
+Cohesion: 0.40
+Nodes (5): const, default, title, type, contract
+
+### Community 223 - "curie"
+Cohesion: 0.50
+Nodes (4): pattern, title, type, curie
+
 ### Community 224 - "kind"
-Cohesion: 0.07
-Nodes (28): additionalProperties, properties, required, title, type, title, type, ArchiveMemberAnchor (+20 more)
+Cohesion: 0.05
+Nodes (42): additionalProperties, properties, required, title, type, title, type, ArchiveMemberAnchor (+34 more)
 
 ### Community 225 - "docs/README.md"
 Cohesion: 0.08
@@ -2806,21 +2789,33 @@ Nodes (24): $ref, additionalProperties, properties, required, title, type, Compo
 Cohesion: 0.25
 Nodes (15): rs3tohtml(), Path, Create a private SQLite file for one render; unlink in ``finally``., _resolve_dbpath(), setup_db(), temporary_db(), test_viewer_raises_the_rs3_import_failure(), Path (+7 more)
 
-### Community 228 - "framework"
-Cohesion: 0.22
-Nodes (9): framework, classes, FormalismBinding, attributes, class_uri, description, description, range (+1 more)
+### Community 228 - "curie"
+Cohesion: 0.50
+Nodes (4): pattern, title, type, curie
 
-### Community 229 - "ProviderBindings"
-Cohesion: 0.22
-Nodes (9): scheme, ProviderBindings, attributes, class_uri, description, tree_root, description, range (+1 more)
+### Community 229 - "publication_state"
+Cohesion: 0.50
+Nodes (4): publication_state, anyOf, default, title
 
 ### Community 230 - "ParserInput"
-Cohesion: 0.06
-Nodes (40): _extras(), ParserInput, Any, Path, Minimal legacy parser-input leaf record required for safe model inventory…, Mutable historical parser record with no corpus or training behavior., Return the parser's exact limiting-unit count for this materialized input., Unpickler that only reconstructs inventory leaf types + containers.… (+32 more)
+Cohesion: 0.09
+Nodes (15): _extras(), ParserInput, Any, Path, Minimal legacy parser-input leaf record required for safe model inventory…, Mutable historical parser record with no corpus or training behavior., Return the parser's exact limiting-unit count for this materialized input., Unpickler that only reconstructs inventory leaf types + containers.… (+7 more)
+
+### Community 231 - "publication_state"
+Cohesion: 0.50
+Nodes (4): publication_state, anyOf, default, title
+
+### Community 233 - "ParserInputLimitError"
+Cohesion: 0.67
+Nodes (3): ParserInputLimitError, ValueError, The exact inference substrate exceeds a declared parser limit.
 
 ### Community 235 - "Production API Contract Specification"
 Cohesion: 0.16
 Nodes (14): Content Quality, Feature Readiness, Notes, Requirement Completeness, Specification Quality Checklist: World-Class Production API Contract, Decision-Complete Analysis Evidence Contract, Public Surface and Durable Distribution Contract, Serialization and Compatibility Contract (+6 more)
+
+### Community 236 - "configured_key"
+Cohesion: 0.67
+Nodes (3): configured_key(), fixture, MonkeyPatch
 
 ### Community 237 - "required"
 Cohesion: 0.14
@@ -2831,40 +2826,36 @@ Cohesion: 0.11
 Nodes (18): Clarification coverage, Currency and remaining implementation checks, D10 — Prove equivalent requests, not erased differences, D11 — AI-ready by default, without a second analytical formalism, D12 — Fix native integrity rather than preserve known weaknesses, D13 — Tests and cold critique, without evaluation machinery, D1 — One machine, not a new service layer, D2 — Configuration outside analysis requests (+10 more)
 
 ### Community 239 - "kind"
-Cohesion: 0.07
-Nodes (28): additionalProperties, properties, required, title, type, title, type, ArchiveMemberAnchor (+20 more)
+Cohesion: 0.05
+Nodes (42): additionalProperties, properties, required, title, type, title, type, ArchiveMemberAnchor (+34 more)
 
 ### Community 240 - "Parser Attention Tests"
 Cohesion: 0.16
 Nodes (12): _DistinctBiMpmEncoder, Any, Module, parametrize, Tensor, Regression tests for shared DMRST and UniRST attention/classifier mathematics., The MPS-safe elementwise reduction remains mathematically equivalent to GEMV., Capture the representations passed by the combined classifier. (+4 more)
 
 ### Community 241 - "read_release_identity"
-Cohesion: 0.19
-Nodes (15): parametrize, Path, The release identity is derived once and rejects contradictory project metadata., test_invalid_project_version_is_rejected(), test_project_import_identity_must_exactly_match_the_wheel_package(), test_repository_release_identity_is_exactly_the_declared_rdam_root(), test_safe_src_layout_derives_the_import_package_from_the_final_component(), test_unsafe_or_empty_wheel_package_path_is_rejected() (+7 more)
+Cohesion: 0.24
+Nodes (13): parametrize, Path, The release identity is derived once and rejects contradictory project metadata., test_invalid_project_version_is_rejected(), test_project_import_identity_must_exactly_match_the_wheel_package(), test_repository_release_identity_is_exactly_the_declared_rdam_root(), test_safe_src_layout_derives_the_import_package_from_the_final_component(), test_unsafe_or_empty_wheel_package_path_is_rejected() (+5 more)
 
-### Community 242 - "attributes"
-Cohesion: 0.25
-Nodes (8): description, range, required, accepts_structured_input, ProviderBinding, attributes, class_uri, description
-
-### Community 244 - "research/erst/__init__.py"
-Cohesion: 0.05
-Nodes (50): _protocol(), Contract tests for executable eRST comparison evidence., _resource_evidence(), _successful_run(), test_champion_manifest_rejects_test_access(), test_failed_run_retains_typed_evidence_without_blocking_other_systems(), test_protocol_is_complete_hashed_and_test_isolated(), test_protocol_rejects_silently_dropped_system() (+42 more)
+### Community 244 - "ExperimentIndexStore"
+Cohesion: 0.14
+Nodes (8): _canonical_model_hash(), ExperimentIndex, model_validator, Immutable, append-only inventory of successful and unsuccessful runs., ExperimentIndexStore, Path, Atomic, append-only receipt and index persistence., _sha256_bytes()
 
 ### Community 246 - "properties"
 Cohesion: 0.07
 Nodes (29): title, type, $ref, additionalProperties, properties, required, title, type (+21 more)
 
-### Community 248 - "CrossEncoderAdapter"
-Cohesion: 0.18
-Nodes (8): _CrossEncoder, CrossEncoderAdapter, device, Path, PreTrainedModel, PreTrainedTokenizerBase, Tensor, Fine-tune and evaluate one pinned cross-encoder through the shared runner.
+### Community 248 - "HarnessCandidate"
+Cohesion: 0.06
+Nodes (30): _candidate(), Focused system serialization and private candidate-cache contract tests., test_candidate_cache_round_trips_gold_fields_and_overlapping_signal_spans(), test_signal_aware_serialization_preserves_each_exact_overlapping_anchor(), test_text_only_serialization_contains_no_signal_or_structure_tokens(), HarnessCandidate, Canonical production candidate plus exact overlapping signal anchors., _coordinates() (+22 more)
 
 ### Community 252 - "properties"
 Cohesion: 0.05
 Nodes (41): items, title, type, additionalProperties, properties, required, title, type (+33 more)
 
-### Community 253 - "diff_records"
+### Community 253 - "test_rst_baseline.py"
 Cohesion: 0.18
-Nodes (21): _difference_class(), Path, Migration preservation evidence remains explicit and analytically strict., test_baseline_requires_an_explicit_model_instead_of_a_retired_default(), test_capacity_rename_does_not_allow_both_names(), test_capacity_rename_does_not_apply_to_other_fields(), test_capacity_rename_never_hides_changed_limits(), test_comparator_classifies_declared_derived_digest_changes() (+13 more)
+Nodes (19): _difference_class(), Path, Migration preservation evidence remains explicit and analytically strict., test_baseline_requires_an_explicit_model_instead_of_a_retired_default(), test_capacity_rename_does_not_allow_both_names(), test_capacity_rename_does_not_apply_to_other_fields(), test_capacity_rename_never_hides_changed_limits(), test_comparator_classifies_declared_derived_digest_changes() (+11 more)
 
 ### Community 257 - "ComponentFileIdentity"
 Cohesion: 0.11
@@ -2879,8 +2870,8 @@ Cohesion: 0.23
 Nodes (5): range, MultipleRunnerGeneral, Offline DMRST multiple-run experiment orchestration. For monolingual…, Running training with second language injection of ``mixed`` %, :param corpus: (str) - 'GUM' or 'RST-DT' :param lang: (str) - 'en' or 'ru'…
 
 ### Community 263 - "StrictModel"
-Cohesion: 0.08
-Nodes (33): DerivedFromRecord, ExtractionRecord, StrictModel, PdtbOutput, model_validator, Self, StrictModel, Persisted PDTB output includes the actual derived relation/type counts. (+25 more)
+Cohesion: 0.10
+Nodes (29): DerivedFromRecord, ExtractionRecord, StrictModel, Shared factual extraction and caller-declared lineage metadata., model_validator, Self, StrictModel, SdrtOutput (+21 more)
 
 ### Community 264 - "contract_version"
 Cohesion: 0.05
@@ -2896,11 +2887,11 @@ Nodes (6): Discriminator, device, Module, Tensor, (batch, colors, height, width)
 
 ### Community 268 - "BasePredictor"
 Cohesion: 0.03
-Nodes (125): AbstractContextManager, Output shape (`DiscourseUnit`), Shared base (`BasePredictor`), BasePredictor, _OffsetToken, Any, device, dtype (+117 more)
+Nodes (127): AbstractContextManager, Output shape (`DiscourseUnit`), Shared base (`BasePredictor`), BasePredictor, _OffsetToken, Any, device, dtype (+119 more)
 
-### Community 269 - "PromotionReceipt"
-Cohesion: 0.25
-Nodes (6): PromotionReceipt, BaseModel, model_validator, Self, Offline-only contracts for local model-promotion workflows., Immutable evidence for one successful local promotion.
+### Community 269 - "promote_model_release"
+Cohesion: 0.12
+Nodes (16): PromotionReceipt, BaseModel, model_validator, Self, Offline-only contracts for local model-promotion workflows., Immutable evidence for one successful local promotion., Offline creation and promotion of immutable production model releases., main() (+8 more)
 
 ### Community 271 - "020-doclang-decoder/plan.md"
 Cohesion: 0.21
@@ -2974,22 +2965,6 @@ Nodes (12): Specification Quality Checklist: Universal Source Pipeline, Contract
 Cohesion: 0.40
 Nodes (5): Cold-critic review, Completion, Contract: Analytical Quality Testing, Required checks, Scope
 
-### Community 296 - "byte_length"
-Cohesion: 0.22
-Nodes (9): $ref, minimum, title, type, SourceSummary, byte_identity, byte_length, additionalProperties (+1 more)
-
-### Community 297 - "bindings"
-Cohesion: 0.33
-Nodes (6): bindings, description, inlined_as_list, multivalued, range, required
-
-### Community 298 - "boundary"
-Cohesion: 0.33
-Nodes (6): boundary, description, identifier, pattern, range, required
-
-### Community 299 - "formalism_id"
-Cohesion: 0.33
-Nodes (6): formalism_id, description, identifier, pattern, range, required
-
 ### Community 300 - "Feature 017 implementation verification"
 Cohesion: 0.18
 Nodes (10): Documentation and graph maintenance, Feature 017 implementation verification, Full-file review scope, Historical baseline conflict: T029 / SC-010, Live end-to-end proof, Owner-approved comparison repair, Quickstart scenario results, Status (+2 more)
@@ -2999,8 +2974,8 @@ Cohesion: 0.06
 Nodes (37): properties, items, title, type, type, items, minItems, title (+29 more)
 
 ### Community 313 - "shared_runtime_mutation_test.py"
-Cohesion: 0.10
-Nodes (30): os, shutil, parametrize, Path, Real pytest subprocesses distinguish causal failures from broken test…, test_missing_report_cannot_establish_a_kill(), test_only_real_test_call_failure_kills_mutant(), test_timeout_is_runner_failure_not_a_mutation_kill() (+22 more)
+Cohesion: 0.11
+Nodes (28): parametrize, Path, Real pytest subprocesses distinguish causal failures from broken test…, test_missing_report_cannot_establish_a_kill(), test_only_real_test_call_failure_kills_mutant(), test_timeout_is_runner_failure_not_a_mutation_kill(), parametrize, Path (+20 more)
 
 ### Community 314 - "CentralExperimentLedger"
 Cohesion: 0.16
@@ -3037,10 +3012,6 @@ Nodes (9): Constitution check, Implementation Plan: Consolidate DocLang decoding
 ### Community 325 - "properties"
 Cohesion: 0.08
 Nodes (27): anyOf, anyOf, properties, properties, anyOf, $ref, anyOf, anyOf (+19 more)
-
-### Community 326 - "byte_length"
-Cohesion: 0.22
-Nodes (9): $ref, minimum, title, type, SourceSummary, byte_identity, byte_length, additionalProperties (+1 more)
 
 ### Community 327 - "EDU Document Parsing"
 Cohesion: 0.29
@@ -3083,16 +3054,16 @@ Cohesion: 0.38
 Nodes (5): importlib_util, _module_exists(), The canonical ingest package is the only production source-ingest surface., test_obsolete_envelopes_and_entry_modules_are_absent(), test_obsolete_public_entry_points_are_absent()
 
 ### Community 342 - "test_relations.py"
-Cohesion: 0.07
-Nodes (50): PdtbArgument, PdtbRelation, Native Penn Discourse Treebank 3.0 analysis., _ClosedModel, PdtbAnalysis, PdtbArgument, PdtbRelation, PdtbSense (+42 more)
+Cohesion: 0.06
+Nodes (61): PdtbArgument, PdtbRelation, Native Penn Discourse Treebank 3.0 analysis., PdtbOutput, model_validator, Self, StrictModel, Persisted PDTB output includes the actual derived relation/type counts. (+53 more)
 
 ### Community 344 - "Nucleus and Relation Tests"
 Cohesion: 0.33
 Nodes (3): parametrize, DMRST ``nucs_and_rels`` must match UniRST ``rpartition`` semantics., test_dmrst_nucs_and_rels_matches_unirst()
 
-### Community 350 - "RstDocument"
-Cohesion: 0.04
-Nodes (82): DocumentToken, Edu, Document input models and coordinate representation., A single token aligned with character coordinates., Create an RstDocument with full token and EDU coordinates., An elementary discourse unit (EDU) with character and token spans., Character offset span in the original text., Lossless document representation for discourse parsing. (+74 more)
+### Community 350 - "test_erst_signals.py"
+Cohesion: 0.11
+Nodes (19): _detector(), parametrize, Typed eRST signal contracts and overlap-preservation tests., test_casefold_expansion_preserves_original_source_offsets(), test_detector_preserves_overlapping_pattern_matches(), test_detector_rejects_false_or_ambiguous_token_anchors(), test_invalid_signal_evidence_fails_closed(), test_overlapping_signal_spans_and_token_anchors_are_preserved() (+11 more)
 
 ### Community 353 - "CLAUDE.md"
 Cohesion: 0.12
@@ -3131,7 +3102,7 @@ Cohesion: 0.50
 Nodes (3): The core parser remains isolated from optional source-format dependencies., Core ``rdam.rst.parser`` must not require the formats extra., test_parser_imports_without_docling_core()
 
 ### Community 380 - "FrozenEvaluationAdapter"
-Cohesion: 0.21
+Cohesion: 0.19
 Nodes (14): FinalEvaluationCorpusPayload, Test-only payload created after champion freeze, with no train/dev source paths., FrozenEvaluationAdapter, _PeftModelType, CandidateScoringFunction, device, Module, Path (+6 more)
 
 ### Community 382 - "properties"
@@ -3143,16 +3114,16 @@ Cohesion: 0.67
 Nodes (3): English RST Capability Platform Plan, English RST Tree Visualization, RST Render Output Screenshot
 
 ### Community 387 - "source.py"
-Cohesion: 0.02
-Nodes (238): AhoCorasick, ast, binascii, collections, datetime, hashlib, importlib_metadata, IO (+230 more)
+Cohesion: 0.04
+Nodes (130): binascii, ItemAnchor, LoadedDocument, back_matter_classes(), ContentClass, Shared source-order front/back matter classification., ContentInventoryItem, _absent_speaker() (+122 more)
 
 ### Community 388 - "verify_model_licensing.py"
 Cohesion: 0.36
 Nodes (8): audit_technology_matrix(), LicenseAuditReceipt, main(), ModelLicenseRecord, BaseModel, Path, Verify commercial license compliance for candidate and released model weights.…, Audit the research technology matrix for license compliance.
 
 ### Community 389 - "XmlElement"
-Cohesion: 0.13
-Nodes (18): Protocol, Public structural type for the private lxml element implementation., XmlElement, body_text(), iter_body_slots(), iter_body_text(), iter_sibling_body_text(), iter_sibling_slots() (+10 more)
+Cohesion: 0.09
+Nodes (39): decode_document(), DecodedDoclangCell, DecodedTrackCue, DecodedTrackTurn, FragmentRange, _interval_slots(), _intervals(), _list_surfaces() (+31 more)
 
 ### Community 400 - "019-unified-machine-interfaces/tasks.md"
 Cohesion: 0.23
@@ -3186,9 +3157,9 @@ Nodes (8): Specification Quality Checklist: Shared Runtime Hardening, Contract: 
 Cohesion: 0.05
 Nodes (38): enum, title, type, enum, title, type, description, enum (+30 more)
 
-### Community 422 - "test_doclang_decoder.py"
+### Community 422 - "inventory_source"
 Cohesion: 0.09
-Nodes (34): ModuleType, _archive(), _doclang(), _edus(), parametrize, ParserBuilder, SourceArtifact, Four-source-form analysed/empty and canonical round-trip matrix. (+26 more)
+Nodes (34): ModuleType, inventory_source(), Harvest every provider-observed item and translate it to the v2 contract., test_doclang_empty_namespace_validates_under_current_contract(), test_doclang_inventory_retains_page_coordinate_box_table_and_dclq_xpath(), parametrize, Path, test_current_doclang_opc_specimen_validates_and_retains_only_payload_as_asset() (+26 more)
 
 ### Community 424 - "properties"
 Cohesion: 0.05
@@ -3196,15 +3167,15 @@ Nodes (39): $ref, anyOf, default, const, default, title, type, const (+31 more)
 
 ### Community 432 - "ProductionIngestor"
 Cohesion: 0.02
-Nodes (197): ParserAnalysisResult, ParserBuilder, PersistedContract, ProductionIngestError, cache_entry_identity(), _cache_error(), ProductionIngestCache, Exception (+189 more)
+Nodes (182): ParserAnalysisResult, ParserBuilder, ProductionIngestError, cache_entry_identity(), _cache_error(), ProductionIngestCache, Exception, Path (+174 more)
 
 ### Community 433 - "$defs"
 Cohesion: 0.05
 Nodes (38): enum, title, type, enum, title, type, description, enum (+30 more)
 
 ### Community 440 - "contracts/capabilities.py"
-Cohesion: 0.07
-Nodes (41): describe_capabilities(), ParserDescriptor, Protocol, Model-free and parser-aware production capability discovery., Return installed capabilities without importing a model or optional adapter., Availability, CacheEligibility, CacheEligibilityState (+33 more)
+Cohesion: 0.08
+Nodes (37): describe_capabilities(), ParserDescriptor, Protocol, Model-free and parser-aware production capability discovery., Return installed capabilities without importing a model or optional adapter., Availability, CacheEligibility, CacheEligibilityState (+29 more)
 
 ### Community 458 - "Feature 020 implementation results"
 Cohesion: 0.29
@@ -3227,8 +3198,8 @@ Cohesion: 0.22
 Nodes (9): Complexity Tracking, Constitution Check, Design artifacts and authority, Implementation Plan: Unified Machine Interfaces, Implementation sequence, Planned source layout, Summary, Technical Context (+1 more)
 
 ### Community 470 - "production_boundary/contracts.py"
-Cohesion: 0.11
-Nodes (29): Codex controls are repository tooling, never distributable production code., The OpenAI runtime's required tokenizer is not an offline-only dependency., Verify the published wheel and sdist pair., validate_release_directory(), Single ownership authority for repository paths and dependencies., BoundaryReport, BoundaryViolation, CheckStatus (+21 more)
+Cohesion: 0.08
+Nodes (39): BoundaryViolation, Path, Codex controls are repository tooling, never distributable production code., test_codex_controls_have_one_non_publishable_repository_owner(), Path, Shared ingest has one explicit owner; provider imports belong to composition., test_boundary_rejects_direct_technique_import_in_orchestration(), test_shared_ingest_has_exactly_one_machine_owned_production_rule() (+31 more)
 
 ### Community 487 - "Validation guide: DocLang decoder refactor"
 Cohesion: 0.29
@@ -3246,10 +3217,6 @@ Nodes (6): Analytical-quality planning checks, Content Quality, Feature Readines
 Cohesion: 0.29
 Nodes (6): Feature 020 implementation tasks, Phase A — Comparison and verification, Phase B — Parsed document, Phase C — Content decoder, Phase D — Direct inventory, Phase E — Completion
 
-### Community 497 - "formalisms"
-Cohesion: 0.40
-Nodes (5): formalisms, description, inlined_as_list, multivalued, range
-
 ### Community 498 - "properties"
 Cohesion: 0.06
 Nodes (38): minItems, title, type, HistoricalResultSourceAlignment, ResultSourceAlignment, additionalProperties, description, properties (+30 more)
@@ -3263,12 +3230,12 @@ Cohesion: 0.11
 Nodes (27): _source(), test_gold_manifest_enforces_depth_forms_risks_and_rst_gold(), test_gold_manifest_rejects_shallow_set(), _candidate(), parametrize, Promotion authority rejects mutable, contradictory, or waiver-bearing evidence., _source_result(), test_candidate_identity_rejects_changed_or_partial_digests() (+19 more)
 
 ### Community 506 - "test_doclang_track.py"
-Cohesion: 0.25
-Nodes (18): _attributes(), _by_class(), _prepare(), ContentClass, ContentInventoryItem, XmlElement, DocLang <track> transcripts decode into timed, speaker-attributed turns in…, _reference() (+10 more)
+Cohesion: 0.21
+Nodes (20): cue_interval(), Read a cue block's start and optional end time runs as inclusive milliseconds., _attributes(), _by_class(), _prepare(), ContentClass, ContentInventoryItem, XmlElement (+12 more)
 
 ### Community 510 - "properties"
-Cohesion: 0.08
-Nodes (24): default, maximum, minimum, title, type, default, title, type (+16 more)
+Cohesion: 0.07
+Nodes (28): default, maximum, minimum, title, type, default, title, type (+20 more)
 
 ### Community 511 - "Rhetorical Discourse Analysis Machine — Shared Analytical Constitution"
 Cohesion: 0.40
@@ -3279,12 +3246,12 @@ Cohesion: 0.12
 Nodes (3): When both family and version are set, version must belong to family., Explicit family must match detectable signatures when present., TestResolveFamily
 
 ### Community 514 - "test_client_lifecycle.py"
-Cohesion: 0.12
-Nodes (25): anthropic, AsyncClient, httpx2, Request, Response, _analyst(), _anthropic_tool_use_events(), Finding (+17 more)
+Cohesion: 0.10
+Nodes (29): anthropic, AsyncClient, asyncio, httpx2, openai, pydantic_ai, Request, Response (+21 more)
 
 ### Community 516 - "properties"
-Cohesion: 0.08
-Nodes (24): default, maximum, minimum, title, type, default, title, type (+16 more)
+Cohesion: 0.07
+Nodes (28): default, maximum, minimum, title, type, default, title, type (+20 more)
 
 ### Community 518 - "properties"
 Cohesion: 0.07
@@ -3298,10 +3265,6 @@ Nodes (28): default, maximum, minimum, title, type, default, title, type (+20 mo
 Cohesion: 0.05
 Nodes (36): enum, type, enum, title, type, enum, title, type (+28 more)
 
-### Community 521 - "requires_structured_input"
-Cohesion: 0.50
-Nodes (4): requires_structured_input, description, range, required
-
 ### Community 525 - "$defs"
 Cohesion: 0.05
 Nodes (36): enum, type, enum, title, type, enum, title, type (+28 more)
@@ -3314,9 +3277,9 @@ Nodes (36): enum, type, enum, title, type, enum, title, type (+28 more)
 Cohesion: 0.67
 Nodes (3): _attack_pair(), _non_empty_string(), TypeGuard
 
-### Community 528 - "semantics.py"
-Cohesion: 0.19
-Nodes (21): pysat_solvers, random, acceptable_arguments(), ArgumentationFramework, _bitmask_graph(), complete_extensions(), defends(), grounded_extension() (+13 more)
+### Community 528 - "ArgumentationFramework"
+Cohesion: 0.20
+Nodes (14): random, acceptable_arguments(), ArgumentationFramework, defends(), is_admissible(), is_complete(), is_conflict_free(), is_stable() (+6 more)
 
 ### Community 530 - "$defs"
 Cohesion: 0.05
@@ -3335,12 +3298,12 @@ Cohesion: 0.06
 Nodes (37): properties, items, title, type, const, default, title, type (+29 more)
 
 ### Community 538 - "properties"
-Cohesion: 0.05
-Nodes (46): default, title, type, title, type, additionalProperties, properties, required (+38 more)
+Cohesion: 0.07
+Nodes (29): default, title, type, title, type, Mention, additionalProperties, properties (+21 more)
 
 ### Community 539 - "properties"
-Cohesion: 0.05
-Nodes (46): default, title, type, title, type, additionalProperties, properties, required (+38 more)
+Cohesion: 0.07
+Nodes (29): default, title, type, title, type, Mention, additionalProperties, properties (+21 more)
 
 ### Community 540 - "properties"
 Cohesion: 0.06
@@ -3438,9 +3401,9 @@ Nodes (35): additionalProperties, properties, required, title, type, $ref, Analy
 Cohesion: 0.06
 Nodes (35): items, minItems, title, type, $ref, additionalProperties, properties, required (+27 more)
 
-### Community 705 - "SourceArtifact"
-Cohesion: 0.03
-Nodes (94): AnalysisRequest, CacheStatus, EmptyPrimaryAnalysisOutcome, FailureCategory, gc, InferenceCompletedEvidence, LineEndingParameters, PreparationSemanticEvidence (+86 more)
+### Community 705 - "service.py"
+Cohesion: 0.04
+Nodes (66): AnalysisRequest, CacheStatus, EmptyPrimaryAnalysisOutcome, FailureCategory, gc, InferenceCompletedEvidence, LineEndingParameters, PreparationPolicy (+58 more)
 
 ### Community 706 - "properties"
 Cohesion: 0.06
@@ -3464,7 +3427,7 @@ Nodes (35): additionalProperties, properties, required, title, type, $ref, Analy
 
 ### Community 724 - "ToulminProvider"
 Cohesion: 0.04
-Nodes (77): PdtbProvider, ContentRequirement, Sha256Identity, Produce validated native PDTB-3 relations from raw text., source_identity(), ContentRequirement, Toulmin layout analysis over raw text, backed by a language model., ToulminProvider (+69 more)
+Nodes (45): PdtbProvider, ContentRequirement, Sha256Identity, Produce validated native PDTB-3 relations from raw text., source_identity(), IncompleteLayoutError, LayoutError, BaseModel (+37 more)
 
 ### Community 725 - "properties"
 Cohesion: 0.06
@@ -3519,32 +3482,32 @@ Cohesion: 0.06
 Nodes (33): title, type, additionalProperties, properties, required, title, type, CoordinateBoxAnchor (+25 more)
 
 ### Community 747 - "curie"
-Cohesion: 0.07
-Nodes (27): minLength, title, type, anyOf, default, pattern, title, type (+19 more)
+Cohesion: 0.06
+Nodes (31): minLength, title, type, anyOf, default, pattern, title, type (+23 more)
 
 ### Community 813 - "properties"
 Cohesion: 0.06
 Nodes (33): title, type, additionalProperties, properties, required, title, type, CoordinateBoxAnchor (+25 more)
 
 ### Community 820 - "curie"
-Cohesion: 0.07
-Nodes (27): minLength, title, type, anyOf, default, pattern, title, type (+19 more)
+Cohesion: 0.06
+Nodes (31): minLength, title, type, anyOf, default, pattern, title, type (+23 more)
 
 ### Community 821 - "properties"
 Cohesion: 0.06
 Nodes (33): title, type, additionalProperties, properties, required, title, type, CoordinateBoxAnchor (+25 more)
 
 ### Community 822 - "curie"
-Cohesion: 0.07
-Nodes (27): minLength, title, type, anyOf, default, pattern, title, type (+19 more)
+Cohesion: 0.06
+Nodes (31): minLength, title, type, anyOf, default, pattern, title, type (+23 more)
 
 ### Community 825 - "properties"
 Cohesion: 0.06
 Nodes (33): title, type, additionalProperties, properties, required, title, type, CoordinateBoxAnchor (+25 more)
 
 ### Community 826 - "curie"
-Cohesion: 0.07
-Nodes (27): minLength, title, type, anyOf, default, pattern, title, type (+19 more)
+Cohesion: 0.06
+Nodes (31): minLength, title, type, anyOf, default, pattern, title, type (+23 more)
 
 ### Community 828 - "properties"
 Cohesion: 0.06
@@ -3644,7 +3607,7 @@ Nodes (33): title, type, additionalProperties, properties, required, title, type
 
 ### Community 861 - "$defs"
 Cohesion: 0.07
-Nodes (29): enum, title, type, enum, title, type, const, type (+21 more)
+Nodes (28): enum, title, type, enum, title, type, const, type (+20 more)
 
 ### Community 862 - "properties"
 Cohesion: 0.06
@@ -3808,11 +3771,11 @@ Nodes (29): $ref, additionalProperties, properties, required, title, type, Conte
 
 ### Community 902 - "properties"
 Cohesion: 0.06
-Nodes (33): default, title, type, Mention, exclusiveMinimum, title, type, title (+25 more)
+Nodes (36): default, title, type, Mention, exclusiveMinimum, title, type, title (+28 more)
 
 ### Community 903 - "properties"
 Cohesion: 0.06
-Nodes (33): default, title, type, Mention, exclusiveMinimum, title, type, title (+25 more)
+Nodes (36): default, title, type, Mention, exclusiveMinimum, title, type, title (+28 more)
 
 ### Community 904 - "properties"
 Cohesion: 0.07
@@ -3859,12 +3822,12 @@ Cohesion: 0.07
 Nodes (29): additionalProperties, properties, required, title, type, additionalProperties, properties, required (+21 more)
 
 ### Community 915 - "$defs"
-Cohesion: 0.07
-Nodes (27): enum, title, type, enum, title, type, $defs, AuthorshipRole (+19 more)
+Cohesion: 0.06
+Nodes (32): enum, title, type, $ref, enum, title, type, $defs (+24 more)
 
 ### Community 916 - "$defs"
-Cohesion: 0.07
-Nodes (27): enum, title, type, enum, title, type, $defs, AuthorshipRole (+19 more)
+Cohesion: 0.06
+Nodes (32): enum, title, type, $ref, enum, title, type, $defs (+24 more)
 
 ### Community 917 - "FormalismDeclaration"
 Cohesion: 0.08
@@ -4052,7 +4015,7 @@ Nodes (8): Contract: Python API and Shared Operations, Direct AI use, Exact pari
 
 ### Community 1100 - "ParsingNet"
 Cohesion: 0.11
-Nodes (16): DmrstParsingNet, ParsingNet, Any, device, Module, NetworkStructureDecision, Tensor, Input: input_sentence: [batch_size, length] input_EDU_breaks: e.g.… (+8 more)
+Nodes (16): Data, getLabelOrdered(), nucs_and_rels(), ArrayLike, Get the right order of lable for stacks manner. E.g. [8,3,9,2,6,10,1,5,7,11,4]…, One batched parser example. Field order matches the historical constructor., ParsingNet, Any (+8 more)
 
 ### Community 1101 - "$ref"
 Cohesion: 0.08
@@ -4342,9 +4305,9 @@ Nodes (23): $ref, minLength, title, type, SourceContractIdentity, adapter, adapt
 Cohesion: 0.12
 Nodes (17): pattern, title, type, OntologyIdentity, title, type, items, title (+9 more)
 
-### Community 1208 - "anchors"
-Cohesion: 0.11
-Nodes (19): items, minItems, title, type, items, title, type, $ref (+11 more)
+### Community 1208 - "Candidate"
+Cohesion: 0.07
+Nodes (27): items, minItems, title, type, additionalProperties, properties, required, title (+19 more)
 
 ### Community 1209 - "properties"
 Cohesion: 0.09
@@ -4354,13 +4317,13 @@ Nodes (23): $ref, minLength, title, type, SourceContractIdentity, adapter, adapt
 Cohesion: 0.12
 Nodes (17): pattern, title, type, OntologyIdentity, title, type, items, title (+9 more)
 
-### Community 1211 - "anchors"
-Cohesion: 0.11
-Nodes (19): items, minItems, title, type, items, title, type, $ref (+11 more)
+### Community 1211 - "Candidate"
+Cohesion: 0.07
+Nodes (27): items, minItems, title, type, additionalProperties, properties, required, title (+19 more)
 
 ### Community 1212 - "verify_doclang_fixtures.py"
-Cohesion: 0.11
-Nodes (22): BaseModel, concurrent_futures, RuntimeError, FixtureParityError, FixtureParityReceipt, _GithubEntry, _Manifest, Path (+14 more)
+Cohesion: 0.16
+Nodes (16): BaseModel, RuntimeError, FixtureParityError, FixtureParityReceipt, _GithubEntry, _Manifest, Path, Verify local DocLang fixtures against an immutable upstream GitHub commit. (+8 more)
 
 ### Community 1213 - "type"
 Cohesion: 0.10
@@ -4790,17 +4753,9 @@ Nodes (21): additionalProperties, properties, required, title, type, const, defa
 Cohesion: 0.10
 Nodes (21): additionalProperties, properties, required, title, type, const, default, title (+13 more)
 
-### Community 1321 - "gold.py"
+### Community 1321 - "production_ingest/__main__.py"
 Cohesion: 0.10
-Nodes (38): FreezeAuthority, freeze_baseline(), _git(), GoldSetManifest, Path, Build the immutable baseline wheel and record isolated legacy prepared inputs., _run_isolated_baseline(), adjudicate_gold_set() (+30 more)
-
-### Community 1322 - "Candidate"
-Cohesion: 0.17
-Nodes (12): additionalProperties, properties, required, title, type, Candidate, reasons, resource (+4 more)
-
-### Community 1323 - "Candidate"
-Cohesion: 0.17
-Nodes (12): additionalProperties, properties, required, title, type, Candidate, reasons, resource (+4 more)
+Nodes (34): FreezeAuthority, Path, Stream a local regular file into a SHA-256 digest., sha256_file(), freeze_baseline(), _git(), GoldSetManifest, Path (+26 more)
 
 ### Community 1324 - "properties"
 Cohesion: 0.10
@@ -5147,8 +5102,8 @@ Cohesion: 0.11
 Nodes (19): discriminator, oneOf, discriminator, oneOf, CompletedStageEvidence, ComponentIdentity, mapping, propertyName (+11 more)
 
 ### Community 1411 - "_interpretation_types.py"
-Cohesion: 0.05
-Nodes (66): describe(), NativeInterpretationDescriptor, CLASSICAL_RHETORIC-owned reading guide; no inference or payload rewriting., describe(), NativeInterpretationDescriptor, DUNG-owned reading guide; no inference or payload rewriting., describe(), NativeInterpretationDescriptor (+58 more)
+Cohesion: 0.06
+Nodes (61): describe(), NativeInterpretationDescriptor, CLASSICAL_RHETORIC-owned reading guide; no inference or payload rewriting., describe(), NativeInterpretationDescriptor, DUNG-owned reading guide; no inference or payload rewriting., describe(), NativeInterpretationDescriptor (+53 more)
 
 ### Community 1412 - "properties"
 Cohesion: 0.11
@@ -5183,12 +5138,12 @@ Cohesion: 0.11
 Nodes (18): RawContractDeclaration, anyOf, default, title, namespace, schema_name, version, additionalProperties (+10 more)
 
 ### Community 1420 - "properties"
-Cohesion: 0.15
-Nodes (13): anyOf, default, title, type, properties, completed_result_identity, message, publication_state (+5 more)
+Cohesion: 0.14
+Nodes (14): anyOf, default, const, default, title, type, title, type (+6 more)
 
 ### Community 1421 - "properties"
-Cohesion: 0.15
-Nodes (13): anyOf, default, title, type, properties, completed_result_identity, message, publication_state (+5 more)
+Cohesion: 0.14
+Nodes (14): anyOf, default, const, default, title, type, title, type (+6 more)
 
 ### Community 1422 - "version"
 Cohesion: 0.11
@@ -5344,7 +5299,7 @@ Nodes (18): additionalProperties, properties, required, title, type, ComponentFi
 
 ### Community 1460 - "properties"
 Cohesion: 0.11
-Nodes (18): $ref, minimum, title, type, properties, extraction, instance_count, question_count (+10 more)
+Nodes (18): $ref, minimum, title, type, minimum, title, type, properties (+10 more)
 
 ### Community 1461 - "properties"
 Cohesion: 0.13
@@ -5356,7 +5311,7 @@ Nodes (15): properties, minimum, title, type, addressed, open, anyOf, index (+7 
 
 ### Community 1463 - "properties"
 Cohesion: 0.11
-Nodes (18): $ref, minimum, title, type, properties, extraction, instance_count, question_count (+10 more)
+Nodes (18): $ref, minimum, title, type, minimum, title, type, properties (+10 more)
 
 ### Community 1464 - "properties"
 Cohesion: 0.11
@@ -5482,17 +5437,17 @@ Nodes (17): properties, pattern, title, type, minLength, title, type, minimum (+
 Cohesion: 0.12
 Nodes (17): items, title, type, items, title, type, items, title (+9 more)
 
-### Community 1495 - "enum"
-Cohesion: 0.12
-Nodes (17): SchemeId, ad_hominem, analogy, cause_to_effect, consequences, example, expert_opinion, popular_opinion (+9 more)
+### Community 1495 - "$defs"
+Cohesion: 0.11
+Nodes (19): description, enum, title, type, $defs, CriticalQuestionStatus, ExtractionRecord, NonEmpty (+11 more)
 
 ### Community 1496 - "properties"
 Cohesion: 0.12
 Nodes (17): properties, pattern, title, type, minLength, title, type, minimum (+9 more)
 
-### Community 1497 - "required"
-Cohesion: 0.14
-Nodes (17): required, addressed_count, conclusion, critical_questions, extraction, instance_count, instances, not_assessable_count (+9 more)
+### Community 1497 - "InstanceOutput"
+Cohesion: 0.40
+Nodes (5): InstanceOutput, additionalProperties, required, title, type
 
 ### Community 1498 - "properties"
 Cohesion: 0.12
@@ -5506,17 +5461,17 @@ Nodes (17): properties, pattern, title, type, minLength, title, type, minimum (+
 Cohesion: 0.12
 Nodes (17): items, title, type, items, title, type, items, title (+9 more)
 
-### Community 1501 - "enum"
-Cohesion: 0.12
-Nodes (17): SchemeId, ad_hominem, analogy, cause_to_effect, consequences, example, expert_opinion, popular_opinion (+9 more)
+### Community 1501 - "$defs"
+Cohesion: 0.11
+Nodes (19): description, enum, title, type, $defs, CriticalQuestionStatus, ExtractionRecord, NonEmpty (+11 more)
 
 ### Community 1502 - "properties"
 Cohesion: 0.12
 Nodes (17): properties, pattern, title, type, minLength, title, type, minimum (+9 more)
 
-### Community 1503 - "required"
-Cohesion: 0.14
-Nodes (17): required, addressed_count, conclusion, critical_questions, extraction, instance_count, instances, not_assessable_count (+9 more)
+### Community 1503 - "InstanceOutput"
+Cohesion: 0.40
+Nodes (5): InstanceOutput, additionalProperties, required, title, type
 
 ### Community 1504 - "kind"
 Cohesion: 0.05
@@ -5802,13 +5757,13 @@ Nodes (16): additionalProperties, properties, required, title, type, const, defa
 Cohesion: 0.12
 Nodes (16): IbisInputLink, minLength, title, type, additionalProperties, properties, required, title (+8 more)
 
-### Community 1575 - "enum"
-Cohesion: 0.13
-Nodes (15): analyse, capabilities, concepts, configuration, prepare, publish, schema, serve (+7 more)
+### Community 1575 - "operation"
+Cohesion: 0.50
+Nodes (4): enum, title, type, operation
 
-### Community 1576 - "enum"
-Cohesion: 0.13
-Nodes (15): analyse, capabilities, concepts, configuration, prepare, publish, schema, serve (+7 more)
+### Community 1576 - "operation"
+Cohesion: 0.50
+Nodes (4): enum, title, type, operation
 
 ### Community 1577 - "IbisInputNode"
 Cohesion: 0.12
@@ -5859,12 +5814,12 @@ Cohesion: 0.12
 Nodes (16): const, default, title, type, Sha256Identity, pattern, title, type (+8 more)
 
 ### Community 1589 - "machine-walton-result.serialization.schema.json"
-Cohesion: 0.14
-Nodes (13): additionalProperties, $defs, InstanceOutput, NonEmpty, $id, additionalProperties, title, type (+5 more)
+Cohesion: 0.29
+Nodes (6): additionalProperties, $id, required, $schema, title, type
 
 ### Community 1590 - "properties"
-Cohesion: 0.14
-Nodes (14): minimum, title, type, anyOf, index, note, question, reason (+6 more)
+Cohesion: 0.11
+Nodes (19): QuestionOutput, minimum, title, type, anyOf, index, note, question (+11 more)
 
 ### Community 1591 - "properties"
 Cohesion: 0.14
@@ -5875,12 +5830,12 @@ Cohesion: 0.14
 Nodes (14): $ref, minimum, title, type, properties, extraction, instance_count, scheme_set (+6 more)
 
 ### Community 1593 - "machine-walton-result.validation.schema.json"
-Cohesion: 0.14
-Nodes (13): additionalProperties, $defs, InstanceOutput, NonEmpty, $id, additionalProperties, title, type (+5 more)
+Cohesion: 0.29
+Nodes (6): additionalProperties, $id, required, $schema, title, type
 
 ### Community 1594 - "properties"
-Cohesion: 0.14
-Nodes (14): minimum, title, type, anyOf, index, note, question, reason (+6 more)
+Cohesion: 0.11
+Nodes (19): QuestionOutput, minimum, title, type, anyOf, index, note, question (+11 more)
 
 ### Community 1595 - "Sha256Identity"
 Cohesion: 0.12
@@ -6054,9 +6009,9 @@ Nodes (13): properties, type, read_versions, schema_names, write_version, items,
 Cohesion: 0.17
 Nodes (13): properties, type, read_versions, schema_names, write_version, items, title, type (+5 more)
 
-### Community 1638 - "end"
-Cohesion: 0.15
-Nodes (13): exclusiveMinimum, title, type, end, start, text, properties, minimum (+5 more)
+### Community 1638 - "SourceEvidenceSpan"
+Cohesion: 0.11
+Nodes (19): SourceEvidenceSpan, exclusiveMinimum, title, type, end, start, text, additionalProperties (+11 more)
 
 ### Community 1639 - "critical_questions"
 Cohesion: 0.15
@@ -6074,17 +6029,13 @@ Nodes (13): items, title, type, items, title, type, $ref, items (+5 more)
 Cohesion: 0.15
 Nodes (13): ad_hominem, analogy, cause_to_effect, consequences, example, expert_opinion, popular_opinion, position_to_know (+5 more)
 
-### Community 1643 - "end"
-Cohesion: 0.15
-Nodes (13): exclusiveMinimum, title, type, end, start, text, properties, minimum (+5 more)
+### Community 1643 - "SourceEvidenceSpan"
+Cohesion: 0.11
+Nodes (19): SourceEvidenceSpan, exclusiveMinimum, title, type, end, start, text, additionalProperties (+11 more)
 
 ### Community 1644 - "MetadataEntry"
 Cohesion: 0.13
 Nodes (15): MetadataEntry, title, type, additionalProperties, properties, required, title, type (+7 more)
-
-### Community 1645 - "errors.py"
-Cohesion: 0.40
-Nodes (4): DoclangIngestError, ValueError, Failures raised by the private DocLang source loader., Base class for DocLang validation and archive-loading failures.
 
 ### Community 1646 - "AnnotationRepresentation"
 Cohesion: 0.14
@@ -6122,33 +6073,25 @@ Nodes (12): Relation, generalizes, is_suggested_by, objects_to, questions, repla
 Cohesion: 0.14
 Nodes (14): PageAnchor, minimum, title, type, additionalProperties, properties, required, title (+6 more)
 
-### Community 1655 - "ExcludedSurface"
-Cohesion: 0.12
-Nodes (17): ExcludedSurface, anyOf, default, title, additionalProperties, properties, required, title (+9 more)
+### Community 1655 - "properties"
+Cohesion: 0.07
+Nodes (30): additionalProperties, properties, required, title, type, CandidateSpan, ExcludedSurface, anyOf (+22 more)
 
-### Community 1656 - "PageAnchor"
-Cohesion: 0.14
-Nodes (14): PageAnchor, minimum, title, type, additionalProperties, properties, required, title (+6 more)
-
-### Community 1657 - "ExcludedSurface"
-Cohesion: 0.12
-Nodes (17): ExcludedSurface, anyOf, default, title, additionalProperties, properties, required, title (+9 more)
-
-### Community 1658 - "PageAnchor"
-Cohesion: 0.14
-Nodes (14): PageAnchor, minimum, title, type, additionalProperties, properties, required, title (+6 more)
+### Community 1657 - "properties"
+Cohesion: 0.07
+Nodes (30): additionalProperties, properties, required, title, type, CandidateSpan, ExcludedSurface, anyOf (+22 more)
 
 ### Community 1659 - "PageAnchor"
 Cohesion: 0.14
 Nodes (14): PageAnchor, minimum, title, type, additionalProperties, properties, required, title (+6 more)
 
-### Community 1660 - "enum"
-Cohesion: 0.17
-Nodes (12): enum, title, type, busy, dependency_unavailable, internal_error, interrupted, invalid_request (+4 more)
+### Community 1660 - "category"
+Cohesion: 0.50
+Nodes (4): enum, title, type, category
 
-### Community 1661 - "enum"
-Cohesion: 0.17
-Nodes (12): enum, title, type, busy, dependency_unavailable, internal_error, interrupted, invalid_request (+4 more)
+### Community 1661 - "category"
+Cohesion: 0.50
+Nodes (4): enum, title, type, category
 
 ### Community 1662 - "PageAnchor"
 Cohesion: 0.14
@@ -6279,16 +6222,16 @@ Cohesion: 0.14
 Nodes (14): additionalProperties, properties, required, title, type, AspicEvidenceRecord, $ref, enum (+6 more)
 
 ### Community 1695 - "machine-operation-error.serialization.schema.json"
-Cohesion: 0.18
-Nodes (10): additionalProperties, $id, category, message, operation, retryability, required, $schema (+2 more)
+Cohesion: 0.29
+Nodes (6): additionalProperties, $id, required, $schema, title, type
 
 ### Community 1696 - "code"
 Cohesion: 0.18
 Nodes (11): pattern, title, type, title, type, properties, title, type (+3 more)
 
 ### Community 1697 - "machine-operation-error.validation.schema.json"
-Cohesion: 0.18
-Nodes (10): additionalProperties, $id, category, message, operation, retryability, required, $schema (+2 more)
+Cohesion: 0.29
+Nodes (6): additionalProperties, $id, required, $schema, title, type
 
 ### Community 1698 - "code"
 Cohesion: 0.18
@@ -6389,14 +6332,6 @@ Nodes (14): $ref, additionalProperties, properties, required, title, type, Appea
 ### Community 1722 - "span"
 Cohesion: 0.14
 Nodes (14): $ref, KairosCueOutput, additionalProperties, properties, required, title, type, cue_id (+6 more)
-
-### Community 1723 - "required"
-Cohesion: 0.18
-Nodes (11): QuestionOutput, evidence, index, note, question, reason, status, additionalProperties (+3 more)
-
-### Community 1724 - "required"
-Cohesion: 0.18
-Nodes (11): QuestionOutput, evidence, index, note, question, reason, status, additionalProperties (+3 more)
 
 ### Community 1725 - "properties"
 Cohesion: 0.05
@@ -6566,13 +6501,13 @@ Nodes (14): PageAnchor, minimum, title, type, additionalProperties, properties, 
 Cohesion: 0.14
 Nodes (14): PreparedRange, exclusiveMinimum, title, type, additionalProperties, properties, required, title (+6 more)
 
-### Community 1767 - "Retryability"
-Cohesion: 0.22
-Nodes (9): $defs, Retryability, not_retryable, retryable, unknown, description, enum, title (+1 more)
+### Community 1767 - "InputIssue"
+Cohesion: 0.18
+Nodes (11): $defs, InputIssue, Retryability, additionalProperties, required, title, type, description (+3 more)
 
-### Community 1768 - "Retryability"
-Cohesion: 0.22
-Nodes (9): $defs, Retryability, not_retryable, retryable, unknown, description, enum, title (+1 more)
+### Community 1768 - "InputIssue"
+Cohesion: 0.18
+Nodes (11): $defs, InputIssue, Retryability, additionalProperties, required, title, type, description (+3 more)
 
 ### Community 1769 - "ExtractionRecord"
 Cohesion: 0.22
@@ -6658,14 +6593,6 @@ Nodes (14): additionalProperties, properties, required, title, type, title, type
 Cohesion: 0.14
 Nodes (14): discriminator, oneOf, ContentRepresentation, mapping, propertyName, annotation, cross_reference, list (+6 more)
 
-### Community 1790 - "ExtractionRecord"
-Cohesion: 0.22
-Nodes (9): ExtractionRecord, additionalProperties, required, title, type, instructions_digest, model, output_attempts (+1 more)
-
-### Community 1791 - "SourceEvidenceSpan"
-Cohesion: 0.22
-Nodes (9): SourceEvidenceSpan, end, start, text, additionalProperties, description, required, title (+1 more)
-
 ### Community 1792 - "ExtractionRecord"
 Cohesion: 0.22
 Nodes (9): ExtractionRecord, additionalProperties, required, title, type, instructions_digest, model, output_attempts (+1 more)
@@ -6673,14 +6600,6 @@ Nodes (9): ExtractionRecord, additionalProperties, required, title, type, instru
 ### Community 1793 - "ExtractionRecord"
 Cohesion: 0.22
 Nodes (9): ExtractionRecord, additionalProperties, required, title, type, instructions_digest, model, output_attempts (+1 more)
-
-### Community 1794 - "ExtractionRecord"
-Cohesion: 0.22
-Nodes (9): ExtractionRecord, additionalProperties, required, title, type, instructions_digest, model, output_attempts (+1 more)
-
-### Community 1795 - "SourceEvidenceSpan"
-Cohesion: 0.22
-Nodes (9): SourceEvidenceSpan, end, start, text, additionalProperties, description, required, title (+1 more)
 
 ### Community 1796 - "AnnotationRepresentation"
 Cohesion: 0.14
@@ -6694,9 +6613,9 @@ Nodes (14): additionalProperties, properties, required, title, type, AnnotationR
 Cohesion: 0.14
 Nodes (14): additionalProperties, properties, required, title, type, title, type, ArchiveMemberAnchor (+6 more)
 
-### Community 1799 - "StructuralOnlyAdapter"
-Cohesion: 0.20
-Nodes (7): BaseModel, Tensor, Frozen finite optimization and decoding configuration., Train and score the structural control through the shared harness path., _StructuralClassifier, StructuralConfig, StructuralOnlyAdapter
+### Community 1799 - "_StructuralClassifier"
+Cohesion: 0.24
+Nodes (5): BaseModel, Tensor, Frozen finite optimization and decoding configuration., _StructuralClassifier, StructuralConfig
 
 ### Community 1800 - "ListRepresentation"
 Cohesion: 0.15
@@ -6762,14 +6681,6 @@ Nodes (13): additionalProperties, properties, required, title, type, AnnotationR
 Cohesion: 0.15
 Nodes (13): additionalProperties, properties, required, title, type, AnnotationRepresentation, title, type (+5 more)
 
-### Community 1816 - "InputIssue"
-Cohesion: 0.25
-Nodes (8): InputIssue, additionalProperties, required, title, type, code, expected, path
-
-### Community 1817 - "InputIssue"
-Cohesion: 0.25
-Nodes (8): InputIssue, additionalProperties, required, title, type, code, expected, path
-
 ### Community 1818 - "AnnotationRepresentation"
 Cohesion: 0.15
 Nodes (13): additionalProperties, properties, required, title, type, AnnotationRepresentation, title, type (+5 more)
@@ -6818,10 +6729,6 @@ Nodes (8): $defs, HistoricalLayoutOutput, NonEmpty, additionalProperties, title,
 Cohesion: 0.25
 Nodes (8): $defs, LayoutOutput, NonEmpty, additionalProperties, title, type, minLength, type
 
-### Community 1830 - "CriticalQuestionStatus"
-Cohesion: 0.25
-Nodes (8): description, enum, title, type, CriticalQuestionStatus, addressed, not_assessable, open
-
 ### Community 1831 - "$defs"
 Cohesion: 0.25
 Nodes (8): $defs, NonEmpty, SchemeId, minLength, type, description, title, type
@@ -6829,10 +6736,6 @@ Nodes (8): $defs, NonEmpty, SchemeId, minLength, type, description, title, type
 ### Community 1832 - "$defs"
 Cohesion: 0.25
 Nodes (8): $defs, NonEmpty, SchemeId, minLength, type, description, title, type
-
-### Community 1833 - "CriticalQuestionStatus"
-Cohesion: 0.25
-Nodes (8): description, enum, title, type, CriticalQuestionStatus, addressed, not_assessable, open
 
 ### Community 1834 - "Tasks: Aggregate Analysis Contract"
 Cohesion: 0.22
@@ -6911,12 +6814,12 @@ Cohesion: 0.15
 Nodes (13): additionalProperties, properties, required, title, type, AnnotationRepresentation, title, type (+5 more)
 
 ### Community 1853 - "Sha256Identity"
-Cohesion: 0.29
-Nodes (7): Sha256Identity, hex_digest, additionalProperties, description, required, title, type
+Cohesion: 0.33
+Nodes (6): Sha256Identity, additionalProperties, description, required, title, type
 
 ### Community 1854 - "Sha256Identity"
-Cohesion: 0.29
-Nodes (7): Sha256Identity, hex_digest, additionalProperties, description, required, title, type
+Cohesion: 0.33
+Nodes (6): Sha256Identity, additionalProperties, description, required, title, type
 
 ### Community 1855 - "AnnotationRepresentation"
 Cohesion: 0.15
@@ -7171,8 +7074,8 @@ Cohesion: 0.17
 Nodes (12): StageSegmentOutput, $ref, id, stage, summary, $ref, additionalProperties, properties (+4 more)
 
 ### Community 1920 - "test_native_integrity.py"
-Cohesion: 0.05
-Nodes (52): IncompleteLayoutError, LayoutError, BaseModel, JsonValue, model_validator, Self, ValueError, Toulmin's layout of argument: the six elements and what makes a layout… (+44 more)
+Cohesion: 0.09
+Nodes (36): JsonValue, model_validator, Self, FR-019: the warrant is what makes this Toulmin; a bare claim and grounds is not., Which of the six elements this layout actually carries, in Toulmin's order., A qualified layout states the force of its claim or the conditions that defeat…, One complete Toulmin layout: the core triad, plus whatever qualifies it. This…, ToulminLayout (+28 more)
 
 ### Community 1921 - "properties"
 Cohesion: 0.17
@@ -8343,8 +8246,8 @@ Cohesion: 0.20
 Nodes (10): LineEndingParameters, additionalProperties, properties, title, type, const, default, title (+2 more)
 
 ### Community 2221 - "evaluate"
-Cohesion: 0.22
-Nodes (8): evaluate(), Return a valid enumeration capacity or reject invalid configuration., Grounded, complete, preferred, and stable extensions of one framework., validate_capacity(), af(), ``af("abc", "a>b", "b>c")``., sets(), TestKnownFrameworks
+Cohesion: 0.33
+Nodes (5): evaluate(), Grounded, complete, preferred, and stable extensions of one framework., af(), ``af("abc", "a>b", "b>c")``., TestKnownFrameworks
 
 ### Community 2222 - "enum"
 Cohesion: 0.29
@@ -8578,9 +8481,9 @@ Nodes (6): FormalismDeclaration, additionalProperties, description, required, ti
 Cohesion: 0.33
 Nodes (6): items, minItems, title, type, minLength, arguments
 
-### Community 2291 - "rdam/rst/__init__.py"
-Cohesion: 0.20
-Nodes (11): Convenience helpers for working with RST structures. This module exposes the…, find_cdu(), _is_leaf(), Any, Analytical helpers for parsed RST trees. These functions operate on…, Classify an RST relation label as subject-matter or presentational. Follows…, Compute structural diagnostics for an RST tree. Returned dict keys: ``depth``…, Locate the Central Discourse Unit (CDU) of an RST tree. Descends from the root… (+3 more)
+### Community 2291 - "utils/analysis.py"
+Cohesion: 0.27
+Nodes (10): find_cdu(), _is_leaf(), Any, Analytical helpers for parsed RST trees. These functions operate on…, Classify an RST relation label as subject-matter or presentational. Follows…, Compute structural diagnostics for an RST tree. Returned dict keys: ``depth``…, Locate the Central Discourse Unit (CDU) of an RST tree. Descends from the root…, relation_category() (+2 more)
 
 ### Community 2292 - "arguments"
 Cohesion: 0.33
@@ -8642,9 +8545,9 @@ Nodes (5): default, items, title, type, axioms
 Cohesion: 0.29
 Nodes (7): getRelationsType(), parseXML(), _Element, _ElementTree, Path, a group's ``type`` attribute tells us whether the group node represents a span…, readRS3Annotation()
 
-### Community 2308 - "semantic_sha256"
+### Community 2308 - "Technique"
 Cohesion: 0.02
-Nodes (187): dotenv, NonNegativeInt, ProviderProvenance, pydantic_ai_capabilities, pydantic_ai_models, pydantic_ai_profiles, pydantic_ai_settings, pydantic_ai_usage (+179 more)
+Nodes (280): collections_abc, concurrent_futures, contextvars, dotenv, enum, functools, Never, NonNegativeInt (+272 more)
 
 ### Community 2309 - "contraries"
 Cohesion: 0.40
@@ -8786,14 +8689,6 @@ Nodes (5): const, default, title, type, contract_version
 Cohesion: 0.40
 Nodes (5): const, default, title, type, contract_version
 
-### Community 2397 - "contract"
-Cohesion: 0.40
-Nodes (5): const, default, title, type, contract
-
-### Community 2398 - "contract"
-Cohesion: 0.40
-Nodes (5): const, default, title, type, contract
-
 ### Community 2407 - "render"
 Cohesion: 0.12
 Nodes (17): PathLike, T, Render an RST tree and, optionally, display it inline. This is a light-weight…, Convert an ``.rs3`` file into HTML. Parameters ---------- rs3_path: Path to the…, Render an ``.rs3`` file to PNG (works in both sync and async environments)., Render an ``.rs3`` file to PDF. The viewer exposes only an asynchronous PDF…, Execute `coro` to completion and return its result, regardless of asyncio state., render() (+9 more)
@@ -8807,19 +8702,19 @@ Cohesion: 0.33
 Nodes (5): Docling NLP 1.4.0 evaluation, Fixed inputs and method, Isolation and reproduction, Measurements, Offset fidelity
 
 ## Knowledge Gaps
-- **19210 isolated node(s):** `Data`, `type`, `const`, `type`, `const` (+19205 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 22556 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **287 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **19061 isolated node(s):** `Identity binding`, `Persisted identifiers`, `Analysis-only scope, and scale`, `Device handling`, `Mixed precision (`dtype=`)` (+19056 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 22407 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **292 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `semantic_sha256()` connect `semantic_sha256` to `source.py`, `legacy.py`, `Machine`, `_interpretation_types.py`, `.for_text`, `parser_result.py`, `rdam/ingest/__init__.py`, `linker.py`, `gold.py`, `ingest/identity.py`, `ProductionIngestor`, `_set_failure_identity`, `test_baseline_corrections.py`, `contracts/capabilities.py`, `test_runtime_vocabulary.py`, `SourceArtifact`, `Technique`, `Parser`, `build_analysis_validation_receipt`, `ontology.py`, `canonical_json_bytes`, `AnalysedDocument`, `production_ingest/contracts.py`, `baseline_corrections.py`?**
+- **Why does `ProductionIngestor` connect `ProductionIngestor` to `interfaces/test_cli.py`, `source.py`, `Technique`, `test_erst_checkpoint.py`, `preparation.py`, `rdam/ingest/__init__.py`, `test_alignment.py`, `pathlib`, `substrate.py`, `test_graph_storage.py`, `inventory_source`, `performance.py`, `DeterministicParser`, `production_ingest/__main__.py`, `load_contract`, `Machine`, `test_failure_stages.py`, `diff_records`, `contracts/capabilities.py`, `service.py`, `PredictorUniRST`, `test_version_compat.py`, `rst_baseline.py`, `rdam/serialization.py`, `build_analysis_validation_receipt`, `ParserAnalysisResult`, `test_doclang_track.py`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **Why does `$defs` connect `$defs` to `OperationCapability`, `ProviderConfigurationError`, `CacheEligibility`, `properties`, `Sha256Identity`, `ProductionCapabilitiesSemantic`, `schemas/capabilities.schema.json`, `CapabilityExecution`?**
   _High betweenness centrality (0.004) - this node is a cross-community bridge._
-- **Why does `ProductionIngestor` connect `ProductionIngestor` to `source.py`, `semantic_sha256`, `Machine`, `RstAnalysis`, `test_erst_checkpoint.py`, `parser_result.py`, `rdam/ingest/__init__.py`, `test_alignment.py`, `linker.py`, `test_doclang_decoder.py`, `StrictModel`, `gold.py`, `ingest/identity.py`, `test_failure_stages.py`, `test_baseline_corrections.py`, `contracts/capabilities.py`, `test_runtime_vocabulary.py`, `SourceArtifact`, `test_version_compat.py`, `rst_diag.py`, `rst_baseline.py`, `Technique`, `RstDocument`, `Parser`, `build_analysis_validation_receipt`, `AnalysedDocument`, `test_doclang_track.py`?**
+- **Why does `EvidenceDetailPolicy` connect `ProviderConfigurationError` to `$defs`?**
   _High betweenness centrality (0.004) - this node is a cross-community bridge._
-- **Why does `BasePredictor` connect `BasePredictor` to `PredictorUniRST`, `PredictorDMRST`, `NetworkStructureDecision`, `RstDocument`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Are the 56 inferred relationships involving `ProductionIngestor` (e.g. with `ProductionCapabilities` and `SourceArtifact`) actually correct?**
   _`ProductionIngestor` has 56 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 24 inferred relationships involving `Machine` (e.g. with `AggregateAnalysis` and `AggregateRequest`) actually correct?**
