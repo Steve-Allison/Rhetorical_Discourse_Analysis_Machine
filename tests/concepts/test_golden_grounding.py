@@ -21,7 +21,7 @@ def _load_golden_cases() -> list[dict[str, Any]]:
     raw_cases = doc["cases"]
     assert isinstance(raw_cases, list)
     cases = cast(list[dict[str, Any]], raw_cases)
-    assert len(cases) >= 260
+    assert len(cases) >= 300
     return cases
 
 

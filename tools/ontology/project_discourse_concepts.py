@@ -37,9 +37,13 @@ PROJECTED_COLLECTIONS: Final[tuple[str, ...]] = (
     "argument_components",
     "argument_schemes",
     "diagnostic_signals",
+    "discourse_referent_roles",
     "discourse_relations",
+    "discourse_signals",
+    "framework_dimensions",
     "framework_stages",
     "frameworks",
+    "illocutionary_acts",
     "rhetorical_moves",
     "rubrics",
 )
@@ -74,31 +78,38 @@ WALTON_SCHEME_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
 }
 
 PDTB3_SENSE_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
-    "Temporal.Synchronous": ("fwk_r8psfwmh", "exact"),
-    "Temporal.Asynchronous.Precedence": ("fwk_0t8z5nqa", "exact"),
-    "Temporal.Asynchronous.Succession": ("fwk_0t8z5nqa", "broader"),
-    "Contingency.Cause.Reason": ("fwk_1smby2jd", "broader"),
-    "Contingency.Cause.Result": ("fwk_1smby2jd", "exact"),
-    "Contingency.Cause.NegResult": ("fwk_1smby2jd", "broader"),
-    "Contingency.Cause+Belief.Reason+Belief": ("fwk_k9y9yyp5", "broader"),
-    "Contingency.Cause+Belief.Result+Belief": ("fwk_k9y9yyp5", "broader"),
-    "Contingency.Cause+SpeechAct.Reason+SpeechAct": ("fwk_k9y9yyp5", "broader"),
-    "Contingency.Cause+SpeechAct.Result+SpeechAct": ("fwk_k9y9yyp5", "broader"),
-    "Contingency.Condition.Arg1-as-cond": ("fwk_semb0zhd", "broader"),
-    "Contingency.Condition.Arg2-as-cond": ("fwk_semb0zhd", "broader"),
-    "Contingency.Condition+SpeechAct": ("fwk_semb0zhd", "broader"),
-    "Contingency.Negative-condition.Arg1-as-negCond": ("fwk_semb0zhd", "broader"),
-    "Contingency.Negative-condition.Arg2-as-negCond": ("fwk_semb0zhd", "broader"),
-    "Contingency.Negative-condition+SpeechAct": ("fwk_semb0zhd", "broader"),
-    "Comparison.Concession.Arg1-as-denier": ("fwk_kz4am3vg", "broader"),
-    "Comparison.Concession.Arg2-as-denier": ("fwk_kz4am3vg", "broader"),
-    "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct": ("fwk_kz4am3vg", "broader"),
-    "Comparison.Contrast": ("fwk_j1gctaht", "exact"),
-    "Expansion.Equivalence": ("fwk_gssj2nh9", "broader"),
-    "Expansion.Instantiation.Arg1-as-instance": ("fwk_cw314xew", "broader"),
-    "Expansion.Instantiation.Arg2-as-instance": ("fwk_cw314xew", "broader"),
-    "Expansion.Level-of-detail.Arg1-as-detail": ("fwk_cc5nhjyb", "broader"),
-    "Expansion.Level-of-detail.Arg2-as-detail": ("fwk_cc5nhjyb", "broader"),
+    "Temporal.Synchronous": ("fwk_dh6tqf41", "exact"),
+    "Temporal.Asynchronous.Precedence": ("fwk_fdexzgen", "broader"),
+    "Temporal.Asynchronous.Succession": ("fwk_fdexzgen", "broader"),
+    "Contingency.Cause.Reason": ("fwk_s828wgsx", "broader"),
+    "Contingency.Cause.Result": ("fwk_s828wgsx", "broader"),
+    "Contingency.Cause.NegResult": ("fwk_s828wgsx", "broader"),
+    "Contingency.Cause+Belief.Reason+Belief": ("fwk_4hv95ded", "broader"),
+    "Contingency.Cause+Belief.Result+Belief": ("fwk_4hv95ded", "broader"),
+    "Contingency.Cause+SpeechAct.Reason+SpeechAct": ("fwk_4hv95ded", "broader"),
+    "Contingency.Cause+SpeechAct.Result+SpeechAct": ("fwk_4hv95ded", "broader"),
+    "Contingency.Condition.Arg1-as-cond": ("fwk_amw77j6f", "broader"),
+    "Contingency.Condition.Arg2-as-cond": ("fwk_amw77j6f", "broader"),
+    "Contingency.Condition+SpeechAct": ("fwk_amw77j6f", "broader"),
+    "Contingency.Negative-condition.Arg1-as-negCond": ("fwk_amw77j6f", "broader"),
+    "Contingency.Negative-condition.Arg2-as-negCond": ("fwk_amw77j6f", "broader"),
+    "Contingency.Negative-condition+SpeechAct": ("fwk_amw77j6f", "broader"),
+    "Contingency.Purpose.Arg1-as-goal": ("fwk_fzj6ej96", "broader"),
+    "Contingency.Purpose.Arg2-as-goal": ("fwk_fzj6ej96", "broader"),
+    "Comparison.Concession.Arg1-as-denier": ("fwk_3t5attrc", "broader"),
+    "Comparison.Concession.Arg2-as-denier": ("fwk_3t5attrc", "broader"),
+    "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct": ("fwk_3t5attrc", "broader"),
+    "Comparison.Contrast": ("fwk_qe15qh3r", "exact"),
+    "Comparison.Similarity": ("fwk_1xnzzxdr", "exact"),
+    "Expansion.Conjunction": ("fwk_9mr0nya9", "exact"),
+    "Expansion.Instantiation.Arg1-as-instance": ("fwk_z0a4wk2v", "broader"),
+    "Expansion.Instantiation.Arg2-as-instance": ("fwk_z0a4wk2v", "broader"),
+    "Expansion.Level-of-detail.Arg1-as-detail": ("fwk_15w6vhaq", "broader"),
+    "Expansion.Level-of-detail.Arg2-as-detail": ("fwk_15w6vhaq", "broader"),
+    "Expansion.Manner.Arg1-as-manner": ("fwk_rxqc84x6", "broader"),
+    "Expansion.Manner.Arg2-as-manner": ("fwk_rxqc84x6", "broader"),
+    "Expansion.Substitution.Arg1-as-subst": ("fwk_nzpcjc86", "broader"),
+    "Expansion.Substitution.Arg2-as-subst": ("fwk_nzpcjc86", "broader"),
 }
 
 IBIS_BINDINGS: Final[dict[str, tuple[str, RelationshipKind]]] = {
@@ -253,7 +264,7 @@ def project(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
                 UNION ALL
                 SELECT id FROM framework_elements WHERE status = 'active'
                 UNION ALL
-                SELECT id FROM craft_patterns WHERE status = 'active'
+                SELECT id FROM craft_constructs WHERE status = 'active'
                 UNION ALL
                 SELECT id FROM rubrics WHERE status = 'active'
                 UNION ALL
@@ -273,6 +284,11 @@ def project(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
             JOIN frameworks f ON f.id = e.framework_id
             WHERE e.element_kind = 'stage' AND f.framework_kind IN ({fwk_kind_placeholders})
             UNION ALL
+            SELECT e.id, 'framework_dimensions' AS collection_name, e.pref_label, e.definition, e.status, e.wiki_slug, json(e.payload_jsonb)
+            FROM framework_elements e
+            JOIN frameworks f ON f.id = e.framework_id
+            WHERE e.element_kind = 'dimension_or_principle' AND f.framework_kind IN ({fwk_kind_placeholders})
+            UNION ALL
             SELECT id, 'argument_components' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
             FROM framework_elements WHERE element_kind = 'argument_component'
             UNION ALL
@@ -281,6 +297,15 @@ def project(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
             UNION ALL
             SELECT id, 'discourse_relations' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
             FROM framework_elements WHERE element_kind = 'discourse_relation'
+            UNION ALL
+            SELECT id, 'discourse_signals' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM framework_elements WHERE element_kind = 'discourse_signal'
+            UNION ALL
+            SELECT id, 'discourse_referent_roles' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM framework_elements WHERE element_kind = 'discourse_referent_role'
+            UNION ALL
+            SELECT id, 'illocutionary_acts' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
+            FROM framework_elements WHERE element_kind = 'illocutionary_act'
             UNION ALL
             SELECT id, 'rhetorical_moves' AS collection_name, pref_label, definition, status, wiki_slug, json(payload_jsonb)
             FROM framework_elements WHERE element_kind = 'rhetorical_move'
@@ -296,7 +321,15 @@ def project(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
             WHERE id IN ({extra_placeholders})
             ORDER BY 1
             """,
-            (*_FRAMEWORK_KINDS, *_FRAMEWORK_KINDS, *EXTRA_RESOURCE_IDS),
+            (*_FRAMEWORK_KINDS, *_FRAMEWORK_KINDS, *_FRAMEWORK_KINDS, *EXTRA_RESOURCE_IDS),
+        ).fetchall()
+
+        raw_crosswalks = conn.execute(
+            """
+            SELECT src_element_id, src_framework_id, relation, dst_element_id, dst_framework_id, residual_difference
+            FROM crosswalk_mappings
+            ORDER BY src_element_id, relation, dst_element_id
+            """
         ).fetchall()
 
     concepts: dict[str, dict[str, Any]] = {}
@@ -332,21 +365,39 @@ def project(central_root: Path = CENTRAL_ROOT) -> dict[str, Any]:
         if extra_id not in concepts:
             raise ValueError(f"Missing required Central_Configs resource: {extra_id}")
 
+    crosswalk_mappings = [
+        {
+            "dst_element_id": str(dst_el),
+            "dst_framework_id": str(dst_fwk),
+            "relation": str(rel),
+            "residual_difference": str(res_diff) if res_diff is not None else None,
+            "src_element_id": str(src_el),
+            "src_framework_id": str(src_fwk),
+        }
+        for src_el, src_fwk, rel, dst_el, dst_fwk, res_diff in raw_crosswalks
+        if str(src_el) in concepts and str(dst_el) in concepts
+    ]
+
     return validate_discourse_projection(
         {
             "authority": "Central_Configs",
             "central_version": EXPECTED_CENTRAL_VERSION,
             "collections": sorted(collections_seen),
             "concepts": concepts,
+            "crosswalk_mappings": crosswalk_mappings,
             "description": (
-                "Projected Central_Configs v6.0.0 frameworks, framework stages, argument components, "
-                "argument schemes, discourse relations, rhetorical moves, rubrics, and diagnostic signals."
+                "Projected Central_Configs v6.0.0 frameworks, 11-kind framework elements, non-collapsing "
+                "ISO 24617-8 DR-Core crosswalks, rubrics, and diagnostic signals."
             ),
             "scheme": SCHEME,
             "source": "../Central_Configs/dist/central.sqlite",
             "source_sha256": sha256(
                 json.dumps(
-                    {"central_version": EXPECTED_CENTRAL_VERSION, "concepts": concepts},
+                    {
+                        "central_version": EXPECTED_CENTRAL_VERSION,
+                        "concepts": concepts,
+                        "crosswalk_mappings": crosswalk_mappings,
+                    },
                     sort_keys=True,
                     separators=(",", ":"),
                     ensure_ascii=False,
@@ -380,9 +431,20 @@ def validate_discourse_projection(
         if concept.get("in_scheme") != SCHEME:
             raise ValueError(f"Discourse concept {key!r} belongs to a foreign scheme: {concept.get('in_scheme')!r}")
 
+    element_collections = {
+        "argument_components",
+        "argument_schemes",
+        "discourse_referent_roles",
+        "discourse_relations",
+        "discourse_signals",
+        "framework_dimensions",
+        "framework_stages",
+        "illocutionary_acts",
+        "rhetorical_moves",
+    }
     for key, concept in concepts.items():
         payload = cast(dict[str, Any], concept.get("payload") or {})
-        if concept.get("collection_name") == "framework_stages":
+        if concept.get("collection_name") in element_collections:
             parent = payload.get("framework")
             if not isinstance(parent, str) or parent == key or parent not in concepts:
                 raise ValueError(f"Unresolved or self-referencing framework on {key!r}: {parent!r}")
@@ -412,6 +474,42 @@ def validate_discourse_projection(
                     for linked in cast(list[object], crit_map.get("linked_concepts") or []):
                         if not isinstance(linked, str) or not CENTRAL_ID_RE.match(linked) or linked not in all_active_ids:
                             raise ValueError(f"Unresolved rubric criterion linked_concepts {linked!r} on {key!r}")
+
+    raw_cw = projection.get("crosswalk_mappings")
+    if not isinstance(raw_cw, list):
+        raise ValueError("Discourse projection requires a crosswalk_mappings list")
+    valid_cw_rels = {"exact_match", "broad_match", "narrow_match", "close_match"}
+    for entry in cast(list[object], raw_cw):
+        if not isinstance(entry, dict):
+            raise ValueError("Each crosswalk_mappings entry must be a mapping")
+        cw = cast(dict[str, Any], entry)
+        src_el = cw.get("src_element_id")
+        dst_el = cw.get("dst_element_id")
+        src_fwk = cw.get("src_framework_id")
+        dst_fwk = cw.get("dst_framework_id")
+        rel = cw.get("relation")
+        if (
+            not isinstance(src_el, str)
+            or not isinstance(dst_el, str)
+            or src_el == dst_el
+            or src_el not in concepts
+            or dst_el not in concepts
+        ):
+            raise ValueError(f"Invalid crosswalk element endpoints: {src_el!r} -> {dst_el!r}")
+        if (
+            not isinstance(src_fwk, str)
+            or not isinstance(dst_fwk, str)
+            or src_fwk == dst_fwk
+            or src_fwk not in concepts
+            or dst_fwk not in concepts
+        ):
+            raise ValueError(f"Crosswalk must bridge disjoint projected frameworks: {src_fwk!r} -> {dst_fwk!r}")
+        if rel not in valid_cw_rels:
+            raise ValueError(f"Unsupported crosswalk relation: {rel!r}")
+        if rel == "close_match":
+            residual = cw.get("residual_difference")
+            if not isinstance(residual, str) or len(residual.strip()) < 15:
+                raise ValueError(f"close_match {src_el!r} -> {dst_el!r} requires residual_difference")
 
     return projection
 

@@ -78,7 +78,7 @@ def _load_central_resources(central_root: Path) -> dict[str, dict[str, str]]:
             UNION ALL
             SELECT id, element_kind AS collection_name, pref_label, status FROM framework_elements
             UNION ALL
-            SELECT id, pattern_domain AS collection_name, pref_label, status FROM craft_patterns
+            SELECT id, domain AS collection_name, pref_label, status FROM craft_constructs
             UNION ALL
             SELECT id, COALESCE(catalog_kind, node_kind) AS collection_name, pref_label, status FROM entities
             UNION ALL

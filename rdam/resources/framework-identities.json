@@ -91,7 +91,7 @@
       ],
       "id": "fwk_pj89fh13",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Penn Discourse Treebank (PDTB 3.0) & ISO DR-Core"
+      "label": "Penn Discourse Treebank (PDTB 3.0)"
     },
     "pragma_dialectics": {
       "authority": "central_configs",
@@ -241,5 +241,5 @@
   },
   "scheme": "https://steve-allison.github.io/Central_Configs/v6",
   "source": "ontology/data/rdam-providers.yaml",
-  "source_sha256": "8969f5cdbf29eb521f6e2142d256b5e99569267c648491dbbdef5702dc63f387"
+  "source_sha256": "d04cfeab3df03896a1d8bcf28ba13157d40f96f7f8829381c5e372c9680442f4"
 }

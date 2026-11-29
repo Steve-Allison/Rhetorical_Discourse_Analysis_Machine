@@ -32,6 +32,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Challenger Commercial Teaching Stage 5: A New Way"
     },
+    "fwk_09dqapdb": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_09dqapdb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ISO DR-Core Disjunction"
+    },
     "fwk_0d68srfj": {
       "collection_name": "framework_stages",
       "id": "fwk_0d68srfj",
@@ -44,23 +50,35 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Challenger Commercial Teaching Stage 4: Emotional Impact"
     },
-    "fwk_0phxwty4": {
-      "collection_name": "framework_stages",
-      "id": "fwk_0phxwty4",
+    "fwk_0mw4hrvc": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_0mw4hrvc",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Centering Smooth-Shift Transition"
+      "label": "SDRT Result Relation"
     },
     "fwk_0t8z5nqa": {
       "collection_name": "discourse_relations",
       "id": "fwk_0t8z5nqa",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Temporal Asynchronous Precedence"
+      "label": "ISO DR-Core Asynchronous Precedence"
+    },
+    "fwk_15w6vhaq": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_15w6vhaq",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Expansion.Level-of-detail"
     },
     "fwk_1hat8xt8": {
       "collection_name": "argument_schemes",
       "id": "fwk_1hat8xt8",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Position to Know"
+    },
+    "fwk_1jh4xymw": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_1jh4xymw",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Presentational Evidence & Justify"
     },
     "fwk_1rm72j3z": {
       "collection_name": "argument_components",
@@ -72,13 +90,19 @@
       "collection_name": "discourse_relations",
       "id": "fwk_1smby2jd",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Causal Result & Consequence"
+      "label": "ISO DR-Core Cause (Reason & Result)"
     },
     "fwk_1tn6a34h": {
       "collection_name": "argument_schemes",
       "id": "fwk_1tn6a34h",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Cause to Effect"
+    },
+    "fwk_1xnzzxdr": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_1xnzzxdr",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Comparison.Similarity"
     },
     "fwk_20bxnxv5": {
       "collection_name": "frameworks",
@@ -105,10 +129,22 @@
       "label": "LAER Stage 3: Explore"
     },
     "fwk_2vkc6xjv": {
-      "collection_name": "rhetorical_moves",
+      "collection_name": "illocutionary_acts",
       "id": "fwk_2vkc6xjv",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Searle Commissive Illocution"
+    },
+    "fwk_2x1cq3d9": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_2x1cq3d9",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Commentary & Metalinguistic Relation"
+    },
+    "fwk_34d0tnhx": {
+      "collection_name": "discourse_signals",
+      "id": "fwk_34d0tnhx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Lexical Chain & Coreference Signal"
     },
     "fwk_39refb7r": {
       "collection_name": "argument_components",
@@ -123,10 +159,28 @@
       "label": "Minto Pyramid & SCQA Architecture"
     },
     "fwk_3pk93hfx": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_3pk93hfx",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SUCCESs Principle 3: Concrete (Sensory & Operational Specifics)"
+      "label": "SUCCESs Attribute: Concrete (Sensory & Operational Specifics)"
+    },
+    "fwk_3t5attrc": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_3t5attrc",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Comparison.Concession"
+    },
+    "fwk_3tk1ysrf": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_3tk1ysrf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ISO DR-Core Manner"
+    },
+    "fwk_3vv75x9m": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_3vv75x9m",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Restatement & Summary"
     },
     "fwk_3xdydyyc": {
       "collection_name": "rhetorical_moves",
@@ -146,11 +200,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "CSC Stage 5: Reporting & Content Insights"
     },
+    "fwk_4hv95ded": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_4hv95ded",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct"
+    },
     "fwk_4qnpra4j": {
       "collection_name": "rhetorical_moves",
       "id": "fwk_4qnpra4j",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Stakes-First Commercial Tension Hook"
+    },
+    "fwk_4yn6eyvp": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_4yn6eyvp",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Parallel Relation"
     },
     "fwk_52xy5mmk": {
       "collection_name": "argument_components",
@@ -170,6 +236,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "gIBIS Supports Relation"
     },
+    "fwk_5g0nq4dx": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_5g0nq4dx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Narration Relation"
+    },
     "fwk_5gh7zdf0": {
       "collection_name": "frameworks",
       "id": "fwk_5gh7zdf0",
@@ -182,11 +254,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Analogy"
     },
+    "fwk_616g5s5e": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_616g5s5e",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Presentational Enablement"
+    },
     "fwk_6g6f76b4": {
       "collection_name": "framework_stages",
       "id": "fwk_6g6f76b4",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SCQA Stage 3: Question"
+    },
+    "fwk_6nnkgwp1": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_6nnkgwp1",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ISO DR-Core Conjunction"
     },
     "fwk_6tjt7rag": {
       "collection_name": "frameworks",
@@ -206,6 +290,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Monroe Stage 2: Need"
     },
+    "fwk_73qy1ap1": {
+      "collection_name": "argument_components",
+      "id": "fwk_73qy1ap1",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Admissible Argument Set"
+    },
     "fwk_78rcqv03": {
       "collection_name": "argument_components",
       "id": "fwk_78rcqv03",
@@ -218,6 +308,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Content Supply Chain Operating Arc"
     },
+    "fwk_7d653s1y": {
+      "collection_name": "frameworks",
+      "id": "fwk_7d653s1y",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ISO 24617-8 Core Discourse Relations (DR-Core)"
+    },
     "fwk_7et9qfsf": {
       "collection_name": "argument_components",
       "id": "fwk_7et9qfsf",
@@ -225,10 +321,10 @@
       "label": "Toulmin Empirical Grounds (Data)"
     },
     "fwk_7ggjhym7": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_7ggjhym7",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "MEDDPICC Qualification Framework Stage 7: Champion"
+      "label": "MEDDPICC Pillar: Champion"
     },
     "fwk_7p1bcpfm": {
       "collection_name": "discourse_relations",
@@ -278,11 +374,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Pragma-Dialectics & Strategic Manoeuvring"
     },
-    "fwk_93de50t0": {
+    "fwk_8wgbghym": {
       "collection_name": "discourse_relations",
+      "id": "fwk_8wgbghym",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Presentational Background"
+    },
+    "fwk_93de50t0": {
+      "collection_name": "discourse_signals",
       "id": "fwk_93de50t0",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "eRST Layout, Syntactic & Lexical Signal"
+      "label": "eRST Graphical & Heading Layout Signal"
+    },
+    "fwk_96r3fnth": {
+      "collection_name": "discourse_referent_roles",
+      "id": "fwk_96r3fnth",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Preferred Center (Cp)"
     },
     "fwk_98nmptad": {
       "collection_name": "argument_schemes",
@@ -291,16 +399,22 @@
       "label": "Walton Slippery Slope Argument"
     },
     "fwk_9eyg50ty": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_9eyg50ty",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SUCCESs Principle 5: Emotional (Stakeholder Identity & Relief)"
+      "label": "SUCCESs Attribute: Emotional (Stakeholder Identity & Relief)"
     },
     "fwk_9g0dkc58": {
-      "collection_name": "discourse_relations",
+      "collection_name": "discourse_signals",
       "id": "fwk_9g0dkc58",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "eRST Explicit Discourse Marker Signal"
+    },
+    "fwk_9mr0nya9": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_9mr0nya9",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Expansion.Conjunction"
     },
     "fwk_9ntbda59": {
       "collection_name": "argument_components",
@@ -314,6 +428,18 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Monroe Stage 3: Satisfaction"
     },
+    "fwk_9yyc92dv": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_9yyc92dv",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Subject-Matter Purpose"
+    },
+    "fwk_a0cgr45c": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_a0cgr45c",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Presentational Concession"
+    },
     "fwk_a1dj3v4g": {
       "collection_name": "argument_schemes",
       "id": "fwk_a1dj3v4g",
@@ -321,10 +447,10 @@
       "label": "Walton Argument from Verbal Classification"
     },
     "fwk_a28d7d86": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_a28d7d86",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SUCCESs Principle 1: Simple (Commander's Intent)"
+      "label": "SUCCESs Attribute: Simple (Commander's Intent)"
     },
     "fwk_a3hpbgew": {
       "collection_name": "framework_stages",
@@ -333,10 +459,10 @@
       "label": "SOAR Stage 4: Result"
     },
     "fwk_a3xwv27e": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_a3xwv27e",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SUCCESs Principle 6: Stories (Mental Flight Simulation)"
+      "label": "SUCCESs Attribute: Stories (Mental Flight Simulation)"
     },
     "fwk_aaf31a75": {
       "collection_name": "argument_components",
@@ -363,10 +489,16 @@
       "label": "ASPIC+ Undermining Attack"
     },
     "fwk_am7xe441": {
-      "collection_name": "rhetorical_moves",
+      "collection_name": "illocutionary_acts",
       "id": "fwk_am7xe441",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Searle Assertive Illocution"
+    },
+    "fwk_amw77j6f": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_amw77j6f",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Contingency.Condition & Negative-condition"
     },
     "fwk_axqbtkmq": {
       "collection_name": "framework_stages",
@@ -414,10 +546,10 @@
       "collection_name": "discourse_relations",
       "id": "fwk_cc5nhjyb",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Hierarchical Elaboration"
+      "label": "ISO DR-Core Elaboration (Expansion)"
     },
     "fwk_cvznq0st": {
-      "collection_name": "rhetorical_moves",
+      "collection_name": "illocutionary_acts",
       "id": "fwk_cvznq0st",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Searle Expressive Illocution"
@@ -426,7 +558,7 @@
       "collection_name": "discourse_relations",
       "id": "fwk_cw314xew",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Concrete Instantiation"
+      "label": "ISO DR-Core Instantiation"
     },
     "fwk_cyxr4f1x": {
       "collection_name": "framework_stages",
@@ -440,17 +572,29 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "CSC Stage 2: Creation & Production"
     },
+    "fwk_dh6tqf41": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_dh6tqf41",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Temporal.Synchronous"
+    },
     "fwk_dv7n64fx": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_dv7n64fx",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SUCCESs Principle 2: Unexpected (Knowledge Gap)"
+      "label": "SUCCESs Attribute: Unexpected (Knowledge Gap)"
     },
     "fwk_dx9215bb": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_dx9215bb",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "MEDDPICC Qualification Framework Stage 2: Economic Buyer"
+      "label": "MEDDPICC Pillar: Economic Buyer"
+    },
+    "fwk_e4ne8892": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_e4ne8892",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Multinuclear Sequence"
     },
     "fwk_eef5thbd": {
       "collection_name": "frameworks",
@@ -500,6 +644,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "ASPIC+ Structured Defeasible Argumentation"
     },
+    "fwk_fdexzgen": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_fdexzgen",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Temporal.Asynchronous (Precedence & Succession)"
+    },
     "fwk_fngyymms": {
       "collection_name": "frameworks",
       "id": "fwk_fngyymms",
@@ -511,6 +661,24 @@
       "id": "fwk_fqemdz0y",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Toulmin Backing"
+    },
+    "fwk_fzj6ej96": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_fzj6ej96",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Contingency.Purpose"
+    },
+    "fwk_g0vxbq9q": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_g0vxbq9q",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Subject-Matter Condition & Otherwise"
+    },
+    "fwk_g42pfm7r": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_g42pfm7r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Elaboration Relation"
     },
     "fwk_g513sbyj": {
       "collection_name": "framework_stages",
@@ -524,6 +692,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Argument Mining Support Relation"
     },
+    "fwk_gdpwqsr8": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_gdpwqsr8",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Subject-Matter Means"
+    },
     "fwk_gf4y7d7b": {
       "collection_name": "argument_schemes",
       "id": "fwk_gf4y7d7b",
@@ -531,16 +705,16 @@
       "label": "Walton Correlation-to-Cause Diagnostic Scheme"
     },
     "fwk_gh8z2r3x": {
-      "collection_name": "rhetorical_moves",
+      "collection_name": "illocutionary_acts",
       "id": "fwk_gh8z2r3x",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Searle Declarative Illocution"
     },
     "fwk_gkqz6cv8": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_gkqz6cv8",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "MEDDPICC Qualification Framework Stage 3: Decision Criteria"
+      "label": "MEDDPICC Pillar: Decision Criteria"
     },
     "fwk_gkz86bn8": {
       "collection_name": "frameworks",
@@ -552,7 +726,7 @@
       "collection_name": "discourse_relations",
       "id": "fwk_gssj2nh9",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Summary & Synthesis Restatement"
+      "label": "ISO DR-Core Restatement & Equivalence"
     },
     "fwk_gzyfyhr4": {
       "collection_name": "argument_schemes",
@@ -582,7 +756,7 @@
       "collection_name": "discourse_relations",
       "id": "fwk_j1gctaht",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Antithesis & Direct Contrast"
+      "label": "ISO DR-Core Contrast"
     },
     "fwk_j1vekd09": {
       "collection_name": "framework_stages",
@@ -633,13 +807,13 @@
       "label": "Jobs to Be Done Discovery Stage 2: Uncover Struggling Moment & Push Triggers"
     },
     "fwk_k78m7g7b": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_k78m7g7b",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "MEDDPICC Qualification Framework Stage 5: Paper Process"
+      "label": "MEDDPICC Pillar: Paper Process"
     },
     "fwk_k9bepbap": {
-      "collection_name": "rhetorical_moves",
+      "collection_name": "illocutionary_acts",
       "id": "fwk_k9bepbap",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Searle Directive Illocution"
@@ -648,7 +822,7 @@
       "collection_name": "discourse_relations",
       "id": "fwk_k9y9yyp5",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Pragmatic Evidence & Justification"
+      "label": "ISO DR-Core Epistemic Justification & Evidence"
     },
     "fwk_kajr8ckb": {
       "collection_name": "argument_schemes",
@@ -657,10 +831,10 @@
       "label": "Walton Practical Reasoning"
     },
     "fwk_kgekjjav": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_kgekjjav",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "MEDDPICC Qualification Framework Stage 4: Decision Process"
+      "label": "MEDDPICC Pillar: Decision Process"
     },
     "fwk_kgfj5sa0": {
       "collection_name": "framework_stages",
@@ -669,10 +843,10 @@
       "label": "Jobs to Be Done Discovery Stage 3: Map Desired Progress & Hiring Criteria"
     },
     "fwk_km60aewv": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_km60aewv",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "MEDDPICC Qualification Framework Stage 6: Identify Pain"
+      "label": "MEDDPICC Pillar: Identify Pain"
     },
     "fwk_knj65zfa": {
       "collection_name": "framework_stages",
@@ -690,7 +864,7 @@
       "collection_name": "discourse_relations",
       "id": "fwk_kz4am3vg",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Concessive Counter-Expectation"
+      "label": "ISO DR-Core Concession"
     },
     "fwk_m0jyc6mm": {
       "collection_name": "rhetorical_moves",
@@ -704,11 +878,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Issue-Based Information System (IBIS) Deliberation"
     },
+    "fwk_m3gkfsk7": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_m3gkfsk7",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Adversative Concession Relation"
+    },
     "fwk_m83phz32": {
       "collection_name": "framework_stages",
       "id": "fwk_m83phz32",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Pragma-Dialectical Concluding Stage"
+    },
+    "fwk_mhy9h5zc": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_mhy9h5zc",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Alternation Relation"
     },
     "fwk_mmqfanf1": {
       "collection_name": "framework_stages",
@@ -722,17 +908,17 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Aristotelian Ethos (Credibility & Candour Proof)"
     },
-    "fwk_n16f2d84": {
-      "collection_name": "framework_stages",
-      "id": "fwk_n16f2d84",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Centering Retain Transition"
-    },
     "fwk_n71ytjwy": {
       "collection_name": "framework_stages",
       "id": "fwk_n71ytjwy",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SPIN Stage 4: Need-Payoff Questions"
+    },
+    "fwk_np5cc2gj": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_np5cc2gj",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Continuation Relation"
     },
     "fwk_nr4kr99a": {
       "collection_name": "argument_schemes",
@@ -752,6 +938,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Challenger Commercial Teaching Stage 3: Rational Drowning"
     },
+    "fwk_nzpcjc86": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_nzpcjc86",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Expansion.Substitution"
+    },
     "fwk_p90w1q9y": {
       "collection_name": "argument_schemes",
       "id": "fwk_p90w1q9y",
@@ -764,17 +956,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Aristotelian Pathos (Stakes & Motivational Proof)"
     },
+    "fwk_peqaz0mx": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_peqaz0mx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ISO DR-Core Substitution"
+    },
     "fwk_pfx3dvqh": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_pfx3dvqh",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "MEDDPICC Qualification Framework Stage 8: Competition"
+      "label": "MEDDPICC Pillar: Competition"
     },
     "fwk_pj89fh13": {
       "collection_name": "frameworks",
       "id": "fwk_pj89fh13",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Penn Discourse Treebank (PDTB 3.0) & ISO DR-Core"
+      "label": "Penn Discourse Treebank (PDTB 3.0)"
     },
     "fwk_pps786jd": {
       "collection_name": "rhetorical_moves",
@@ -782,11 +980,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Inoculative Concession & Watchout Disclosure"
     },
+    "fwk_ppyx37g4": {
+      "collection_name": "discourse_signals",
+      "id": "fwk_ppyx37g4",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "eRST Syntactic & Infinitival Subordination Signal"
+    },
     "fwk_qc88h4hf": {
       "collection_name": "frameworks",
       "id": "fwk_qc88h4hf",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SUCCESs Sticky Message Framework"
+    },
+    "fwk_qe15qh3r": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_qe15qh3r",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Comparison.Contrast"
     },
     "fwk_qthx1yxg": {
       "collection_name": "framework_stages",
@@ -795,10 +1005,10 @@
       "label": "Challenger Commercial Teaching Stage 6: Your Solution"
     },
     "fwk_r03n12xk": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_r03n12xk",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "MEDDPICC Qualification Framework Stage 1: Metrics"
+      "label": "MEDDPICC Pillar: Metrics"
     },
     "fwk_r6b30hhk": {
       "collection_name": "argument_components",
@@ -816,7 +1026,13 @@
       "collection_name": "discourse_relations",
       "id": "fwk_r8psfwmh",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Temporal Synchronous Co-Occurrence"
+      "label": "ISO DR-Core Synchrony"
+    },
+    "fwk_rcmrj48n": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_rcmrj48n",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Multinuclear List & Joint Coordination"
     },
     "fwk_rh3bhvdx": {
       "collection_name": "framework_stages",
@@ -824,11 +1040,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "CSC Stage 3: Asset Management & Governance"
     },
+    "fwk_rxqc84x6": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_rxqc84x6",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Expansion.Manner"
+    },
     "fwk_s1b36g97": {
       "collection_name": "discourse_relations",
       "id": "fwk_s1b36g97",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SDRT Coordinating Discourse Structure"
+    },
+    "fwk_s828wgsx": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_s828wgsx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Contingency.Cause (Reason, Result & NegResult)"
     },
     "fwk_sbwah14k": {
       "collection_name": "framework_stages",
@@ -840,7 +1068,7 @@
       "collection_name": "discourse_relations",
       "id": "fwk_semb0zhd",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Conditional Contingency"
+      "label": "ISO DR-Core Condition"
     },
     "fwk_snmrbxr3": {
       "collection_name": "rhetorical_moves",
@@ -848,11 +1076,11 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Aristotelian Logos (Rational & Mechanistic Proof)"
     },
-    "fwk_sssm8gcf": {
-      "collection_name": "framework_stages",
-      "id": "fwk_sssm8gcf",
+    "fwk_t33mwfgc": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_t33mwfgc",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Centering Continue Transition"
+      "label": "RST Subject-Matter Cause & Result"
     },
     "fwk_t4r2c40h": {
       "collection_name": "discourse_relations",
@@ -866,17 +1094,17 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Toulmin Functional Argumentation Model"
     },
+    "fwk_tab7wtfx": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_tab7wtfx",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Contrast Relation"
+    },
     "fwk_tbb7m77c": {
       "collection_name": "argument_components",
       "id": "fwk_tbb7m77c",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "gIBIS Specializes Relation"
-    },
-    "fwk_tbg6agby": {
-      "collection_name": "framework_stages",
-      "id": "fwk_tbg6agby",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Centering Rough-Shift Transition"
     },
     "fwk_tgk0kjmb": {
       "collection_name": "argument_components",
@@ -884,11 +1112,23 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Dung Complete Extension"
     },
+    "fwk_v418a6qp": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_v418a6qp",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ISO DR-Core Similarity"
+    },
     "fwk_vn62htmx": {
       "collection_name": "argument_schemes",
       "id": "fwk_vn62htmx",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Walton Argument from Consequences"
+    },
+    "fwk_vnkg91nq": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_vnkg91nq",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "SDRT Explanation Relation"
     },
     "fwk_vyg79gfy": {
       "collection_name": "argument_components",
@@ -902,6 +1142,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Rhetorical Structure Theory (RST)"
     },
+    "fwk_w1f2zfrw": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_w1f2zfrw",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "ISO DR-Core Purpose"
+    },
     "fwk_w1v59vsm": {
       "collection_name": "framework_stages",
       "id": "fwk_w1v59vsm",
@@ -909,10 +1155,16 @@
       "label": "SCQA Stage 2: Complication"
     },
     "fwk_w6hs9br6": {
-      "collection_name": "discourse_relations",
+      "collection_name": "discourse_referent_roles",
       "id": "fwk_w6hs9br6",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Forward-Looking Centers (Cf)"
+    },
+    "fwk_w8n67ytm": {
+      "collection_name": "argument_components",
+      "id": "fwk_w8n67ytm",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Dung Conflict-Free Argument Set"
     },
     "fwk_wc1k2hg4": {
       "collection_name": "argument_schemes",
@@ -980,6 +1232,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SOAR Customer Value Framework"
     },
+    "fwk_x67cn0js": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_x67cn0js",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Multinuclear Contrast & Antithesis"
+    },
     "fwk_x6z46652": {
       "collection_name": "framework_stages",
       "id": "fwk_x6z46652",
@@ -992,6 +1250,12 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "ABT Stage 3: Consequence (Therefore)"
     },
+    "fwk_xex56qhm": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_xex56qhm",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Subject-Matter Elaboration"
+    },
     "fwk_xh8ngrb8": {
       "collection_name": "framework_stages",
       "id": "fwk_xh8ngrb8",
@@ -999,7 +1263,7 @@
       "label": "Pragma-Dialectical Opening Stage"
     },
     "fwk_xmkj8b8t": {
-      "collection_name": "discourse_relations",
+      "collection_name": "discourse_referent_roles",
       "id": "fwk_xmkj8b8t",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Backward-Looking Center (Cb)"
@@ -1009,6 +1273,12 @@
       "id": "fwk_xpyxkb97",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Argument Mining Premise Segment"
+    },
+    "fwk_xsw5mbaz": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_xsw5mbaz",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "RST Presentational Motivation"
     },
     "fwk_xwcd255r": {
       "collection_name": "argument_components",
@@ -1040,17 +1310,47 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "SPIN Stage 3: Implication Questions"
     },
+    "fwk_z0a4wk2v": {
+      "collection_name": "discourse_relations",
+      "id": "fwk_z0a4wk2v",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "PDTB Expansion.Instantiation"
+    },
     "fwk_z9b2ht7a": {
-      "collection_name": "framework_stages",
+      "collection_name": "framework_dimensions",
       "id": "fwk_z9b2ht7a",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "SUCCESs Principle 4: Credible (Testable Proof)"
+      "label": "SUCCESs Attribute: Credible (Testable Proof)"
     },
     "fwk_zhc7x4pn": {
       "collection_name": "rhetorical_moves",
       "id": "fwk_zhc7x4pn",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Unit-Sized Governing Assertion"
+    },
+    "rub_1gc91ja1": {
+      "collection_name": "rubrics",
+      "id": "rub_1gc91ja1",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Conversational & Narrative Podcast Episode Rubric"
+    },
+    "rub_5cjp09tt": {
+      "collection_name": "rubrics",
+      "id": "rub_5cjp09tt",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Source-Grounded Curriculum & Content Map Rubric"
+    },
+    "rub_8jjyqtkr": {
+      "collection_name": "rubrics",
+      "id": "rub_8jjyqtkr",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Explanatory Infographic, Architecture Diagram & Chart Rubric"
+    },
+    "rub_9phk1rfm": {
+      "collection_name": "rubrics",
+      "id": "rub_9phk1rfm",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Asynchronous Rendered Presenter Video Rubric"
     },
     "rub_gmppxkbt": {
       "collection_name": "rubrics",
@@ -1070,11 +1370,29 @@
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Executive Evangelism Slide Deck Rubric"
     },
+    "rub_vd9hxrwf": {
+      "collection_name": "rubrics",
+      "id": "rub_vd9hxrwf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Keynote & Live Stage Spoken Delivery Rubric"
+    },
     "rub_w52nhch6": {
       "collection_name": "rubrics",
       "id": "rub_w52nhch6",
       "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
       "label": "Live Technical Product Demonstration Rubric"
+    },
+    "rub_yfs8pwvf": {
+      "collection_name": "rubrics",
+      "id": "rub_yfs8pwvf",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Validity-Grounded Learner Assessment Instrument Rubric"
+    },
+    "rub_yk140fm1": {
+      "collection_name": "rubrics",
+      "id": "rub_yk140fm1",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "label": "Facilitated Workshop Showflow & Guide Rubric"
     },
     "rub_yx84xmh6": {
       "collection_name": "rubrics",
@@ -1317,50 +1635,65 @@
     },
     "pdtb": {
       "curie_to_native": {
-        "fwk_0t8z5nqa": [
-          "Temporal.Asynchronous.Precedence",
-          "Temporal.Asynchronous.Succession"
-        ],
-        "fwk_1smby2jd": [
-          "Contingency.Cause.NegResult",
-          "Contingency.Cause.Reason",
-          "Contingency.Cause.Result"
-        ],
-        "fwk_cc5nhjyb": [
+        "fwk_15w6vhaq": [
           "Expansion.Level-of-detail.Arg1-as-detail",
           "Expansion.Level-of-detail.Arg2-as-detail"
         ],
-        "fwk_cw314xew": [
-          "Expansion.Instantiation.Arg1-as-instance",
-          "Expansion.Instantiation.Arg2-as-instance"
+        "fwk_1xnzzxdr": [
+          "Comparison.Similarity"
         ],
-        "fwk_gssj2nh9": [
-          "Expansion.Equivalence"
+        "fwk_3t5attrc": [
+          "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct",
+          "Comparison.Concession.Arg1-as-denier",
+          "Comparison.Concession.Arg2-as-denier"
         ],
-        "fwk_j1gctaht": [
-          "Comparison.Contrast"
-        ],
-        "fwk_k9y9yyp5": [
+        "fwk_4hv95ded": [
           "Contingency.Cause+Belief.Reason+Belief",
           "Contingency.Cause+Belief.Result+Belief",
           "Contingency.Cause+SpeechAct.Reason+SpeechAct",
           "Contingency.Cause+SpeechAct.Result+SpeechAct"
         ],
-        "fwk_kz4am3vg": [
-          "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct",
-          "Comparison.Concession.Arg1-as-denier",
-          "Comparison.Concession.Arg2-as-denier"
+        "fwk_9mr0nya9": [
+          "Expansion.Conjunction"
         ],
-        "fwk_r8psfwmh": [
-          "Temporal.Synchronous"
-        ],
-        "fwk_semb0zhd": [
+        "fwk_amw77j6f": [
           "Contingency.Condition+SpeechAct",
           "Contingency.Condition.Arg1-as-cond",
           "Contingency.Condition.Arg2-as-cond",
           "Contingency.Negative-condition+SpeechAct",
           "Contingency.Negative-condition.Arg1-as-negCond",
           "Contingency.Negative-condition.Arg2-as-negCond"
+        ],
+        "fwk_dh6tqf41": [
+          "Temporal.Synchronous"
+        ],
+        "fwk_fdexzgen": [
+          "Temporal.Asynchronous.Precedence",
+          "Temporal.Asynchronous.Succession"
+        ],
+        "fwk_fzj6ej96": [
+          "Contingency.Purpose.Arg1-as-goal",
+          "Contingency.Purpose.Arg2-as-goal"
+        ],
+        "fwk_nzpcjc86": [
+          "Expansion.Substitution.Arg1-as-subst",
+          "Expansion.Substitution.Arg2-as-subst"
+        ],
+        "fwk_qe15qh3r": [
+          "Comparison.Contrast"
+        ],
+        "fwk_rxqc84x6": [
+          "Expansion.Manner.Arg1-as-manner",
+          "Expansion.Manner.Arg2-as-manner"
+        ],
+        "fwk_s828wgsx": [
+          "Contingency.Cause.NegResult",
+          "Contingency.Cause.Reason",
+          "Contingency.Cause.Result"
+        ],
+        "fwk_z0a4wk2v": [
+          "Expansion.Instantiation.Arg1-as-instance",
+          "Expansion.Instantiation.Arg2-as-instance"
         ]
       },
       "declared_inventory": [
@@ -1403,143 +1736,171 @@
       ],
       "native_to_curie": {
         "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct": {
-          "curie": "fwk_kz4am3vg",
-          "label": "Concessive Counter-Expectation",
+          "curie": "fwk_3t5attrc",
+          "label": "PDTB Comparison.Concession",
           "relationship": "broader"
         },
         "Comparison.Concession.Arg1-as-denier": {
-          "curie": "fwk_kz4am3vg",
-          "label": "Concessive Counter-Expectation",
+          "curie": "fwk_3t5attrc",
+          "label": "PDTB Comparison.Concession",
           "relationship": "broader"
         },
         "Comparison.Concession.Arg2-as-denier": {
-          "curie": "fwk_kz4am3vg",
-          "label": "Concessive Counter-Expectation",
+          "curie": "fwk_3t5attrc",
+          "label": "PDTB Comparison.Concession",
           "relationship": "broader"
         },
         "Comparison.Contrast": {
-          "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "curie": "fwk_qe15qh3r",
+          "label": "PDTB Comparison.Contrast",
+          "relationship": "exact"
+        },
+        "Comparison.Similarity": {
+          "curie": "fwk_1xnzzxdr",
+          "label": "PDTB Comparison.Similarity",
           "relationship": "exact"
         },
         "Contingency.Cause+Belief.Reason+Belief": {
-          "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "curie": "fwk_4hv95ded",
+          "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct",
           "relationship": "broader"
         },
         "Contingency.Cause+Belief.Result+Belief": {
-          "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "curie": "fwk_4hv95ded",
+          "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct",
           "relationship": "broader"
         },
         "Contingency.Cause+SpeechAct.Reason+SpeechAct": {
-          "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "curie": "fwk_4hv95ded",
+          "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct",
           "relationship": "broader"
         },
         "Contingency.Cause+SpeechAct.Result+SpeechAct": {
-          "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "curie": "fwk_4hv95ded",
+          "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct",
           "relationship": "broader"
         },
         "Contingency.Cause.NegResult": {
-          "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "curie": "fwk_s828wgsx",
+          "label": "PDTB Contingency.Cause (Reason, Result & NegResult)",
           "relationship": "broader"
         },
         "Contingency.Cause.Reason": {
-          "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "curie": "fwk_s828wgsx",
+          "label": "PDTB Contingency.Cause (Reason, Result & NegResult)",
           "relationship": "broader"
         },
         "Contingency.Cause.Result": {
-          "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
-          "relationship": "exact"
+          "curie": "fwk_s828wgsx",
+          "label": "PDTB Contingency.Cause (Reason, Result & NegResult)",
+          "relationship": "broader"
         },
         "Contingency.Condition+SpeechAct": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Condition.Arg1-as-cond": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Condition.Arg2-as-cond": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Negative-condition+SpeechAct": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Negative-condition.Arg1-as-negCond": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Negative-condition.Arg2-as-negCond": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
-        "Expansion.Equivalence": {
-          "curie": "fwk_gssj2nh9",
-          "label": "Summary & Synthesis Restatement",
+        "Contingency.Purpose.Arg1-as-goal": {
+          "curie": "fwk_fzj6ej96",
+          "label": "PDTB Contingency.Purpose",
           "relationship": "broader"
+        },
+        "Contingency.Purpose.Arg2-as-goal": {
+          "curie": "fwk_fzj6ej96",
+          "label": "PDTB Contingency.Purpose",
+          "relationship": "broader"
+        },
+        "Expansion.Conjunction": {
+          "curie": "fwk_9mr0nya9",
+          "label": "PDTB Expansion.Conjunction",
+          "relationship": "exact"
         },
         "Expansion.Instantiation.Arg1-as-instance": {
-          "curie": "fwk_cw314xew",
-          "label": "Concrete Instantiation",
+          "curie": "fwk_z0a4wk2v",
+          "label": "PDTB Expansion.Instantiation",
           "relationship": "broader"
         },
         "Expansion.Instantiation.Arg2-as-instance": {
-          "curie": "fwk_cw314xew",
-          "label": "Concrete Instantiation",
+          "curie": "fwk_z0a4wk2v",
+          "label": "PDTB Expansion.Instantiation",
           "relationship": "broader"
         },
         "Expansion.Level-of-detail.Arg1-as-detail": {
-          "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "curie": "fwk_15w6vhaq",
+          "label": "PDTB Expansion.Level-of-detail",
           "relationship": "broader"
         },
         "Expansion.Level-of-detail.Arg2-as-detail": {
-          "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "curie": "fwk_15w6vhaq",
+          "label": "PDTB Expansion.Level-of-detail",
+          "relationship": "broader"
+        },
+        "Expansion.Manner.Arg1-as-manner": {
+          "curie": "fwk_rxqc84x6",
+          "label": "PDTB Expansion.Manner",
+          "relationship": "broader"
+        },
+        "Expansion.Manner.Arg2-as-manner": {
+          "curie": "fwk_rxqc84x6",
+          "label": "PDTB Expansion.Manner",
+          "relationship": "broader"
+        },
+        "Expansion.Substitution.Arg1-as-subst": {
+          "curie": "fwk_nzpcjc86",
+          "label": "PDTB Expansion.Substitution",
+          "relationship": "broader"
+        },
+        "Expansion.Substitution.Arg2-as-subst": {
+          "curie": "fwk_nzpcjc86",
+          "label": "PDTB Expansion.Substitution",
           "relationship": "broader"
         },
         "Temporal.Asynchronous.Precedence": {
-          "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
-          "relationship": "exact"
+          "curie": "fwk_fdexzgen",
+          "label": "PDTB Temporal.Asynchronous (Precedence & Succession)",
+          "relationship": "broader"
         },
         "Temporal.Asynchronous.Succession": {
-          "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "curie": "fwk_fdexzgen",
+          "label": "PDTB Temporal.Asynchronous (Precedence & Succession)",
           "relationship": "broader"
         },
         "Temporal.Synchronous": {
-          "curie": "fwk_r8psfwmh",
-          "label": "Temporal Synchronous Co-Occurrence",
+          "curie": "fwk_dh6tqf41",
+          "label": "PDTB Temporal.Synchronous",
           "relationship": "exact"
         }
       },
       "unmapped_native_values": [
-        "Contingency.Purpose.Arg1-as-goal",
-        "Contingency.Purpose.Arg2-as-goal",
-        "Comparison.Similarity",
-        "Expansion.Conjunction",
         "Expansion.Disjunction",
+        "Expansion.Equivalence",
         "Expansion.Exception.Arg1-as-excpt",
-        "Expansion.Exception.Arg2-as-excpt",
-        "Expansion.Manner.Arg1-as-manner",
-        "Expansion.Manner.Arg2-as-manner",
-        "Expansion.Substitution.Arg1-as-subst",
-        "Expansion.Substitution.Arg2-as-subst"
+        "Expansion.Exception.Arg2-as-excpt"
       ]
     },
     "sdrt": {
@@ -1793,32 +2154,32 @@
       "native_to_curie": {
         "adversative": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "broader"
         },
         "causal": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "exact"
         },
         "contingency": {
           "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "label": "ISO DR-Core Condition",
           "relationship": "exact"
         },
         "elaboration": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "exact"
         },
         "explanation": {
           "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "label": "ISO DR-Core Epistemic Justification & Evidence",
           "relationship": "exact"
         },
         "restatement": {
           "curie": "fwk_gssj2nh9",
-          "label": "Summary & Synthesis Restatement",
+          "label": "ISO DR-Core Restatement & Equivalence",
           "relationship": "exact"
         }
       },
@@ -1904,67 +2265,67 @@
       "native_to_curie": {
         "adversative-antithesis": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "exact"
         },
         "adversative-concession": {
           "curie": "fwk_kz4am3vg",
-          "label": "Concessive Counter-Expectation",
+          "label": "ISO DR-Core Concession",
           "relationship": "exact"
         },
         "adversative-contrast": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "exact"
         },
         "causal-cause": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "broader"
         },
         "causal-result": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "broader"
         },
         "contingency-condition": {
           "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "label": "ISO DR-Core Condition",
           "relationship": "exact"
         },
         "elaboration-additional": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "elaboration-attribute": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "explanation-evidence": {
           "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "label": "ISO DR-Core Epistemic Justification & Evidence",
           "relationship": "exact"
         },
         "explanation-justify": {
           "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "label": "ISO DR-Core Epistemic Justification & Evidence",
           "relationship": "broader"
         },
         "joint-sequence": {
           "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "label": "ISO DR-Core Asynchronous Precedence",
           "relationship": "exact"
         },
         "restatement-partial": {
           "curie": "fwk_gssj2nh9",
-          "label": "Summary & Synthesis Restatement",
+          "label": "ISO DR-Core Restatement & Equivalence",
           "relationship": "broader"
         },
         "restatement-repetition": {
           "curie": "fwk_gssj2nh9",
-          "label": "Summary & Synthesis Restatement",
+          "label": "ISO DR-Core Restatement & Equivalence",
           "relationship": "broader"
         }
       },
@@ -1992,50 +2353,65 @@
     },
     "pdtb3_senses": {
       "curie_to_native": {
-        "fwk_0t8z5nqa": [
-          "Temporal.Asynchronous.Precedence",
-          "Temporal.Asynchronous.Succession"
-        ],
-        "fwk_1smby2jd": [
-          "Contingency.Cause.NegResult",
-          "Contingency.Cause.Reason",
-          "Contingency.Cause.Result"
-        ],
-        "fwk_cc5nhjyb": [
+        "fwk_15w6vhaq": [
           "Expansion.Level-of-detail.Arg1-as-detail",
           "Expansion.Level-of-detail.Arg2-as-detail"
         ],
-        "fwk_cw314xew": [
-          "Expansion.Instantiation.Arg1-as-instance",
-          "Expansion.Instantiation.Arg2-as-instance"
+        "fwk_1xnzzxdr": [
+          "Comparison.Similarity"
         ],
-        "fwk_gssj2nh9": [
-          "Expansion.Equivalence"
+        "fwk_3t5attrc": [
+          "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct",
+          "Comparison.Concession.Arg1-as-denier",
+          "Comparison.Concession.Arg2-as-denier"
         ],
-        "fwk_j1gctaht": [
-          "Comparison.Contrast"
-        ],
-        "fwk_k9y9yyp5": [
+        "fwk_4hv95ded": [
           "Contingency.Cause+Belief.Reason+Belief",
           "Contingency.Cause+Belief.Result+Belief",
           "Contingency.Cause+SpeechAct.Reason+SpeechAct",
           "Contingency.Cause+SpeechAct.Result+SpeechAct"
         ],
-        "fwk_kz4am3vg": [
-          "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct",
-          "Comparison.Concession.Arg1-as-denier",
-          "Comparison.Concession.Arg2-as-denier"
+        "fwk_9mr0nya9": [
+          "Expansion.Conjunction"
         ],
-        "fwk_r8psfwmh": [
-          "Temporal.Synchronous"
-        ],
-        "fwk_semb0zhd": [
+        "fwk_amw77j6f": [
           "Contingency.Condition+SpeechAct",
           "Contingency.Condition.Arg1-as-cond",
           "Contingency.Condition.Arg2-as-cond",
           "Contingency.Negative-condition+SpeechAct",
           "Contingency.Negative-condition.Arg1-as-negCond",
           "Contingency.Negative-condition.Arg2-as-negCond"
+        ],
+        "fwk_dh6tqf41": [
+          "Temporal.Synchronous"
+        ],
+        "fwk_fdexzgen": [
+          "Temporal.Asynchronous.Precedence",
+          "Temporal.Asynchronous.Succession"
+        ],
+        "fwk_fzj6ej96": [
+          "Contingency.Purpose.Arg1-as-goal",
+          "Contingency.Purpose.Arg2-as-goal"
+        ],
+        "fwk_nzpcjc86": [
+          "Expansion.Substitution.Arg1-as-subst",
+          "Expansion.Substitution.Arg2-as-subst"
+        ],
+        "fwk_qe15qh3r": [
+          "Comparison.Contrast"
+        ],
+        "fwk_rxqc84x6": [
+          "Expansion.Manner.Arg1-as-manner",
+          "Expansion.Manner.Arg2-as-manner"
+        ],
+        "fwk_s828wgsx": [
+          "Contingency.Cause.NegResult",
+          "Contingency.Cause.Reason",
+          "Contingency.Cause.Result"
+        ],
+        "fwk_z0a4wk2v": [
+          "Expansion.Instantiation.Arg1-as-instance",
+          "Expansion.Instantiation.Arg2-as-instance"
         ]
       },
       "declared_inventory": [
@@ -2079,143 +2455,171 @@
       "matching": "exact_key",
       "native_to_curie": {
         "Comparison.Concession+SpeechAct.Arg2-as-denier+SpeechAct": {
-          "curie": "fwk_kz4am3vg",
-          "label": "Concessive Counter-Expectation",
+          "curie": "fwk_3t5attrc",
+          "label": "PDTB Comparison.Concession",
           "relationship": "broader"
         },
         "Comparison.Concession.Arg1-as-denier": {
-          "curie": "fwk_kz4am3vg",
-          "label": "Concessive Counter-Expectation",
+          "curie": "fwk_3t5attrc",
+          "label": "PDTB Comparison.Concession",
           "relationship": "broader"
         },
         "Comparison.Concession.Arg2-as-denier": {
-          "curie": "fwk_kz4am3vg",
-          "label": "Concessive Counter-Expectation",
+          "curie": "fwk_3t5attrc",
+          "label": "PDTB Comparison.Concession",
           "relationship": "broader"
         },
         "Comparison.Contrast": {
-          "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "curie": "fwk_qe15qh3r",
+          "label": "PDTB Comparison.Contrast",
+          "relationship": "exact"
+        },
+        "Comparison.Similarity": {
+          "curie": "fwk_1xnzzxdr",
+          "label": "PDTB Comparison.Similarity",
           "relationship": "exact"
         },
         "Contingency.Cause+Belief.Reason+Belief": {
-          "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "curie": "fwk_4hv95ded",
+          "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct",
           "relationship": "broader"
         },
         "Contingency.Cause+Belief.Result+Belief": {
-          "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "curie": "fwk_4hv95ded",
+          "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct",
           "relationship": "broader"
         },
         "Contingency.Cause+SpeechAct.Reason+SpeechAct": {
-          "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "curie": "fwk_4hv95ded",
+          "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct",
           "relationship": "broader"
         },
         "Contingency.Cause+SpeechAct.Result+SpeechAct": {
-          "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "curie": "fwk_4hv95ded",
+          "label": "PDTB Contingency.Cause+Belief & Cause+SpeechAct",
           "relationship": "broader"
         },
         "Contingency.Cause.NegResult": {
-          "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "curie": "fwk_s828wgsx",
+          "label": "PDTB Contingency.Cause (Reason, Result & NegResult)",
           "relationship": "broader"
         },
         "Contingency.Cause.Reason": {
-          "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "curie": "fwk_s828wgsx",
+          "label": "PDTB Contingency.Cause (Reason, Result & NegResult)",
           "relationship": "broader"
         },
         "Contingency.Cause.Result": {
-          "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
-          "relationship": "exact"
+          "curie": "fwk_s828wgsx",
+          "label": "PDTB Contingency.Cause (Reason, Result & NegResult)",
+          "relationship": "broader"
         },
         "Contingency.Condition+SpeechAct": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Condition.Arg1-as-cond": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Condition.Arg2-as-cond": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Negative-condition+SpeechAct": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Negative-condition.Arg1-as-negCond": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
         "Contingency.Negative-condition.Arg2-as-negCond": {
-          "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "curie": "fwk_amw77j6f",
+          "label": "PDTB Contingency.Condition & Negative-condition",
           "relationship": "broader"
         },
-        "Expansion.Equivalence": {
-          "curie": "fwk_gssj2nh9",
-          "label": "Summary & Synthesis Restatement",
+        "Contingency.Purpose.Arg1-as-goal": {
+          "curie": "fwk_fzj6ej96",
+          "label": "PDTB Contingency.Purpose",
           "relationship": "broader"
+        },
+        "Contingency.Purpose.Arg2-as-goal": {
+          "curie": "fwk_fzj6ej96",
+          "label": "PDTB Contingency.Purpose",
+          "relationship": "broader"
+        },
+        "Expansion.Conjunction": {
+          "curie": "fwk_9mr0nya9",
+          "label": "PDTB Expansion.Conjunction",
+          "relationship": "exact"
         },
         "Expansion.Instantiation.Arg1-as-instance": {
-          "curie": "fwk_cw314xew",
-          "label": "Concrete Instantiation",
+          "curie": "fwk_z0a4wk2v",
+          "label": "PDTB Expansion.Instantiation",
           "relationship": "broader"
         },
         "Expansion.Instantiation.Arg2-as-instance": {
-          "curie": "fwk_cw314xew",
-          "label": "Concrete Instantiation",
+          "curie": "fwk_z0a4wk2v",
+          "label": "PDTB Expansion.Instantiation",
           "relationship": "broader"
         },
         "Expansion.Level-of-detail.Arg1-as-detail": {
-          "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "curie": "fwk_15w6vhaq",
+          "label": "PDTB Expansion.Level-of-detail",
           "relationship": "broader"
         },
         "Expansion.Level-of-detail.Arg2-as-detail": {
-          "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "curie": "fwk_15w6vhaq",
+          "label": "PDTB Expansion.Level-of-detail",
+          "relationship": "broader"
+        },
+        "Expansion.Manner.Arg1-as-manner": {
+          "curie": "fwk_rxqc84x6",
+          "label": "PDTB Expansion.Manner",
+          "relationship": "broader"
+        },
+        "Expansion.Manner.Arg2-as-manner": {
+          "curie": "fwk_rxqc84x6",
+          "label": "PDTB Expansion.Manner",
+          "relationship": "broader"
+        },
+        "Expansion.Substitution.Arg1-as-subst": {
+          "curie": "fwk_nzpcjc86",
+          "label": "PDTB Expansion.Substitution",
+          "relationship": "broader"
+        },
+        "Expansion.Substitution.Arg2-as-subst": {
+          "curie": "fwk_nzpcjc86",
+          "label": "PDTB Expansion.Substitution",
           "relationship": "broader"
         },
         "Temporal.Asynchronous.Precedence": {
-          "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
-          "relationship": "exact"
+          "curie": "fwk_fdexzgen",
+          "label": "PDTB Temporal.Asynchronous (Precedence & Succession)",
+          "relationship": "broader"
         },
         "Temporal.Asynchronous.Succession": {
-          "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "curie": "fwk_fdexzgen",
+          "label": "PDTB Temporal.Asynchronous (Precedence & Succession)",
           "relationship": "broader"
         },
         "Temporal.Synchronous": {
-          "curie": "fwk_r8psfwmh",
-          "label": "Temporal Synchronous Co-Occurrence",
+          "curie": "fwk_dh6tqf41",
+          "label": "PDTB Temporal.Synchronous",
           "relationship": "exact"
         }
       },
       "unmapped_native_values": [
-        "Contingency.Purpose.Arg1-as-goal",
-        "Contingency.Purpose.Arg2-as-goal",
-        "Comparison.Similarity",
-        "Expansion.Conjunction",
         "Expansion.Disjunction",
+        "Expansion.Equivalence",
         "Expansion.Exception.Arg1-as-excpt",
-        "Expansion.Exception.Arg2-as-excpt",
-        "Expansion.Manner.Arg1-as-manner",
-        "Expansion.Manner.Arg2-as-manner",
-        "Expansion.Substitution.Arg1-as-subst",
-        "Expansion.Substitution.Arg2-as-subst"
+        "Expansion.Exception.Arg2-as-excpt"
       ]
     },
     "rst_dt_coarse": {
@@ -2267,42 +2671,42 @@
       "native_to_curie": {
         "cause": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "exact"
         },
         "comparison": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "broader"
         },
         "condition": {
           "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "label": "ISO DR-Core Condition",
           "relationship": "exact"
         },
         "contrast": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "exact"
         },
         "elaboration": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "exact"
         },
         "explanation": {
           "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "label": "ISO DR-Core Epistemic Justification & Evidence",
           "relationship": "exact"
         },
         "summary": {
           "curie": "fwk_gssj2nh9",
-          "label": "Summary & Synthesis Restatement",
+          "label": "ISO DR-Core Restatement & Equivalence",
           "relationship": "exact"
         },
         "temporal": {
           "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "label": "ISO DR-Core Asynchronous Precedence",
           "relationship": "broader"
         }
       },
@@ -2435,152 +2839,152 @@
       "native_to_curie": {
         "antithesis": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "exact"
         },
         "cause": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "broader"
         },
         "cause-result": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "exact"
         },
         "comparison": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "broader"
         },
         "concession": {
           "curie": "fwk_kz4am3vg",
-          "label": "Concessive Counter-Expectation",
+          "label": "ISO DR-Core Concession",
           "relationship": "exact"
         },
         "condition": {
           "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "label": "ISO DR-Core Condition",
           "relationship": "exact"
         },
         "consequence": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "broader"
         },
         "contingency": {
           "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "label": "ISO DR-Core Condition",
           "relationship": "broader"
         },
         "contrast": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "exact"
         },
         "definition": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "elaboration-additional": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "elaboration-general-specific": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "elaboration-object-attribute": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "elaboration-part-whole": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "elaboration-process-step": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "elaboration-set-member": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "broader"
         },
         "evidence": {
           "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "label": "ISO DR-Core Epistemic Justification & Evidence",
           "relationship": "exact"
         },
         "example": {
           "curie": "fwk_cw314xew",
-          "label": "Concrete Instantiation",
+          "label": "ISO DR-Core Instantiation",
           "relationship": "exact"
         },
         "explanation-argumentative": {
           "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "label": "ISO DR-Core Epistemic Justification & Evidence",
           "relationship": "broader"
         },
         "hypothetical": {
           "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "label": "ISO DR-Core Condition",
           "relationship": "broader"
         },
         "inverted-sequence": {
           "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "label": "ISO DR-Core Asynchronous Precedence",
           "relationship": "broader"
         },
         "otherwise": {
           "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "label": "ISO DR-Core Condition",
           "relationship": "broader"
         },
         "reason": {
           "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "label": "ISO DR-Core Epistemic Justification & Evidence",
           "relationship": "broader"
         },
         "restatement": {
           "curie": "fwk_gssj2nh9",
-          "label": "Summary & Synthesis Restatement",
+          "label": "ISO DR-Core Restatement & Equivalence",
           "relationship": "exact"
         },
         "result": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "broader"
         },
         "sequence": {
           "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "label": "ISO DR-Core Asynchronous Precedence",
           "relationship": "exact"
         },
         "summary": {
           "curie": "fwk_gssj2nh9",
-          "label": "Summary & Synthesis Restatement",
+          "label": "ISO DR-Core Restatement & Equivalence",
           "relationship": "exact"
         },
         "temporal-after": {
           "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "label": "ISO DR-Core Asynchronous Precedence",
           "relationship": "broader"
         },
         "temporal-before": {
           "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "label": "ISO DR-Core Asynchronous Precedence",
           "relationship": "exact"
         },
         "temporal-same-time": {
           "curie": "fwk_r8psfwmh",
-          "label": "Temporal Synchronous Co-Occurrence",
+          "label": "ISO DR-Core Synchrony",
           "relationship": "exact"
         }
       },
@@ -2647,32 +3051,32 @@
       "native_to_curie": {
         "consequence": {
           "curie": "fwk_semb0zhd",
-          "label": "Conditional Contingency",
+          "label": "ISO DR-Core Condition",
           "relationship": "exact"
         },
         "contrast": {
           "curie": "fwk_j1gctaht",
-          "label": "Antithesis & Direct Contrast",
+          "label": "ISO DR-Core Contrast",
           "relationship": "exact"
         },
         "elaboration": {
           "curie": "fwk_cc5nhjyb",
-          "label": "Hierarchical Elaboration",
+          "label": "ISO DR-Core Elaboration (Expansion)",
           "relationship": "exact"
         },
         "explanation": {
           "curie": "fwk_k9y9yyp5",
-          "label": "Pragmatic Evidence & Justification",
+          "label": "ISO DR-Core Epistemic Justification & Evidence",
           "relationship": "exact"
         },
         "narration": {
           "curie": "fwk_0t8z5nqa",
-          "label": "Temporal Asynchronous Precedence",
+          "label": "ISO DR-Core Asynchronous Precedence",
           "relationship": "broader"
         },
         "result": {
           "curie": "fwk_1smby2jd",
-          "label": "Causal Result & Consequence",
+          "label": "ISO DR-Core Cause (Reason & Result)",
           "relationship": "exact"
         }
       },
@@ -2688,5 +3092,5 @@
   },
   "scheme": "https://steve-allison.github.io/Central_Configs/v6",
   "source": "../Central_Configs/dist/central.sqlite",
-  "source_sha256": "8c2742dd8bc7f2acd40b7cf72aa45ec20548f3fb5a452a0ac4e58dc3fcd47951"
+  "source_sha256": "e2fddad1fc9b1d76e833c8bffb5b6f19a0adfea7c82788002c4db90a94455762"
 }

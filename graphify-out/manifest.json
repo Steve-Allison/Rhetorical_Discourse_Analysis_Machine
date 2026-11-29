@@ -168,8 +168,8 @@
     "semantic_hash": ""
   },
   "rdam/resources/framework-identities.json": {
-    "mtime": 1795815567.7365346,
-    "seen": 1795853374.0936818,
+    "mtime": 1795856481.0732794,
+    "seen": 1795860203.780896,
     "ast_hash": "235c940f1ef7eb19af3b84e563196eff",
     "semantic_hash": ""
   },
@@ -5670,9 +5670,9 @@
     "semantic_hash": ""
   },
   "rdam/resources/discourse-concepts.json": {
-    "mtime": 1795815568.3832397,
-    "seen": 1795853374.0936809,
-    "ast_hash": "4a93c34e9d711b3147ab9937fa6fe440",
+    "mtime": 1795856482.067005,
+    "seen": 1795860203.780895,
+    "ast_hash": "80eebb3121e28478dee12a3709f418be",
     "semantic_hash": ""
   },
   "tests/machine/test_discourse_projection.py": {
@@ -5682,9 +5682,9 @@
     "semantic_hash": ""
   },
   "tools/ontology/project_discourse_concepts.py": {
-    "mtime": 1795805927.8230245,
-    "seen": 1795853374.0938969,
-    "ast_hash": "aa78404bcf20a4911c4df59cca6e9038",
+    "mtime": 1795856457.7033255,
+    "seen": 1795860203.781109,
+    "ast_hash": "db681fbe83fe69c912a08e3e15db5dcf",
     "semantic_hash": ""
   },
   "rdam/ontology.py": {
@@ -5694,9 +5694,9 @@
     "semantic_hash": ""
   },
   "rdam/resources/technique-concepts.json": {
-    "mtime": 1795815568.3858356,
-    "seen": 1795853374.0936818,
-    "ast_hash": "f834092a752c88aa939ddba5254182e1",
+    "mtime": 1795856482.0679476,
+    "seen": 1795860203.780896,
+    "ast_hash": "1d99c45cfd053279eaae41d960f0ba9c",
     "semantic_hash": ""
   },
   "rdam/resources/walton-crosswalk.json": {
@@ -6534,9 +6534,9 @@
     "semantic_hash": ""
   },
   "rdam/resources/concept-index.json": {
-    "mtime": 1795815568.8978977,
-    "seen": 1795853374.0936809,
-    "ast_hash": "89faf5d544896dfbb1df65c0441d86e3",
+    "mtime": 1795856482.6092463,
+    "seen": 1795860203.780894,
+    "ast_hash": "5137b37b03c92788398e399b85b3f490",
     "semantic_hash": ""
   },
   "tests/ingest/test_doclang_track.py": {
@@ -6954,9 +6954,9 @@
     "semantic_hash": ""
   },
   "tests/concepts/test_golden_grounding.py": {
-    "mtime": 1795805927.113578,
-    "seen": 1795853374.093768,
-    "ast_hash": "0f4c2c5a94e00a722472547eb08cef83",
+    "mtime": 1795856559.2404702,
+    "seen": 1795860203.780981,
+    "ast_hash": "7e31530bbf0a11f1fd2fc66bcd7e17a8",
     "semantic_hash": ""
   }
 }

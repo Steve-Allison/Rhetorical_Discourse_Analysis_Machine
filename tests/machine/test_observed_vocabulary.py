@@ -22,11 +22,11 @@ def test_pdtb_senses_resolve_via_explicit_lookup_table() -> None:
     unmapped = {item.native_value for item in alignment.unmapped}
     assert set(mapped).isdisjoint(unmapped)
     assert set(mapped) | unmapped == set(native)
-    assert mapped["Contingency.Cause.Result"].concept_id == "fwk_1smby2jd"
-    assert mapped["Comparison.Contrast"].concept_id == "fwk_j1gctaht"
+    assert mapped["Contingency.Cause.Result"].concept_id == "fwk_s828wgsx"
+    assert mapped["Comparison.Contrast"].concept_id == "fwk_qe15qh3r"
     direct = lookup_curie_for_native("pdtb3_senses", "Comparison.Contrast")
-    assert direct is not None and direct.concept_id == "fwk_j1gctaht"
-    assert "Comparison.Contrast" in lookup_native_for_curie("pdtb3_senses", "fwk_j1gctaht")
+    assert direct is not None and direct.concept_id == "fwk_qe15qh3r"
+    assert "Comparison.Contrast" in lookup_native_for_curie("pdtb3_senses", "fwk_qe15qh3r")
 
 
 def test_sdrt_preserves_unknown_labels_without_guessing_synonyms() -> None:

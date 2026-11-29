@@ -33,7 +33,19 @@ CENTRAL = (ROOT / CENTRAL_ROOT).resolve()
 
 
 def test_packaged_discourse_projection_matches_central_sqlite() -> None:
-    assert (ROOT / OUTPUT).read_text(encoding="utf-8") == render(project(CENTRAL))
+    projected = project(CENTRAL)
+    assert (ROOT / OUTPUT).read_text(encoding="utf-8") == render(projected)
+    assert {
+        "framework_dimensions",
+        "discourse_signals",
+        "discourse_referent_roles",
+        "illocutionary_acts",
+    } <= set(projected["collections"])
+    assert len(projected["crosswalk_mappings"]) >= 50
+    assert any(
+        cw["relation"] == "close_match" and cw["residual_difference"]
+        for cw in projected["crosswalk_mappings"]
+    )
 
 
 def test_toulmin_guide_resolves_every_native_role_to_v6_identifiers() -> None:
@@ -68,11 +80,13 @@ def test_pdtb_vocabulary_maps_supported_senses_and_tracks_unmapped_explicitly() 
     mapped = {mapping.native_value: mapping for mapping in alignment.mappings}
     assert set(mapped).isdisjoint(alignment.unmapped_native_values)
     assert set(mapped) | set(alignment.unmapped_native_values) == {sense.value for sense in PdtbSense}
-    assert mapped[PdtbSense.COMPARISON_CONTRAST].concept_id == "fwk_j1gctaht"
+    assert mapped[PdtbSense.COMPARISON_CONTRAST].concept_id == "fwk_qe15qh3r"
     assert mapped[PdtbSense.COMPARISON_CONTRAST].relationship == "exact"
-    assert mapped[PdtbSense.CONTINGENCY_CAUSE_RESULT].concept_id == "fwk_1smby2jd"
-    assert mapped[PdtbSense.CONTINGENCY_CAUSE_RESULT].relationship == "exact"
-    assert "Expansion.Conjunction" in alignment.unmapped_native_values
+    assert mapped[PdtbSense.CONTINGENCY_CAUSE_RESULT].concept_id == "fwk_s828wgsx"
+    assert mapped[PdtbSense.CONTINGENCY_CAUSE_RESULT].relationship == "broader"
+    assert mapped[PdtbSense.EXPANSION_CONJUNCTION].concept_id == "fwk_9mr0nya9"
+    assert mapped[PdtbSense.EXPANSION_CONJUNCTION].relationship == "exact"
+    assert "Expansion.Disjunction" in alignment.unmapped_native_values
     payload = alignment.model_dump()
     payload["mappings"][0]["relationship"] = (
         "broader" if payload["mappings"][0]["relationship"] == "exact" else "exact"

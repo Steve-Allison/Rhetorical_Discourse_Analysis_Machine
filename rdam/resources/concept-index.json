@@ -17,6 +17,14 @@
   ],
   "resources": [
     {
+      "curie": "ent_04e0yq9v",
+      "pref_label": "Motion Graphics Templates in After Effects",
+      "definition": "Reusable parameter-locked `.mogrt` motion-design packaging capability authored in Adobe After Effects so Premiere Pro video editors customise titles and lower-thirds without breaking brand animation rules.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_064pqw2e",
       "pref_label": "Credential Transparency Description Language",
       "definition": "Linked-data vocabulary (CTDL and CTDL-ASN) for modelling credentials, competency frameworks, analytic rubrics, criterion levels, and transfer value.",
@@ -29,6 +37,22 @@
       "pref_label": "Adobe Experience Manager Sites",
       "definition": "Enterprise web and headless content management application within Adobe Experience Manager supporting multi-site, multi-locale authoring and Edge Delivery Services.",
       "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_0efyhk7c",
+      "pref_label": "Clean-Room Audience Overlap & Activation in RTCDP Collaboration",
+      "definition": "Privacy-preserving advertiser-publisher identity match, reach-extension, and closed-loop ad measurement capability inside Adobe Real-Time CDP Collaboration.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_0hph4jed",
+      "pref_label": "Adobe Experience Platform Query Service",
+      "definition": "Serverless ANSI SQL interactive and scheduled query engine executing over XDM datasets in the Adobe Experience Platform Data Lake for BI connectivity and ad-hoc analysis.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -89,6 +113,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_18ytsd5g",
+      "pref_label": "Prompt & Citation Share-of-Voice Analytics in Brand Visibility",
+      "definition": "Multi-engine prompt simulation, brand-mention sentiment, and citation-source gap diagnostics capability inside Adobe Brand Visibility measuring representation across generative answer engines.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_1b272xk0",
       "pref_label": "Adobe Premiere Pro",
       "definition": "Non-linear timeline video editing, colour grading, audio mixing, and Firefly Generative Extend post-production application in Creative Cloud.",
@@ -121,6 +153,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_1t1gqpdx",
+      "pref_label": "Marketo Measure Multi-Touch Attribution",
+      "definition": "W-shaped, full-path, and custom algorithmic B2B revenue attribution capability in Adobe Marketo Measure linking online and offline buyer touchpoints to CRM pipeline stages.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_1t36f1j9",
       "pref_label": "Workflow Optimization Agent",
       "definition": "CX Enterprise agent detecting bottlenecks, balancing resource capacity, and streamlining marketing approvals in Adobe Workfront.",
@@ -140,6 +180,14 @@
       "curie": "ent_20sdbxvg",
       "pref_label": "Adobe Commerce Live Search",
       "definition": "AI-powered facet merchandising, synonym rules, and sub-second storefront search capability in Adobe Commerce and Commerce Optimizer.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_2cjn820j",
+      "pref_label": "Buying-Group Completeness Scoring in AJO B2B",
+      "definition": "Role-based buying-committee coverage and engagement-completeness scoring capability in Adobe Journey Optimizer B2B Edition and Real-Time CDP B2B Edition identifying missing decision roles on active opportunities.",
       "collection_name": "capability",
       "status": "active",
       "replaced_by": null
@@ -187,8 +235,16 @@
     {
       "curie": "ent_2ygn4wq2",
       "pref_label": "Adobe Product Analytics",
-      "definition": "Self-service product-growth, cohort-retention, funnel, and feature- adoption analytics application built on Customer Journey Analytics and AEP.",
+      "definition": "Self-service product-growth, cohort-retention, funnel, and feature-adoption analytics application built on Customer Journey Analytics and AEP.",
       "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_31cwjzav",
+      "pref_label": "Adobe Target Recommendations",
+      "definition": "Collaborative-filtering, behavioural, and catalogue-affinity item recommendation capability in Adobe Target surfacing personalised next-best products, articles, and media.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -289,6 +345,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_4x7pyc74",
+      "pref_label": "Adaptive Forms in Adobe Experience Manager",
+      "definition": "Dynamic, schema-bound responsive digital enrolment and regulated-document capture capability in Adobe Experience Manager Forms supporting WCAG-compliant citizen and customer intake.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_4zmktyxx",
       "pref_label": "Adobe Photoshop (web)",
       "definition": "Browser-hosted cloud-document editing and Generative Fill surface of Adobe Photoshop.",
@@ -353,9 +417,17 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_618jwkr7",
+      "pref_label": "Content Credentials Verification",
+      "definition": "Cryptographic C2PA manifest inspection and cloud-durable provenance recovery capability across Adobe Firefly, AEM Assets, and Content Authenticity Inspect verifying asset origin and generative AI edit history.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_64atmdch",
       "pref_label": "ISO 24617-8 Core Discourse Relations",
-      "definition": "International semantic annotation standard (DR-Core) defining interoperable coherence relations across Rhetorical Structure Theory and the Penn Discourse Treebank.",
+      "definition": "International semantic annotation standard (DR-Core) defining interoperable coherence relations across Rhetorical Structure Theory, Segmented Discourse Representation Theory, and the Penn Discourse Treebank.",
       "collection_name": "technical_standard",
       "status": "active",
       "replaced_by": null
@@ -465,9 +537,25 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_851gk77b",
+      "pref_label": "Anomaly Detection & Contribution Analysis",
+      "definition": "Statistical time-series anomaly alerting and automated root-cause Contribution Analysis capability inside Analysis Workspace across Customer Journey Analytics and Adobe Analytics.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_85er88j7",
       "pref_label": "PDF Spaces",
       "definition": "Multi-document collaborative workspace in Adobe Acrobat Studio where teams and Acrobat AI Assistant reason across curated document collections with linked citations.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_87m0w0yr",
+      "pref_label": "Acrobat AI Assistant Contract Intelligence",
+      "definition": "Clause-level obligation extraction, multi-version discrepancy detection, and citation-linked contract review capability in Adobe Acrobat AI Assistant and Acrobat Studio.",
       "collection_name": "capability",
       "status": "active",
       "replaced_by": null
@@ -499,7 +587,7 @@
     {
       "curie": "ent_8pknzr13",
       "pref_label": "Experience API",
-      "definition": "IEEE 9274.1.1 / ADL learning-record specification (xAPI) capturing actor- verb-object behavioural telemetry across simulations, courses, and job workflows.",
+      "definition": "IEEE 9274.1.1 / ADL learning-record specification (xAPI) capturing actor-verb-object behavioural telemetry across simulations, courses, and job workflows.",
       "collection_name": "technical_standard",
       "status": "active",
       "replaced_by": null
@@ -699,7 +787,7 @@
     {
       "curie": "ent_bz8yvvvb",
       "pref_label": "1EdTech LTI 1.3",
-      "definition": "Learning Tools Interoperability 1.3 and LTI Advantage security and grade- passback standard connecting learning platforms with external tools.",
+      "definition": "Learning Tools Interoperability 1.3 and LTI Advantage security and grade-passback standard connecting learning platforms with external tools.",
       "collection_name": "technical_standard",
       "status": "active",
       "replaced_by": null
@@ -779,7 +867,7 @@
     {
       "curie": "ent_dj7bdvw1",
       "pref_label": "Firefly AI Assistant",
-      "definition": "Conversational creative partner inside Adobe Firefly orchestrating multi- step ideation, asset refinement, and Creative Cloud handoffs.",
+      "definition": "Conversational creative partner inside Adobe Firefly orchestrating multi-step ideation, asset refinement, and Creative Cloud handoffs.",
       "collection_name": "ai_agent",
       "status": "active",
       "replaced_by": null
@@ -873,6 +961,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_eg9619j0",
+      "pref_label": "Adobe Firefly Boards",
+      "definition": "Collaborative infinite-canvas AI moodboarding, visual remixing, and multi-model creative direction capability inside Adobe Firefly.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_esnzbacy",
       "pref_label": "Optimizely",
       "definition": "Web experimentation, content management, and digital experience platform vendor competing with Adobe Target and AEM Sites.",
@@ -933,6 +1029,14 @@
       "pref_label": "Adobe Experience Platform",
       "definition": "Foundational real-time data, identity, governance, and agentic orchestration platform standardising customer data in XDM schemas for native applications including Real-Time CDP, Journey Optimizer, and Customer Journey Analytics.",
       "collection_name": "offering",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_fq8qafqk",
+      "pref_label": "Auto-Target & Auto-Allocate in Adobe Target",
+      "definition": "Multi-armed-bandit traffic allocation and ensemble machine-learning individualised experience selection capability in Adobe Target accelerating conversion lift.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -1027,7 +1131,7 @@
     {
       "curie": "ent_j139s637",
       "pref_label": "ChatGPT Ads in GenStudio",
-      "definition": "Workflow in Adobe GenStudio for Performance Marketing generating brand- checked conversational ChatGPT ad variants and publishing them to OpenAI Ads Manager in a staged off state.",
+      "definition": "Workflow in Adobe GenStudio for Performance Marketing generating brand-checked conversational ChatGPT ad variants and publishing them to OpenAI Ads Manager in a staged off state.",
       "collection_name": "capability",
       "status": "active",
       "replaced_by": null
@@ -1225,6 +1329,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_ng8hkcbx",
+      "pref_label": "Adobe Express Brand Kits",
+      "definition": "Governed brand-identity package capability in Adobe Express and GenStudio locking approved fonts, colour tokens, logos, and template regions for business self-service.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_nr5xzm6v",
       "pref_label": "Acrobat Sign Mega Sign",
       "definition": "Bulk personalised electronic-signature dispatch capability in Adobe Acrobat Sign sending individual legally binding agreements to hundreds of recipients simultaneously.",
@@ -1277,6 +1389,14 @@
       "pref_label": "Sitecore",
       "definition": "Enterprise content management and composable digital experience vendor competing with Adobe Experience Manager and Adobe Commerce.",
       "collection_name": "organisation",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_pb8xxhz1",
+      "pref_label": "Adobe Workfront Scenario Planner",
+      "definition": "Strategic FTE, budget, and cross-initiative resource-capacity modelling capability in Adobe Workfront comparing candidate portfolio plans side by side before committing execution.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -1337,9 +1457,17 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_qe2dsfsn",
+      "pref_label": "Journey Canvas & In-App Messaging in AJO",
+      "definition": "Visual state-machine orchestration canvas and native mobile in-app, push, email, SMS, and web message execution capability in Adobe Journey Optimizer.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_qgvpyryp",
       "pref_label": "1EdTech CASE 1.1",
-      "definition": "Competencies and Academic Standards Exchange specification for machine- readable learning objectives, rubrics, and curriculum alignments.",
+      "definition": "Competencies and Academic Standards Exchange specification for machine-readable learning objectives, rubrics, and curriculum alignments.",
       "collection_name": "technical_standard",
       "status": "active",
       "replaced_by": null
@@ -1769,6 +1897,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_wdbr3xv1",
+      "pref_label": "Generative Remove & AI Denoise in Lightroom",
+      "definition": "Non-destructive sensor-noise reduction and Firefly-powered distraction removal capability in Adobe Lightroom and Adobe Camera Raw with automatic Content Credentials.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_wdy02b41",
       "pref_label": "Adobe PDF Extract API",
       "definition": "AI-powered document-structure extraction API converting complex PDFs into reading-order JSON, tables, and figures for RAG and analytics pipelines.",
@@ -1845,6 +1981,14 @@
       "pref_label": "Anthropic",
       "definition": "AI safety and frontier model company developing the Claude model family and originating the open Model Context Protocol (MCP).",
       "collection_name": "organisation",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
+      "curie": "ent_xkqys2rh",
+      "pref_label": "Firefly Translate Video & Audio",
+      "definition": "Multilingual AI voice dubbing, translation, and lip-sync localisation capability in Adobe Firefly and Adobe Firefly Services preserving speaker vocal timbre across target languages.",
+      "collection_name": "capability",
       "status": "active",
       "replaced_by": null
     },
@@ -1945,6 +2089,14 @@
       "replaced_by": null
     },
     {
+      "curie": "ent_zd68py4x",
+      "pref_label": "Text to Image in InDesign",
+      "definition": "Firefly-powered layout-frame image synthesis and Generative Expand capability inside Adobe InDesign fitting editorial spreads with automatic C2PA Content Credentials.",
+      "collection_name": "capability",
+      "status": "active",
+      "replaced_by": null
+    },
+    {
       "curie": "ent_zq2kka1t",
       "pref_label": "Site Optimization Agent",
       "definition": "CX Enterprise agent continuously auditing web traffic, broken experiences, Core Web Vitals, and conversion drop-offs in AEM Sites Optimizer.",
@@ -1995,6 +2147,42 @@
   ],
   "entries": [
     {
+      "curie": "ent_04e0yq9v",
+      "pref_label": "Motion Graphics Templates in After Effects",
+      "collection_name": "capability",
+      "surface": "After Effects Motion Graphics Templates",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_04e0yq9v",
+      "pref_label": "Motion Graphics Templates in After Effects",
+      "collection_name": "capability",
+      "surface": "MOGRT",
+      "match_policy": "case_exact",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_04e0yq9v",
+      "pref_label": "Motion Graphics Templates in After Effects",
+      "collection_name": "capability",
+      "surface": "Motion Graphics Templates in After Effects",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_064pqw2e",
       "pref_label": "Credential Transparency Description Language",
       "collection_name": "technical_standard",
@@ -2039,6 +2227,72 @@
       "case_sensitive": false,
       "anchor_window_tokens": 25,
       "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_0efyhk7c",
+      "pref_label": "Clean-Room Audience Overlap & Activation in RTCDP Collaboration",
+      "collection_name": "capability",
+      "surface": "Clean-Room Audience Overlap & Activation in RTCDP Collaboration",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_0efyhk7c",
+      "pref_label": "Clean-Room Audience Overlap & Activation in RTCDP Collaboration",
+      "collection_name": "capability",
+      "surface": "RTCDP Clean-Room Audience Overlap",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_0hph4jed",
+      "pref_label": "Adobe Experience Platform Query Service",
+      "collection_name": "capability",
+      "surface": "AEP Query Service",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_0hph4jed",
+      "pref_label": "Adobe Experience Platform Query Service",
+      "collection_name": "capability",
+      "surface": "Adobe Experience Platform Query Service",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_0hph4jed",
+      "pref_label": "Adobe Experience Platform Query Service",
+      "collection_name": "capability",
+      "surface": "Query Service",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Adobe",
+        "AEP",
+        "Experience Platform",
+        "Data Distiller",
+        "XDM"
+      ],
       "negative_phrases": [],
       "requires_llm_disambiguation": false
     },
@@ -2205,6 +2459,30 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_18ytsd5g",
+      "pref_label": "Prompt & Citation Share-of-Voice Analytics in Brand Visibility",
+      "collection_name": "capability",
+      "surface": "Brand Visibility Citation Analytics",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_18ytsd5g",
+      "pref_label": "Prompt & Citation Share-of-Voice Analytics in Brand Visibility",
+      "collection_name": "capability",
+      "surface": "Prompt & Citation Share-of-Voice Analytics in Brand Visibility",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_1b272xk0",
       "pref_label": "Adobe Premiere Pro",
       "collection_name": "offering",
@@ -2301,6 +2579,30 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_1t1gqpdx",
+      "pref_label": "Marketo Measure Multi-Touch Attribution",
+      "collection_name": "capability",
+      "surface": "Bizible Multi-Touch Attribution",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_1t1gqpdx",
+      "pref_label": "Marketo Measure Multi-Touch Attribution",
+      "collection_name": "capability",
+      "surface": "Marketo Measure Multi-Touch Attribution",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_1t36f1j9",
       "pref_label": "Workflow Optimization Agent",
       "collection_name": "ai_agent",
@@ -2357,6 +2659,30 @@
       "pref_label": "Adobe Commerce Live Search",
       "collection_name": "capability",
       "surface": "Adobe Commerce Live Search",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_2cjn820j",
+      "pref_label": "Buying-Group Completeness Scoring in AJO B2B",
+      "collection_name": "capability",
+      "surface": "AJO B2B Buying-Group Completeness",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_2cjn820j",
+      "pref_label": "Buying-Group Completeness Scoring in AJO B2B",
+      "collection_name": "capability",
+      "surface": "Buying-Group Completeness Scoring in AJO B2B",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -2498,6 +2824,36 @@
       "case_sensitive": false,
       "anchor_window_tokens": 25,
       "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_31cwjzav",
+      "pref_label": "Adobe Target Recommendations",
+      "collection_name": "capability",
+      "surface": "Adobe Target Recommendations",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_31cwjzav",
+      "pref_label": "Adobe Target Recommendations",
+      "collection_name": "capability",
+      "surface": "Target Recommendations",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Adobe",
+        "Adobe Target",
+        "AEP",
+        "mbox",
+        "Web SDK"
+      ],
       "negative_phrases": [],
       "requires_llm_disambiguation": false
     },
@@ -2725,6 +3081,30 @@
       "pref_label": "Adobe Campaign",
       "collection_name": "offering",
       "surface": "Neolane",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_4x7pyc74",
+      "pref_label": "Adaptive Forms in Adobe Experience Manager",
+      "collection_name": "capability",
+      "surface": "AEM Adaptive Forms",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_4x7pyc74",
+      "pref_label": "Adaptive Forms in Adobe Experience Manager",
+      "collection_name": "capability",
+      "surface": "Adaptive Forms in Adobe Experience Manager",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -2972,6 +3352,30 @@
       "pref_label": "Braze Customer Engagement Platform",
       "collection_name": "offering",
       "surface": "Braze Customer Engagement Platform",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_618jwkr7",
+      "pref_label": "Content Credentials Verification",
+      "collection_name": "capability",
+      "surface": "Adobe Content Authenticity Inspect",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_618jwkr7",
+      "pref_label": "Content Credentials Verification",
+      "collection_name": "capability",
+      "surface": "Content Credentials Verification",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -3322,6 +3726,52 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_851gk77b",
+      "pref_label": "Anomaly Detection & Contribution Analysis",
+      "collection_name": "capability",
+      "surface": "Anomaly Detection",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Adobe",
+        "CJA",
+        "Customer Journey Analytics",
+        "Adobe Analytics",
+        "Analysis Workspace"
+      ],
+      "negative_phrases": [
+        "network anomaly detection",
+        "fraud anomaly detection",
+        "intrusion anomaly detection"
+      ],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_851gk77b",
+      "pref_label": "Anomaly Detection & Contribution Analysis",
+      "collection_name": "capability",
+      "surface": "Anomaly Detection & Contribution Analysis",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_851gk77b",
+      "pref_label": "Anomaly Detection & Contribution Analysis",
+      "collection_name": "capability",
+      "surface": "Contribution Analysis in Analysis Workspace",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_85er88j7",
       "pref_label": "PDF Spaces",
       "collection_name": "capability",
@@ -3342,6 +3792,48 @@
       "case_sensitive": false,
       "anchor_window_tokens": 25,
       "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_87m0w0yr",
+      "pref_label": "Acrobat AI Assistant Contract Intelligence",
+      "collection_name": "capability",
+      "surface": "Acrobat AI Assistant Contract Intelligence",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_87m0w0yr",
+      "pref_label": "Acrobat AI Assistant Contract Intelligence",
+      "collection_name": "capability",
+      "surface": "Acrobat Contract Intelligence",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_87m0w0yr",
+      "pref_label": "Acrobat AI Assistant Contract Intelligence",
+      "collection_name": "capability",
+      "surface": "Contract Intelligence",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Adobe",
+        "Acrobat",
+        "Acrobat AI Assistant",
+        "Acrobat Studio",
+        "PDF Spaces"
+      ],
       "negative_phrases": [],
       "requires_llm_disambiguation": false
     },
@@ -4508,6 +5000,30 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_eg9619j0",
+      "pref_label": "Adobe Firefly Boards",
+      "collection_name": "capability",
+      "surface": "Adobe Firefly Boards",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_eg9619j0",
+      "pref_label": "Adobe Firefly Boards",
+      "collection_name": "capability",
+      "surface": "Firefly Boards",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_esnzbacy",
       "pref_label": "Optimizely",
       "collection_name": "organisation",
@@ -4816,6 +5332,30 @@
         "CJA",
         "profile"
       ],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_fq8qafqk",
+      "pref_label": "Auto-Target & Auto-Allocate in Adobe Target",
+      "collection_name": "capability",
+      "surface": "Adobe Target Auto-Target",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_fq8qafqk",
+      "pref_label": "Auto-Target & Auto-Allocate in Adobe Target",
+      "collection_name": "capability",
+      "surface": "Auto-Target & Auto-Allocate in Adobe Target",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
       "negative_phrases": [],
       "requires_llm_disambiguation": false
     },
@@ -5615,6 +6155,30 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_ng8hkcbx",
+      "pref_label": "Adobe Express Brand Kits",
+      "collection_name": "capability",
+      "surface": "Adobe Express Brand Kits",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_ng8hkcbx",
+      "pref_label": "Adobe Express Brand Kits",
+      "collection_name": "capability",
+      "surface": "Express Brand Kits",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_nr5xzm6v",
       "pref_label": "Acrobat Sign Mega Sign",
       "collection_name": "capability",
@@ -5779,6 +6343,46 @@
       "pref_label": "Sitecore",
       "collection_name": "organisation",
       "surface": "Sitecore",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_pb8xxhz1",
+      "pref_label": "Adobe Workfront Scenario Planner",
+      "collection_name": "capability",
+      "surface": "Adobe Workfront Scenario Planner",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_pb8xxhz1",
+      "pref_label": "Adobe Workfront Scenario Planner",
+      "collection_name": "capability",
+      "surface": "Scenario Planner",
+      "match_policy": "context_anchored",
+      "case_sensitive": true,
+      "anchor_window_tokens": 25,
+      "context_anchors": [
+        "Adobe",
+        "Workfront",
+        "Workfront Planning"
+      ],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_pb8xxhz1",
+      "pref_label": "Adobe Workfront Scenario Planner",
+      "collection_name": "capability",
+      "surface": "Workfront Scenario Planner",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -5978,6 +6582,30 @@
       "pref_label": "Adobe Frame.io",
       "collection_name": "offering",
       "surface": "Frame.io",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_qe2dsfsn",
+      "pref_label": "Journey Canvas & In-App Messaging in AJO",
+      "collection_name": "capability",
+      "surface": "AJO Journey Canvas",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_qe2dsfsn",
+      "pref_label": "Journey Canvas & In-App Messaging in AJO",
+      "collection_name": "capability",
+      "surface": "Journey Canvas & In-App Messaging in AJO",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -6964,8 +7592,8 @@
       "pref_label": "Asana",
       "collection_name": "organisation",
       "surface": "Asana",
-      "match_policy": "unambiguous",
-      "case_sensitive": false,
+      "match_policy": "case_exact",
+      "case_sensitive": true,
       "anchor_window_tokens": 25,
       "context_anchors": [],
       "negative_phrases": [],
@@ -7295,6 +7923,42 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_wdbr3xv1",
+      "pref_label": "Generative Remove & AI Denoise in Lightroom",
+      "collection_name": "capability",
+      "surface": "Generative Remove & AI Denoise in Lightroom",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_wdbr3xv1",
+      "pref_label": "Generative Remove & AI Denoise in Lightroom",
+      "collection_name": "capability",
+      "surface": "Lightroom AI Denoise",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_wdbr3xv1",
+      "pref_label": "Generative Remove & AI Denoise in Lightroom",
+      "collection_name": "capability",
+      "surface": "Lightroom Generative Remove",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_wdy02b41",
       "pref_label": "Adobe PDF Extract API",
       "collection_name": "offering",
@@ -7471,6 +8135,30 @@
       "pref_label": "Anthropic",
       "collection_name": "organisation",
       "surface": "Anthropic",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_xkqys2rh",
+      "pref_label": "Firefly Translate Video & Audio",
+      "collection_name": "capability",
+      "surface": "Firefly Dubbing and Lip Sync",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_xkqys2rh",
+      "pref_label": "Firefly Translate Video & Audio",
+      "collection_name": "capability",
+      "surface": "Firefly Translate Video & Audio",
       "match_policy": "unambiguous",
       "case_sensitive": false,
       "anchor_window_tokens": 25,
@@ -7765,6 +8453,30 @@
       "requires_llm_disambiguation": false
     },
     {
+      "curie": "ent_zd68py4x",
+      "pref_label": "Text to Image in InDesign",
+      "collection_name": "capability",
+      "surface": "InDesign Text to Image",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
+      "curie": "ent_zd68py4x",
+      "pref_label": "Text to Image in InDesign",
+      "collection_name": "capability",
+      "surface": "Text to Image in InDesign",
+      "match_policy": "unambiguous",
+      "case_sensitive": false,
+      "anchor_window_tokens": 25,
+      "context_anchors": [],
+      "negative_phrases": [],
+      "requires_llm_disambiguation": false
+    },
+    {
       "curie": "ent_zq2kka1t",
       "pref_label": "Site Optimization Agent",
       "collection_name": "ai_agent",
@@ -7955,5 +8667,5 @@
       "requires_llm_disambiguation": false
     }
   ],
-  "content_digest": "d60f3a2fa83c7cb766407beb53e5e25ee77ea84573ae99cdb51b136c27a4828f"
+  "content_digest": "e46c79e0daf029a8f512ec7d187fef2fa511743368bd525e434ec7d14937a951"
 }
