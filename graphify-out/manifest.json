@@ -168,9 +168,9 @@
     "semantic_hash": ""
   },
   "rdam/resources/framework-identities.json": {
-    "mtime": 1795856481.0732794,
-    "seen": 1795860203.780896,
-    "ast_hash": "235c940f1ef7eb19af3b84e563196eff",
+    "mtime": 1795931522.841289,
+    "seen": 1795958087.429418,
+    "ast_hash": "4124bdfce0ebc18107833c7b49a2597b",
     "semantic_hash": ""
   },
   "rdam/rst/__init__.py": {
@@ -2124,9 +2124,9 @@
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "tools/ontology/project_framework_identities.py": {
-    "mtime": 1795805522.3135746,
-    "seen": 1795853374.093898,
-    "ast_hash": "b286ce0235ff13ae92299bd0cf0b8c71",
+    "mtime": 1795888798.466478,
+    "seen": 1795958087.4297888,
+    "ast_hash": "74c06a18294601ba699469773558bf37",
     "semantic_hash": ""
   },
   "tools/production_boundary/__init__.py": {
@@ -4536,9 +4536,9 @@
     "semantic_hash": ""
   },
   "tests/ingest/test_persisted_identifiers.py": {
-    "mtime": 1791539494.3848476,
-    "seen": 1791539499.993012,
-    "ast_hash": "048e1105060ca8550b1ff9a8dc660758",
+    "mtime": 1795931369.8023262,
+    "seen": 1795958087.429667,
+    "ast_hash": "927fc2f9b832944f7d51bd39752173f2",
     "semantic_hash": ""
   },
   "tests/machine/test_composition.py": {
@@ -5670,21 +5670,21 @@
     "semantic_hash": ""
   },
   "rdam/resources/discourse-concepts.json": {
-    "mtime": 1795856482.067005,
-    "seen": 1795860203.780895,
-    "ast_hash": "80eebb3121e28478dee12a3709f418be",
+    "mtime": 1795931523.4566503,
+    "seen": 1795958087.429413,
+    "ast_hash": "89356deb7b88238753659d6cf9be3d6b",
     "semantic_hash": ""
   },
   "tests/machine/test_discourse_projection.py": {
-    "mtime": 1795805820.8056805,
-    "seen": 1795853374.0938408,
-    "ast_hash": "57b6b0fd36ad7bcb00f23c31a1da0460",
+    "mtime": 1795930974.885304,
+    "seen": 1795958087.4297228,
+    "ast_hash": "a7edd6f0a0bd43d06beb811a18a3eb28",
     "semantic_hash": ""
   },
   "tools/ontology/project_discourse_concepts.py": {
-    "mtime": 1795856457.7033255,
-    "seen": 1795860203.781109,
-    "ast_hash": "db681fbe83fe69c912a08e3e15db5dcf",
+    "mtime": 1795930972.232333,
+    "seen": 1795958087.4297879,
+    "ast_hash": "d69c9f983d0af13d786d5700c020fef9",
     "semantic_hash": ""
   },
   "rdam/ontology.py": {
@@ -5694,9 +5694,9 @@
     "semantic_hash": ""
   },
   "rdam/resources/technique-concepts.json": {
-    "mtime": 1795856482.0679476,
-    "seen": 1795860203.780896,
-    "ast_hash": "1d99c45cfd053279eaae41d960f0ba9c",
+    "mtime": 1795931523.4619508,
+    "seen": 1795958087.429419,
+    "ast_hash": "dbf234a5152e603961c36377b060a9a4",
     "semantic_hash": ""
   },
   "rdam/resources/walton-crosswalk.json": {
@@ -5706,9 +5706,9 @@
     "semantic_hash": ""
   },
   "tests/machine/test_observed_vocabulary.py": {
-    "mtime": 1795805821.6242785,
-    "seen": 1795853374.093845,
-    "ast_hash": "a680c17c10f9c324da42668ee1d5911c",
+    "mtime": 1795930975.7513733,
+    "seen": 1795958087.429728,
+    "ast_hash": "e9a5a0bfce67cfe5ece5b0320628cb6d",
     "semantic_hash": ""
   },
   "rdam/ingest/vocabulary.py": {
@@ -6534,9 +6534,9 @@
     "semantic_hash": ""
   },
   "rdam/resources/concept-index.json": {
-    "mtime": 1795856482.6092463,
-    "seen": 1795860203.780894,
-    "ast_hash": "5137b37b03c92788398e399b85b3f490",
+    "mtime": 1795931523.9161026,
+    "seen": 1795958087.4294121,
+    "ast_hash": "8bc944ffcf3c2bf876b008cee2dc5c40",
     "semantic_hash": ""
   },
   "tests/ingest/test_doclang_track.py": {
@@ -6954,9 +6954,9 @@
     "semantic_hash": ""
   },
   "tests/concepts/test_golden_grounding.py": {
-    "mtime": 1795856559.2404702,
-    "seen": 1795860203.780981,
-    "ast_hash": "7e31530bbf0a11f1fd2fc66bcd7e17a8",
+    "mtime": 1795862513.793329,
+    "seen": 1795958087.429613,
+    "ast_hash": "4f61a9425a09e25b2b78ba212f56f321",
     "semantic_hash": ""
   }
 }
