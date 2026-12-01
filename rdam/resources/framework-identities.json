@@ -1,245 +1,184 @@
 {
-  "central_version": "6.0.0",
+  "central_version": "7.0.0",
   "concepts": {
     "argument_mining": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#argumentation_formalism",
-      "central_concepts": [
-        "fwk_5gh7zdf0"
-      ],
-      "id": "fwk_5gh7zdf0",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Computational Argument Mining (Premise-Claim Microstructure)"
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/argument_mining",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
+      "label": "Inference Anchoring Theory (IAT) Argument Mining"
     },
     "aspic": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#argumentation_formalism",
-      "central_concepts": [
-        "fwk_fbn18an6"
-      ],
-      "id": "fwk_fbn18an6",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "ASPIC+ Structured Defeasible Argumentation"
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/aspic",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
+      "label": "ASPIC+ Structured Argumentation"
     },
     "centering": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#discourse_formalism",
-      "central_concepts": [
-        "fwk_wryfdvs2"
-      ],
-      "id": "fwk_wryfdvs2",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Centering Theory Entity Coherence"
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/centering",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
+      "label": "Centering Theory & Entity Grid"
     },
     "classical_rhetoric": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#argumentation_formalism",
-      "central_concepts": [
-        "fwk_8dpes96s",
-        "fwk_zhc7x4pn",
-        "fwk_m0jyc6mm",
-        "fwk_ej71ynpf",
-        "fwk_pps786jd",
-        "fwk_3xdydyyc",
-        "fwk_4qnpra4j"
-      ],
-      "id": "fwk_8dpes96s",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/classical_rhetoric",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
       "label": "Aristotelian Rhetorical Proofs & Tactical Moves"
     },
     "dung": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#argumentation_formalism",
-      "central_concepts": [
-        "fwk_gkz86bn8",
-        "fwk_h3anbxta"
-      ],
-      "id": "fwk_gkz86bn8",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/dung",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
       "label": "Dung Abstract Argumentation Semantics"
     },
     "erst": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#discourse_formalism",
-      "central_concepts": [
-        "fwk_r7thy00d"
-      ],
-      "id": "fwk_r7thy00d",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/erst",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
       "label": "Enhanced Rhetorical Structure Theory (eRST)"
     },
     "ibis": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#argumentation_formalism",
-      "central_concepts": [
-        "fwk_m2z05128"
-      ],
-      "id": "fwk_m2z05128",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/ibis",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
       "label": "Issue-Based Information System (IBIS) Deliberation"
     },
     "pdtb": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#discourse_formalism",
-      "central_concepts": [
-        "fwk_pj89fh13",
-        "ent_64atmdch",
-        "fwk_0t8z5nqa",
-        "fwk_r8psfwmh",
-        "fwk_semb0zhd",
-        "fwk_cw314xew"
-      ],
-      "id": "fwk_pj89fh13",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Penn Discourse Treebank (PDTB 3.0)"
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/pdtb",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
+      "label": "Penn Discourse Treebank (PDTB 3.0) & ISO DR-Core"
     },
     "pragma_dialectics": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#argumentation_formalism",
-      "central_concepts": [
-        "fwk_8mde1jyq"
-      ],
-      "id": "fwk_8mde1jyq",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Pragma-Dialectics & Strategic Manoeuvring"
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/pragma_dialectics",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
+      "label": "Pragma-Dialectical Theory of Argumentation"
     },
     "rst": {
       "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#discourse_formalism",
+      "broader": "https://steve-allison.github.io/Central_Configs/v7/#framework",
       "central_concepts": [
-        "fwk_vz54s4b8",
-        "fwk_1smby2jd",
-        "fwk_k9y9yyp5",
-        "fwk_j1gctaht",
-        "fwk_kz4am3vg",
-        "fwk_gssj2nh9"
+        "cc:c_3s3kwydd"
       ],
-      "id": "fwk_vz54s4b8",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Rhetorical Structure Theory (RST)"
+      "id": "cc:c_3s3kwydd",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
+      "label": "Rhetorical Structure Theory"
     },
     "sdrt": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#discourse_formalism",
-      "central_concepts": [
-        "fwk_b7ds9f9r",
-        "fwk_cc5nhjyb"
-      ],
-      "id": "fwk_b7ds9f9r",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/sdrt",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
       "label": "Segmented Discourse Representation Theory (SDRT)"
     },
     "speech_acts": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#discourse_formalism",
-      "central_concepts": [
-        "fwk_kq6tjevr"
-      ],
-      "id": "fwk_kq6tjevr",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Searle Illocutionary Speech Act Taxonomy"
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/speech_acts",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
+      "label": "Searle & Vanderveken Speech Act Theory"
     },
     "toulmin": {
       "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#argumentation_formalism",
+      "broader": "https://steve-allison.github.io/Central_Configs/v7/#framework",
       "central_concepts": [
-        "fwk_t57pzfgj",
-        "fwk_02y25q31",
-        "fwk_7et9qfsf",
-        "fwk_c6w20smg",
-        "fwk_fqemdz0y",
-        "fwk_wpyhzr2t",
-        "fwk_h3anbxta"
+        "cc:c_56vtt11a"
       ],
-      "id": "fwk_t57pzfgj",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
-      "label": "Toulmin Functional Argumentation Model"
+      "id": "cc:c_56vtt11a",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
+      "label": "Toulmin Argumentation Model"
     },
     "walton": {
-      "authority": "central_configs",
-      "broader": "https://steve-allison.github.io/Central_Configs/v6#argumentation_formalism",
-      "central_concepts": [
-        "fwk_20bxnxv5",
-        "fwk_gzyfyhr4",
-        "fwk_1hat8xt8",
-        "fwk_p90w1q9y",
-        "fwk_60kdx4ej",
-        "fwk_4c5za7jp",
-        "fwk_wc1k2hg4",
-        "fwk_1tn6a34h",
-        "fwk_vn62htmx",
-        "fwk_kajr8ckb",
-        "fwk_a1dj3v4g",
-        "fwk_98nmptad",
-        "fwk_nr4kr99a",
-        "fwk_gf4y7d7b"
-      ],
-      "id": "fwk_20bxnxv5",
-      "in_scheme": "https://steve-allison.github.io/Central_Configs/v6",
+      "authority": "rdam",
+      "broader": "rdmachine:framework",
+      "central_concepts": [],
+      "id": "rdmachine:framework/walton",
+      "in_scheme": "https://steve-allison.github.io/Central_Configs/v7/",
       "label": "Walton Presumptive Argumentation Schemes"
     }
   },
   "curie_to_techniques": {
-    "fwk_20bxnxv5": [
-      "walton"
-    ],
-    "fwk_5gh7zdf0": [
-      "argument_mining"
-    ],
-    "fwk_8dpes96s": [
-      "classical_rhetoric"
-    ],
-    "fwk_8mde1jyq": [
-      "pragma_dialectics"
-    ],
-    "fwk_b7ds9f9r": [
-      "sdrt"
-    ],
-    "fwk_fbn18an6": [
-      "aspic"
-    ],
-    "fwk_gkz86bn8": [
-      "dung"
-    ],
-    "fwk_kq6tjevr": [
-      "speech_acts"
-    ],
-    "fwk_m2z05128": [
-      "ibis"
-    ],
-    "fwk_pj89fh13": [
-      "pdtb"
-    ],
-    "fwk_r7thy00d": [
-      "erst"
-    ],
-    "fwk_t57pzfgj": [
-      "toulmin"
-    ],
-    "fwk_vz54s4b8": [
+    "cc:c_3s3kwydd": [
       "rst"
     ],
-    "fwk_wryfdvs2": [
+    "cc:c_56vtt11a": [
+      "toulmin"
+    ],
+    "rdmachine:framework/argument_mining": [
+      "argument_mining"
+    ],
+    "rdmachine:framework/aspic": [
+      "aspic"
+    ],
+    "rdmachine:framework/centering": [
       "centering"
+    ],
+    "rdmachine:framework/classical_rhetoric": [
+      "classical_rhetoric"
+    ],
+    "rdmachine:framework/dung": [
+      "dung"
+    ],
+    "rdmachine:framework/erst": [
+      "erst"
+    ],
+    "rdmachine:framework/ibis": [
+      "ibis"
+    ],
+    "rdmachine:framework/pdtb": [
+      "pdtb"
+    ],
+    "rdmachine:framework/pragma_dialectics": [
+      "pragma_dialectics"
+    ],
+    "rdmachine:framework/sdrt": [
+      "sdrt"
+    ],
+    "rdmachine:framework/speech_acts": [
+      "speech_acts"
+    ],
+    "rdmachine:framework/walton": [
+      "walton"
     ]
   },
   "native_to_curie": {
-    "argument_mining": "fwk_5gh7zdf0",
-    "aspic": "fwk_fbn18an6",
-    "centering": "fwk_wryfdvs2",
-    "classical_rhetoric": "fwk_8dpes96s",
-    "dung": "fwk_gkz86bn8",
-    "erst": "fwk_r7thy00d",
-    "ibis": "fwk_m2z05128",
-    "pdtb": "fwk_pj89fh13",
-    "pragma_dialectics": "fwk_8mde1jyq",
-    "rst": "fwk_vz54s4b8",
-    "sdrt": "fwk_b7ds9f9r",
-    "speech_acts": "fwk_kq6tjevr",
-    "toulmin": "fwk_t57pzfgj",
-    "walton": "fwk_20bxnxv5"
+    "argument_mining": "rdmachine:framework/argument_mining",
+    "aspic": "rdmachine:framework/aspic",
+    "centering": "rdmachine:framework/centering",
+    "classical_rhetoric": "rdmachine:framework/classical_rhetoric",
+    "dung": "rdmachine:framework/dung",
+    "erst": "rdmachine:framework/erst",
+    "ibis": "rdmachine:framework/ibis",
+    "pdtb": "rdmachine:framework/pdtb",
+    "pragma_dialectics": "rdmachine:framework/pragma_dialectics",
+    "rst": "cc:c_3s3kwydd",
+    "sdrt": "rdmachine:framework/sdrt",
+    "speech_acts": "rdmachine:framework/speech_acts",
+    "toulmin": "cc:c_56vtt11a",
+    "walton": "rdmachine:framework/walton"
   },
-  "scheme": "https://steve-allison.github.io/Central_Configs/v6",
+  "scheme": "https://steve-allison.github.io/Central_Configs/v7/",
   "source": "ontology/data/rdam-providers.yaml",
-  "source_sha256": "d04cfeab3df03896a1d8bcf28ba13157d40f96f7f8829381c5e372c9680442f4"
+  "source_sha256": "a5c5faca2c019642bff8cb1c8c60e142b8b7092c8ab9e160b558deccc277d558"
 }

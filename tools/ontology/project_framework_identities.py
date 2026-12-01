@@ -1,7 +1,7 @@
-"""Project RDAM's framework identities from ontology/data/rdam-providers.yaml and Central_Configs v6.0.0.
+"""Project RDAM's framework identities from ontology/data/rdam-providers.yaml and Central_Configs v7.0.0.
 
-Central_Configs consumer contract (../Central_Configs/AGENTS.md):
-reference immutable v6 identifiers from ``../Central_Configs/dist/central.sqlite``,
+Central_Configs consumer contract:
+reference immutable v7 identifiers (`cc:c_*`) from ``../Central_Configs/dist/central.duckdb``,
 never copy YAML snapshots, and package deterministic JSON projections inside the wheel so
 runtime ``rdam`` has zero sibling-checkout dependency.
 
@@ -13,14 +13,14 @@ import hashlib
 import json
 from pathlib import Path
 import re
-import sqlite3
 from typing import Any, Final, cast
 
+import duckdb
 import yaml
 
-SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v6"
-EXPECTED_CENTRAL_VERSION: Final = "6.0.0"
-CENTRAL_ID_RE: Final = re.compile(r"^(?:ent|clm|fwk|rub)_[0-9a-hjkmnp-tv-z]{8}$")
+SCHEME: Final = "https://steve-allison.github.io/Central_Configs/v7/"
+EXPECTED_CENTRAL_VERSION: Final = "7.0.0"
+CENTRAL_ID_RE: Final = re.compile(r"^cc:c_[0-9a-hjkmnp-tv-z]{8}$")
 
 TECHNIQUES: Final[tuple[str, ...]] = (
     "rst",
@@ -42,10 +42,16 @@ TECHNIQUES: Final[tuple[str, ...]] = (
 RDAM_FORMALISM_LABELS: Final[dict[str, str]] = {
     "erst": "Enhanced Rhetorical Structure Theory (eRST)",
     "centering": "Centering Theory & Entity Grid",
+    "pdtb": "Penn Discourse Treebank (PDTB 3.0) & ISO DR-Core",
+    "sdrt": "Segmented Discourse Representation Theory (SDRT)",
     "speech_acts": "Searle & Vanderveken Speech Act Theory",
+    "classical_rhetoric": "Aristotelian Rhetorical Proofs & Tactical Moves",
     "argument_mining": "Inference Anchoring Theory (IAT) Argument Mining",
+    "walton": "Walton Presumptive Argumentation Schemes",
     "pragma_dialectics": "Pragma-Dialectical Theory of Argumentation",
+    "ibis": "Issue-Based Information System (IBIS) Deliberation",
     "aspic": "ASPIC+ Structured Argumentation",
+    "dung": "Dung Abstract Argumentation Semantics",
 }
 
 PROVIDERS_PATH: Final = Path("ontology/data/rdam-providers.yaml")
@@ -54,46 +60,39 @@ PROJECTION: Final = Path("rdam/resources/framework-identities.json")
 
 
 def _load_central_resources(central_root: Path) -> dict[str, dict[str, str]]:
-    sqlite_path = central_root / "dist" / "central.sqlite"
-    if not sqlite_path.is_file():
-        raise FileNotFoundError(f"Central_Configs SQLite store not found: {sqlite_path}")
+    duckdb_path = central_root / "dist" / "central.duckdb"
+    if not duckdb_path.is_file():
+        raise FileNotFoundError(f"Central_Configs v7 DuckDB store not found: {duckdb_path}")
 
-    uri = f"file:{sqlite_path.resolve().as_posix()}?mode=ro"
-    with sqlite3.connect(uri, uri=True) as conn:
+    con = duckdb.connect(":memory:")
+    try:
+        escaped = duckdb_path.resolve().as_posix().replace("'", "''")
+        con.execute(f"ATTACH '{escaped}' AS central (READ_ONLY)")
         meta = {
             str(k): str(v)
-            for k, v in conn.execute("SELECT key, value FROM authority_meta").fetchall()
+            for k, v in con.execute("SELECT key, value FROM central.meta").fetchall()
         }
-        if meta.get("authority_scheme") != SCHEME:
+        if meta.get("authority_iri") != SCHEME:
             raise ValueError(
-                f"Expected Central_Configs authority_scheme {SCHEME!r}, got {meta.get('authority_scheme')!r}"
+                f"Expected Central_Configs authority_iri {SCHEME!r}, got {meta.get('authority_iri')!r}"
             )
         if meta.get("authority_version") != EXPECTED_CENTRAL_VERSION:
             raise ValueError(
                 f"Expected Central_Configs version {EXPECTED_CENTRAL_VERSION!r}, got {meta.get('authority_version')!r}"
             )
-        rows = conn.execute(
-            """
-            SELECT id, framework_kind AS collection_name, pref_label, status FROM frameworks
-            UNION ALL
-            SELECT id, element_kind AS collection_name, pref_label, status FROM framework_elements
-            UNION ALL
-            SELECT id, domain AS collection_name, pref_label, status FROM craft_constructs
-            UNION ALL
-            SELECT id, COALESCE(catalog_kind, node_kind) AS collection_name, pref_label, status FROM entities
-            UNION ALL
-            SELECT id, 'rubric' AS collection_name, pref_label, status FROM rubrics
-            ORDER BY id
-            """
+        rows = con.execute(
+            "SELECT id, kind, preferred_name, status FROM central.entries ORDER BY id"
         ).fetchall()
+    finally:
+        con.close()
 
     resources_by_id: dict[str, dict[str, str]] = {}
-    for curie, collection_name, pref_label, status in rows:
+    for curie, kind, pref_label, status in rows:
         if not isinstance(curie, str) or not CENTRAL_ID_RE.match(curie):
-            raise ValueError(f"Invalid Central_Configs identifier in SQLite store: {curie!r}")
+            raise ValueError(f"Invalid Central_Configs identifier in DuckDB store: {curie!r}")
         resources_by_id[curie] = {
             "id": curie,
-            "collection_name": str(collection_name),
+            "collection_name": str(kind),
             "pref_label": str(pref_label),
             "status": str(status),
         }
@@ -102,7 +101,7 @@ def _load_central_resources(central_root: Path) -> dict[str, dict[str, str]]:
 
 def _validate_central_curie(curie: str, resources_by_id: dict[str, dict[str, str]]) -> dict[str, str]:
     if not CENTRAL_ID_RE.match(curie):
-        raise ValueError(f"Central_Configs binding must match v6 ID format: {curie!r}")
+        raise ValueError(f"Central_Configs binding must match v7 ID format: {curie!r}")
     resource = resources_by_id.get(curie)
     if resource is None:
         raise ValueError(f"Unresolved Central_Configs identifier: {curie!r}")
@@ -115,7 +114,7 @@ def project(
     providers_path: Path = PROVIDERS_PATH,
     central_root: Path = CENTRAL_ROOT,
 ) -> dict[str, Any]:
-    """Build the deterministic framework identity projection from rdam-providers.yaml + central.sqlite."""
+    """Build the deterministic framework identity projection from rdam-providers.yaml + central.duckdb."""
 
     providers_bytes = providers_path.read_bytes()
     document = yaml.safe_load(providers_bytes.decode("utf-8"))

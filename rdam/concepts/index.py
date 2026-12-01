@@ -1,4 +1,4 @@
-"""Immutable runtime projection of Central_Configs v6.0.0 proper-noun surface rules."""
+"""Immutable runtime projection of Central_Configs v7.0.0 proper-noun surface rules."""
 
 from functools import cache
 from importlib.resources import files
@@ -12,15 +12,15 @@ from rdam._canonical import semantic_sha256
 from rdam.ingest.contracts.base import StrictContractModel
 from rdam.serialization import decode_object
 
-_CURIE_PATTERN = r"^ent_[0-9a-hjkmnp-tv-z]{8}$"
+_CURIE_PATTERN = r"^cc:c_[0-9a-hjkmnp-tv-z]{8}$"
 _WILDCARD_META_RE = re.compile(r"[*+?^$\\|()\[\]{}]")
 
 type MatchPolicy = Literal["unambiguous", "case_exact", "context_anchored", "never_link"]
-type ResourceStatus = Literal["active", "deprecated", "historical_only"]
+type ResourceStatus = Literal["active", "deprecated", "retired"]
 
 
 class SemanticResource(StrictContractModel):
-    """One linkable proper-noun entity projected from Central_Configs v6.0.0."""
+    """One linkable proper-noun entity projected from Central_Configs v7.0.0."""
 
     curie: str = Field(pattern=_CURIE_PATTERN)
     pref_label: str = Field(min_length=1)
@@ -152,6 +152,6 @@ class ConceptIndex(StrictContractModel):
         resource = next((item for item in self.projection.resources if item.curie == curie), None)
         if resource is None:
             raise ValueError(f"unknown ontology identifier: {curie}")
-        if resource.status == "historical_only" or resource.collection_name not in self.domains:
-            raise ValueError(f"ontology identifier is historical_only or outside selected domains: {curie}")
+        if resource.status == "retired" or resource.collection_name not in self.domains:
+            raise ValueError(f"ontology identifier is retired or outside selected domains: {curie}")
         return resource

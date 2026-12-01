@@ -23,10 +23,10 @@ from tools.compile_concept_index import compile_distribution
 def make_index(*labels: str) -> ConceptIndex:
     resources = tuple(
         SemanticResource(
-            curie=f"ent_{90000001 + i:08d}",
+            curie=f"cc:c_{90000001 + i:08d}",
             pref_label=f"{label} ({i})",
             definition=label,
-            collection_name="offering",
+            collection_name="product",
             status="active",
         )
         for i, label in enumerate(labels)
@@ -35,20 +35,20 @@ def make_index(*labels: str) -> ConceptIndex:
         LexicalEntry(
             curie=resource.curie,
             pref_label=resource.pref_label,
-            collection_name="offering",
+            collection_name="product",
             surface=labels[i],
             match_policy="unambiguous",
         )
         for i, resource in enumerate(resources)
     )
     projection = IndexProjection(
-        distribution_id="https://steve-allison.github.io/Central_Configs/v6",
-        version="6.0.0",
-        domains=("offering",),
+        distribution_id="https://steve-allison.github.io/Central_Configs/v7/",
+        version="7.0.0",
+        domains=("product",),
         resources=resources,
         entries=entries,
     )
-    return ConceptIndex(projection=projection, domains=("offering",))
+    return ConceptIndex(projection=projection, domains=("product",))
 
 
 def _inventory(text: str) -> ContentInventory:
@@ -57,62 +57,62 @@ def _inventory(text: str) -> ContentInventory:
 
 def test_real_packaged_central_and_repeated_evidence() -> None:
     index = ConceptIndex.load()
-    assert len(index.domains) == 10
+    assert len(index.domains) == 8
     text = "Adobe Analytics. Adobe Analytics. In Adobe architectures, AEM uses RTCDP and Photoshop, not rtcdp."
     result = link_source(SourceArtifact.from_text(text, source_name="test"), index)
     mentions = [m for m in result.mentions if m.quote == "Adobe Analytics"]
     assert [(m.start, m.end) for m in mentions] == [(0, 15), (17, 32)]
     assert len({m.occurrence_id for m in mentions}) == 2
-    assert mentions[0].curie == "ent_qk65xz9v"
-    assert mentions[0].candidate_curies == ("ent_qk65xz9v",)
+    assert mentions[0].curie == "cc:c_jrqnnkgk"
+    assert mentions[0].candidate_curies == ("cc:c_jrqnnkgk",)
     assert mentions[0].ambiguous is False
     by_quote = {m.quote: m for m in result.mentions}
-    assert by_quote["AEM"].curie == "ent_9gnz5kne"
-    assert by_quote["AEM"].candidates[0].reasons[0].match_policy == "context_anchored"
-    assert by_quote["RTCDP"].curie == "ent_raqqe39v"
+    assert by_quote["AEM"].curie == "cc:c_c06jvnpz"
+    assert by_quote["AEM"].candidates[0].reasons[0].match_policy == "case_exact"
+    assert by_quote["RTCDP"].curie == "cc:c_mkycr6s4"
     assert by_quote["RTCDP"].candidates[0].reasons[0].match_policy == "case_exact"
     assert "rtcdp" not in by_quote, "case_exact acronyms match case-sensitively by default"
-    assert by_quote["Photoshop"].curie == "ent_kgwn3bc8"
+    assert by_quote["Photoshop"].curie == "cc:c_13px7w9h"
     assert ConceptLinkResult.model_validate_json(result.model_dump_json()) == result
 
 
 def test_boundaries_overlaps_ambiguity_and_llm_disambiguation() -> None:
     resources = (
-        SemanticResource(curie="ent_90000001", pref_label="New York", definition="d", collection_name="offering"),
-        SemanticResource(curie="ent_90000002", pref_label="York A", definition="d", collection_name="offering"),
-        SemanticResource(curie="ent_90000003", pref_label="York B", definition="d", collection_name="offering"),
-        SemanticResource(curie="ent_90000004", pref_label="Express", definition="d", collection_name="offering"),
-        SemanticResource(curie="ent_90000005", pref_label="Commerce", definition="d", collection_name="offering"),
+        SemanticResource(curie="cc:c_90000001", pref_label="New York", definition="d", collection_name="product"),
+        SemanticResource(curie="cc:c_90000002", pref_label="York A", definition="d", collection_name="product"),
+        SemanticResource(curie="cc:c_90000003", pref_label="York B", definition="d", collection_name="product"),
+        SemanticResource(curie="cc:c_90000004", pref_label="Express", definition="d", collection_name="product"),
+        SemanticResource(curie="cc:c_90000005", pref_label="Commerce", definition="d", collection_name="product"),
     )
     entries = (
-        LexicalEntry(curie="ent_90000001", pref_label="New York", collection_name="offering", surface="New York"),
-        LexicalEntry(curie="ent_90000002", pref_label="York A", collection_name="offering", surface="York"),
-        LexicalEntry(curie="ent_90000003", pref_label="York B", collection_name="offering", surface="York"),
-        LexicalEntry(curie="ent_90000004", pref_label="Express", collection_name="offering", surface="Express"),
+        LexicalEntry(curie="cc:c_90000001", pref_label="New York", collection_name="product", surface="New York"),
+        LexicalEntry(curie="cc:c_90000002", pref_label="York A", collection_name="product", surface="York"),
+        LexicalEntry(curie="cc:c_90000003", pref_label="York B", collection_name="product", surface="York"),
+        LexicalEntry(curie="cc:c_90000004", pref_label="Express", collection_name="product", surface="Express"),
         LexicalEntry(
-            curie="ent_90000005",
+            curie="cc:c_90000005",
             pref_label="Commerce",
-            collection_name="offering",
+            collection_name="product",
             surface="Commerce",
             requires_llm_disambiguation=True,
         ),
     )
     projection = IndexProjection(
-        distribution_id="https://steve-allison.github.io/Central_Configs/v6",
-        version="6.0.0",
-        domains=("offering",),
+        distribution_id="https://steve-allison.github.io/Central_Configs/v7/",
+        version="7.0.0",
+        domains=("product",),
         resources=resources,
         entries=entries,
     )
-    index = ConceptIndex(projection=projection, domains=("offering",))
+    index = ConceptIndex(projection=projection, domains=("product",))
     result = link_inventory(
         _inventory("NEW YORK YORK yorkshire Express.js e-commerce Commerce"),
         index,
     )
     assert [(m.quote, m.resolution, m.curie, m.candidate_curies, m.ambiguous) for m in result.mentions] == [
-        ("NEW YORK", "unique", "ent_90000001", ("ent_90000001",), False),
-        ("YORK", "ambiguous", None, ("ent_90000002", "ent_90000003"), True),
-        ("Commerce", "ambiguous", None, ("ent_90000005",), True),
+        ("NEW YORK", "unique", "cc:c_90000001", ("cc:c_90000001",), False),
+        ("YORK", "ambiguous", None, ("cc:c_90000002", "cc:c_90000003"), True),
+        ("Commerce", "ambiguous", None, ("cc:c_90000005",), True),
     ]
     assert all(
         s.text[m.start:m.end] == m.quote

@@ -1,132 +1,71 @@
-# The machine's technique-boundary and formalism bindings to Central_Configs v6.0.0 resources
-# (../Central_Configs/dist/central.sqlite). Validated by `pixi run ontology-validate`;
-# projected into rdam/resources/framework-identities.json.
-scheme: https://steve-allison.github.io/Central_Configs/v6
+# The machine's technique-boundary and formalism bindings to Central_Configs v7.0.0
+# (../Central_Configs/dist/central.duckdb) and RDAM-owned linguistic formalisms.
+# Validated by `pixi run ontology-validate`; projected into rdam/resources/framework-identities.json.
+scheme: https://steve-allison.github.io/Central_Configs/v7/
 bindings:
 - boundary: rst
   authority: central_configs
-  framework: fwk_vz54s4b8  # Rhetorical Structure Theory (RST)
+  framework: cc:c_3s3kwydd  # Rhetorical Structure Theory
   central_concepts:
-  - fwk_vz54s4b8  # Rhetorical Structure Theory (RST)
-  - fwk_1smby2jd  # Causal Result & Consequence
-  - fwk_k9y9yyp5  # Pragmatic Evidence & Justification
-  - fwk_j1gctaht  # Antithesis & Direct Contrast
-  - fwk_kz4am3vg  # Concessive Counter-Expectation
-  - fwk_gssj2nh9  # Summary & Synthesis Restatement
+  - cc:c_3s3kwydd  # Rhetorical Structure Theory
   requires_structured_input: false
   formalisms:
   - formalism_id: rst_tree
     authority: central_configs
-    framework: fwk_vz54s4b8  # Rhetorical Structure Theory (RST)
+    framework: cc:c_3s3kwydd  # Rhetorical Structure Theory
   - formalism_id: erst_graph
-    authority: central_configs
-    framework: fwk_r7thy00d  # Enhanced Rhetorical Structure Theory (eRST)
-    central_concepts:
-    - fwk_r7thy00d  # Enhanced Rhetorical Structure Theory (eRST)
+    authority: rdam
+    framework: rdmachine:framework/erst
 - boundary: centering
-  authority: central_configs
-  framework: fwk_wryfdvs2  # Centering Theory Entity Coherence
-  central_concepts:
-  - fwk_wryfdvs2  # Centering Theory Entity Coherence
+  authority: rdam
+  framework: rdmachine:framework/centering
   requires_structured_input: false
 - boundary: pdtb
-  authority: central_configs
-  framework: fwk_pj89fh13  # Penn Discourse Treebank (PDTB 3.0) & ISO DR-Core
-  central_concepts:
-  - fwk_pj89fh13  # Penn Discourse Treebank (PDTB 3.0) & ISO DR-Core
-  - ent_64atmdch  # ISO 24617-8 Core Discourse Relations
-  - fwk_0t8z5nqa  # Temporal Asynchronous Precedence
-  - fwk_r8psfwmh  # Temporal Synchronous Co-Occurrence
-  - fwk_semb0zhd  # Conditional Contingency
-  - fwk_cw314xew  # Concrete Instantiation
+  authority: rdam
+  framework: rdmachine:framework/pdtb
   requires_structured_input: false
 - boundary: sdrt
-  authority: central_configs
-  framework: fwk_b7ds9f9r  # Segmented Discourse Representation Theory (SDRT)
-  central_concepts:
-  - fwk_b7ds9f9r  # Segmented Discourse Representation Theory (SDRT)
-  - fwk_cc5nhjyb  # Hierarchical Elaboration
+  authority: rdam
+  framework: rdmachine:framework/sdrt
   requires_structured_input: false
 - boundary: speech_acts
-  authority: central_configs
-  framework: fwk_kq6tjevr  # Searle Illocutionary Speech Act Taxonomy
-  central_concepts:
-  - fwk_kq6tjevr  # Searle Illocutionary Speech Act Taxonomy
+  authority: rdam
+  framework: rdmachine:framework/speech_acts
   requires_structured_input: false
 - boundary: classical_rhetoric
-  authority: central_configs
-  framework: fwk_8dpes96s  # Aristotelian Rhetorical Proofs & Tactical Moves
-  central_concepts:
-  - fwk_8dpes96s  # Aristotelian Rhetorical Proofs & Tactical Moves
-  - fwk_zhc7x4pn  # Unit-Sized Governing Assertion
-  - fwk_m0jyc6mm  # MECE Structural Partitioning
-  - fwk_ej71ynpf  # Contrastive Reframing Pivot
-  - fwk_pps786jd  # Inoculative Concession & Watchout Disclosure
-  - fwk_3xdydyyc  # Structural Metadiscourse Signposting
-  - fwk_4qnpra4j  # Stakes-First Commercial Tension Hook
+  authority: rdam
+  framework: rdmachine:framework/classical_rhetoric
   requires_structured_input: false
 - boundary: argument_mining
-  authority: central_configs
-  framework: fwk_5gh7zdf0  # Computational Argument Mining (Premise-Claim Microstructure)
-  central_concepts:
-  - fwk_5gh7zdf0  # Computational Argument Mining (Premise-Claim Microstructure)
+  authority: rdam
+  framework: rdmachine:framework/argument_mining
   requires_structured_input: false
 - boundary: toulmin
   authority: central_configs
-  framework: fwk_t57pzfgj  # Toulmin Functional Argumentation Model
+  framework: cc:c_56vtt11a  # Toulmin Argument Model
   central_concepts:
-  - fwk_t57pzfgj  # Toulmin Functional Argumentation Model
-  - fwk_02y25q31  # Toulmin Governing Claim
-  - fwk_7et9qfsf  # Toulmin Empirical Grounds (Data)
-  - fwk_c6w20smg  # Toulmin Warrant
-  - fwk_fqemdz0y  # Toulmin Backing
-  - fwk_wpyhzr2t  # Toulmin Epistemic Qualifier
-  - fwk_h3anbxta  # Toulmin Rebuttal & Boundary Exception
+  - cc:c_56vtt11a  # Toulmin Argument Model
   requires_structured_input: false
 - boundary: walton
-  authority: central_configs
-  framework: fwk_20bxnxv5  # Walton Presumptive Argumentation Schemes
-  central_concepts:
-  - fwk_20bxnxv5  # Walton Presumptive Argumentation Schemes
-  - fwk_gzyfyhr4  # Walton Argument from Expert Opinion
-  - fwk_1hat8xt8  # Walton Argument from Position to Know
-  - fwk_p90w1q9y  # Walton Argument from Popular Opinion
-  - fwk_60kdx4ej  # Walton Argument from Analogy
-  - fwk_4c5za7jp  # Walton Argument from Example
-  - fwk_wc1k2hg4  # Walton Argument from Sign
-  - fwk_1tn6a34h  # Walton Argument from Cause to Effect
-  - fwk_vn62htmx  # Walton Argument from Consequences
-  - fwk_kajr8ckb  # Walton Practical Reasoning
-  - fwk_a1dj3v4g  # Walton Argument from Verbal Classification
-  - fwk_98nmptad  # Walton Slippery Slope Argument
-  - fwk_nr4kr99a  # Walton Argument Against the Person
-  - fwk_gf4y7d7b  # Walton Correlation-to-Cause Diagnostic Scheme
+  authority: rdam
+  framework: rdmachine:framework/walton
   requires_structured_input: false
 - boundary: pragma_dialectics
-  authority: central_configs
-  framework: fwk_8mde1jyq  # Pragma-Dialectics & Strategic Manoeuvring
-  central_concepts:
-  - fwk_8mde1jyq  # Pragma-Dialectics & Strategic Manoeuvring
+  authority: rdam
+  framework: rdmachine:framework/pragma_dialectics
   requires_structured_input: false
 - boundary: ibis
-  authority: central_configs
-  framework: fwk_m2z05128  # Issue-Based Information System (IBIS) Deliberation
-  central_concepts:
-  - fwk_m2z05128  # Issue-Based Information System (IBIS) Deliberation
+  authority: rdam
+  framework: rdmachine:framework/ibis
   requires_structured_input: false
   accepts_structured_input: true
 - boundary: aspic
-  authority: central_configs
-  framework: fwk_fbn18an6  # ASPIC+ Structured Defeasible Argumentation
-  central_concepts:
-  - fwk_fbn18an6  # ASPIC+ Structured Defeasible Argumentation
+  authority: rdam
+  framework: rdmachine:framework/aspic
   requires_structured_input: false
   accepts_structured_input: true
 - boundary: dung
-  authority: central_configs
-  framework: fwk_gkz86bn8  # Dung Abstract Argumentation Semantics
-  central_concepts:
-  - fwk_gkz86bn8  # Dung Abstract Argumentation Semantics
-  - fwk_h3anbxta  # Toulmin Rebuttal & Boundary Exception
+  authority: rdam
+  framework: rdmachine:framework/dung
   requires_structured_input: true
   accepts_structured_input: true

@@ -64,14 +64,14 @@ class Candidate(StrictContractModel):
     def consistent_target(self) -> Self:
         if any(reason.curie != self.resource.curie for reason in self.reasons):
             raise ValueError("candidate reason target mismatch")
-        if self.resource.status == "historical_only":
-            raise ValueError("historical_only resources cannot be active candidates")
+        if self.resource.status == "retired":
+            raise ValueError("retired resources cannot be active candidates")
         return self
 
 
 class Mention(CandidateSpan):
     occurrence_id: str = Field(pattern=r"^[0-9a-f]{64}$")
-    curie: str | None = Field(default=None, pattern=r"^ent_[0-9a-hjkmnp-tv-z]{8}$")
+    curie: str | None = Field(default=None, pattern=r"^cc:c_[0-9a-hjkmnp-tv-z]{8}$")
     candidate_curies: tuple[str, ...] = ()
     ambiguous: bool = False
     requires_llm_disambiguation: bool = False

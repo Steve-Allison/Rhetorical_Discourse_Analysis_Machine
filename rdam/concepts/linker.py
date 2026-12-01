@@ -123,7 +123,7 @@ def _compiled_index(
     buckets: dict[str, list[_CompiledRule]] = {}
     for entry in index.projection.entries:
         owner = resources[entry.curie]
-        if owner.status == "historical_only" or owner.collection_name not in domain_set:
+        if owner.status == "retired" or owner.collection_name not in domain_set:
             continue
         if entry.match_policy == "never_link":
             continue

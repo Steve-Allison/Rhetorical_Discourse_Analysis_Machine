@@ -1,13 +1,13 @@
-"""Framework identities resolve against Central_Configs v6.0.0 and never drift."""
+"""Framework identities resolve against Central_Configs v7.0.0 and RDAM's profile."""
 
 from collections.abc import MutableMapping
 from copy import deepcopy
 import json
 from pathlib import Path
 import re
-import sqlite3
 from typing import Any, cast
 
+import duckdb
 import pytest
 import yaml
 
@@ -32,23 +32,11 @@ from tools.ontology.project_framework_identities import (
 ROOT = Path(__file__).resolve().parents[2]
 CENTRAL = (ROOT / CENTRAL_ROOT).resolve()
 PROVIDERS = ROOT / PROVIDERS_PATH
-CENTRAL_ID_RE = re.compile(r"^(?:ent|clm|fwk|rub)_[0-9a-hjkmnp-tv-z]{8}$")
+CENTRAL_ID_RE = re.compile(r"^cc:c_[0-9a-hjkmnp-tv-z]{8}$")
 
 EXPECTED_CENTRAL_TECHNIQUES = {
-    Technique.RST: "fwk_vz54s4b8",
-    Technique.ERST: "fwk_r7thy00d",
-    Technique.CENTERING: "fwk_wryfdvs2",
-    Technique.PDTB: "fwk_pj89fh13",
-    Technique.SDRT: "fwk_b7ds9f9r",
-    Technique.SPEECH_ACTS: "fwk_kq6tjevr",
-    Technique.CLASSICAL_RHETORIC: "fwk_8dpes96s",
-    Technique.ARGUMENT_MINING: "fwk_5gh7zdf0",
-    Technique.TOULMIN: "fwk_t57pzfgj",
-    Technique.WALTON: "fwk_20bxnxv5",
-    Technique.PRAGMA_DIALECTICS: "fwk_8mde1jyq",
-    Technique.IBIS: "fwk_m2z05128",
-    Technique.ASPIC: "fwk_fbn18an6",
-    Technique.DUNG: "fwk_gkz86bn8",
+    Technique.RST: "cc:c_3s3kwydd",
+    Technique.TOULMIN: "cc:c_56vtt11a",
 }
 
 
@@ -61,19 +49,24 @@ def test_callers_cannot_replace_cached_canonical_identities() -> None:
     assert technique_curie(Technique.RST) == original.curie
 
 
-def test_all_fourteen_identities_resolve_to_the_v6_scheme() -> None:
+def test_all_fourteen_identities_resolve_to_the_v7_scheme() -> None:
     identities = framework_identities()
-    assert FRAMEWORK_SCHEME == "https://steve-allison.github.io/Central_Configs/v6"
+    assert FRAMEWORK_SCHEME == "https://steve-allison.github.io/Central_Configs/v7/"
     assert set(identities) == set(Technique)
     for technique, identity in identities.items():
         assert identity.scheme == FRAMEWORK_SCHEME
         assert technique_curie(technique) == identity.curie
-        assert identity.authority == "central_configs"
-        assert identity.curie == EXPECTED_CENTRAL_TECHNIQUES[technique]
-        assert CENTRAL_ID_RE.match(identity.curie)
-        assert identity.broader.startswith(f"{FRAMEWORK_SCHEME}#")
-        assert identity.curie in identity.central_concepts
-        assert all(CENTRAL_ID_RE.match(cid) for cid in identity.central_concepts)
+        if technique in EXPECTED_CENTRAL_TECHNIQUES:
+            assert identity.authority == "central_configs"
+            assert identity.curie == EXPECTED_CENTRAL_TECHNIQUES[technique]
+            assert CENTRAL_ID_RE.match(identity.curie)
+            assert identity.broader.startswith(f"{FRAMEWORK_SCHEME}#")
+            assert identity.curie in identity.central_concepts
+            assert all(CENTRAL_ID_RE.match(cid) for cid in identity.central_concepts)
+        else:
+            assert identity.authority == "rdam"
+            assert identity.curie == f"rdmachine:framework/{technique.value}"
+            assert identity.central_concepts == ()
 
 
 def test_boundaries_are_the_thirteen_production_techniques_and_erst_is_a_formalism() -> None:
@@ -97,27 +90,25 @@ def test_boundaries_are_the_thirteen_production_techniques_and_erst_is_a_formali
     assert ACCEPTS_STRUCTURED_INPUT_TECHNIQUES == {Technique.DUNG, Technique.IBIS, Technique.ASPIC}
 
 
-def test_packaged_projection_equals_a_fresh_projection_against_central_sqlite() -> None:
+def test_packaged_projection_equals_a_fresh_projection_against_central_duckdb() -> None:
     committed = (ROOT / PROJECTION).read_text(encoding="utf-8")
     assert committed == render(project(PROVIDERS, CENTRAL))
 
 
-def test_central_curies_resolve_to_active_resources_in_central_sqlite() -> None:
-    sqlite_path = CENTRAL / "dist" / "central.sqlite"
-    uri = f"file:{sqlite_path.as_posix()}?mode=ro"
-    with sqlite3.connect(uri, uri=True) as conn:
+def test_central_curies_resolve_to_active_resources_in_central_duckdb() -> None:
+    duckdb_path = CENTRAL / "dist" / "central.duckdb"
+    con = duckdb.connect(":memory:")
+    try:
+        escaped = duckdb_path.as_posix().replace("'", "''")
+        con.execute(f"ATTACH '{escaped}' AS central (READ_ONLY)")
         active = {
             str(row[0]): str(row[1])
-            for row in conn.execute(
-                """
-                SELECT id, pref_label FROM frameworks WHERE status = 'active'
-                UNION ALL
-                SELECT id, pref_label FROM framework_elements WHERE status = 'active'
-                UNION ALL
-                SELECT id, pref_label FROM entities WHERE status = 'active'
-                """
+            for row in con.execute(
+                "SELECT id, preferred_name FROM central.entries WHERE status = 'active'"
             ).fetchall()
         }
+    finally:
+        con.close()
     for technique, expected_curie in EXPECTED_CENTRAL_TECHNIQUES.items():
         identity = framework_identities()[technique]
         assert identity.curie == expected_curie
@@ -147,18 +138,18 @@ def test_projection_rejects_inconsistent_provider_bindings(tmp_path: Path, mutat
         case "duplicate_boundary":
             bindings.append(deepcopy(toulmin))
         case "unresolved_curie":
-            toulmin["framework"] = "fwk_99999999"
-            toulmin["central_concepts"] = ["fwk_99999999"]
+            toulmin["framework"] = "cc:c_99999999"
+            toulmin["central_concepts"] = ["cc:c_99999999"]
         case "invalid_curie_format":
-            toulmin["framework"] = "fwk_invalid!"
+            toulmin["framework"] = "cc:c_invalid!"
         case "foreign_scheme":
             document["scheme"] = "https://example.invalid/foreign"
         case "rdam_with_central_concepts":
             centering["authority"] = "rdam"
             centering["framework"] = "rdmachine:framework/centering"
-            centering["central_concepts"] = ["fwk_02y25q31"]
+            centering["central_concepts"] = ["cc:c_3s3kwydd"]
         case "primary_missing_from_central_concepts":
-            toulmin["central_concepts"] = ["fwk_7et9qfsf"]
+            toulmin["central_concepts"] = ["cc:c_3s3kwydd"]
         case _:
             raise ValueError(f"Unknown mutation: {mutation}")
     mutated_path = tmp_path / "rdam-providers.yaml"
@@ -179,12 +170,12 @@ def test_runtime_rejects_malformed_packaged_projection(
         case "null_label":
             payload["concepts"]["rst"]["label"] = None
         case "invalid_central_curie":
-            payload["concepts"]["rst"]["id"] = "fwk_invalid!"
-            payload["native_to_curie"]["rst"] = "fwk_invalid!"
+            payload["concepts"]["rst"]["id"] = "cc:c_invalid!"
+            payload["native_to_curie"]["rst"] = "cc:c_invalid!"
         case "unknown_technique":
             payload["concepts"]["unknown"] = payload["concepts"]["rst"]
         case "mismatched_lookup_table":
-            payload["native_to_curie"]["rst"] = "fwk_t57pzfgj"
+            payload["native_to_curie"]["rst"] = "cc:c_56vtt11a"
         case _:
             raise ValueError(f"Unknown mutation: {mutation}")
     resource = tmp_path / "resources" / "framework-identities.json"
